@@ -1,113 +1,113 @@
 {
- "generated": "2026-11-29T12:07:45.345Z",
+ "generated": "2026-11-29T22:11:31.219Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
    "rows": 399,
-   "kept": 166,
-   "ms": 7505
+   "kept": 163,
+   "ms": 6959
   },
   {
    "source": "Fairfield County District Library",
    "rows": 114,
-   "kept": 114,
-   "ms": 525
+   "kept": 113,
+   "ms": 553
   },
   {
    "source": "Pickerington Public Library",
    "rows": 209,
    "kept": 209,
-   "ms": 659
+   "ms": 636
   },
   {
    "source": "City of Canal Winchester",
    "rows": 111,
-   "kept": 8,
-   "ms": 393
+   "kept": 9,
+   "ms": 431
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 221
+   "ms": 2212
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 55
+   "ms": 56
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 15,
    "kept": 4,
-   "ms": 1201
+   "ms": 387
   },
   {
    "source": "Downtown Columbus",
    "rows": 160,
-   "kept": 159,
-   "ms": 5456
+   "kept": 160,
+   "ms": 6665
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 13,
    "kept": 13,
-   "ms": 680
+   "ms": 719
   },
   {
    "source": "Metro Parks",
    "rows": 4,
    "kept": 4,
-   "ms": 1413
+   "ms": 2263
   },
   {
    "source": "Columbus Commons",
    "rows": 52,
-   "kept": 51,
-   "ms": 1681
+   "kept": 52,
+   "ms": 2869
   },
   {
    "source": "Scioto Mile",
    "rows": 52,
-   "kept": 51,
-   "ms": 1310
+   "kept": 52,
+   "ms": 1313
   },
   {
    "source": "City of Gahanna",
    "rows": 78,
    "kept": 7,
-   "ms": 395
+   "ms": 416
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 74,
    "kept": 3,
-   "ms": 70
+   "ms": 74
   },
   {
    "source": "City of Grove City",
    "rows": 10,
    "kept": 10,
-   "ms": 193
+   "ms": 204
   },
   {
    "source": "City of Worthington",
-   "rows": 88,
-   "kept": 16,
-   "ms": 492
+   "rows": 87,
+   "kept": 15,
+   "ms": 467
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 13,
    "kept": 3,
-   "ms": 303
+   "ms": 249
   },
   {
    "source": "Standing freebies",
    "rows": 11,
    "kept": 11,
-   "ms": 8
+   "ms": 7
   }
  ],
  "events": [
@@ -364,27 +364,6 @@
    "desc": "Join Slate Run Living Historic Farm to learn about the history of Thanksgiving foods and traditions. Enjoy a display and some activities in front of the farmhouse. This program is for all ages!\n\n \n\nFor more information, please visit Slate Run Living Historic Farm’s website."
   },
   {
-   "id": "vfc-32803",
-   "title": "Fused Glass Holiday Classes at the Ohio Glass Museum",
-   "start": "2026-11-29T10:00-05:00",
-   "end": "2026-11-29T12:00-05:00",
-   "allDay": false,
-   "venue": "124 W Main St",
-   "address": "124 West Main Street, Lancaster, Ohio 43130, United States of America",
-   "town": "Lancaster",
-   "lat": 39.7134997,
-   "lon": -82.60296450000001,
-   "area": "Fairfield County",
-   "cost": "$55",
-   "costNum": 55,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/2026-11-29-fused-glass-holiday-classes-at-the-ohio-glass-museum/",
-   "source": "Visit Fairfield County",
-   "desc": "Design your own snowman, candy cane, or gingerbread man with crushed glass frit, round dots, stringers, and some Dicro glass to add some extra sparkle to this holiday season at the Ohio Glass Museum! Tickets are $55 per person with groups of up to 6. Please enter through the glass double doors in the front of the building. Walk through the front lobby and take the elevator to the lower level and it will take you straight into the Fused Glass Department. Purchase your tickets online today before they sell out!\n\n \n\nFor more information, please visit the Ohio Glass Museum’s Facebook page."
-  },
-  {
    "id": "dtc-10017885",
    "title": "Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors",
    "start": "2026-11-29T10:00-05:00",
@@ -471,90 +450,6 @@
    "url": "https://visitfairfieldcounty.org/events/3rd-annual-holiday-market-at-brewdog/",
    "source": "Visit Fairfield County",
    "desc": "Come join BrewDog for an amazing holiday event! They will have a Santa and Mrs. Claus for pictures. Plus, free hot chocolate and coffee to drink while you warm you up and shop. The first 100 people through the doors will get a VIP bag with the possibility of market cash to spend on whatever you want! Could be $100, $50, $20, or $5, so come early to see what you can get! Their unique makers will take over the BrewDog museum and the outside for your holiday shopping needs and wants. This will definitely be a one of a kind holiday event you wont want to miss! While you are there, make sure to enjoy all BrewDog has to offer. They have multiple brews on tap along with amazing ciders. While you are dining, take a chance to win free dessert by challenging your waiter/waitress at rock paper scissors.\n\nFor more information, please visit Butterfly Nation Market’s Facebook page."
-  },
-  {
-   "id": "worthington-9317",
-   "title": "Sunday Funday: Holiday Open House",
-   "start": "2026-11-29T12:00-05:00",
-   "end": "2026-11-29T17:00-05:00",
-   "allDay": false,
-   "venue": "",
-   "address": "- Downtown Worthington Worthington OH 43085",
-   "town": "Worthington",
-   "lat": 40.0931,
-   "lon": -83.018,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=28",
-   "source": "City of Worthington",
-   "desc": "Bring the family to enjoy the sights and sounds of the holiday season, including, horse-drawn carriage rides, live music and a photo opportunity with Santa. Local retailers will be offering special promotions and sidewalk sales. Beginning at 5pm, activities also begin on the southeast Village Green, prior to the 5:30 tree lighting celebration. https://worthington.org/calendar.aspx?EID=9317"
-  },
-  {
-   "id": "vfc-32688",
-   "title": "Book Club at Double Edge Brewing",
-   "start": "2026-11-29T13:00-05:00",
-   "end": "2026-11-29T14:00-05:00",
-   "allDay": false,
-   "venue": "158 W Chestnut St",
-   "address": "158 West Chestnut Street, Lancaster, Ohio 43130, United States of America",
-   "town": "Lancaster",
-   "lat": 39.7123144,
-   "lon": -82.6041679,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/book-club-at-double-edge-brewing-2/",
-   "source": "Visit Fairfield County",
-   "desc": "New month, new book! For November, Double Edge Brewing Co. is diving into their non-fiction book pick: Glass House by Brian Alexander. This book is available for free download on the Libby app and Hoopla (through the Fairfield County District Library). They meet on the last Sunday of every month at 1:00 p.m., so come hang out, grab a seat, and talk books with them. No stress if you didn’t finish the book — listening and chatting totally counts. For November’s meeting, bring a Classic pick for January and they’ll put it up for a vote. This club is open to anyone 16+ and is all about being welcoming, relaxed, and meeting new people.\n\nAs always, they’ve got beer, cider, seltzers, and non-alcoholic drinks and mocktails. Zero pressure to drink — just come as you are. Son in Law Pizza Co food truck will be on the patio from 2 p.m. to 6 p.m. Not feeling pizza, feel free to bring you your own food! At Double Edge, they’re about building community, brewing tradition and this is one of their favorite ways to do it. See you Downtown!\n\nFor more information, please visit Double Edge Brewing’s Facebook page."
-  },
-  {
-   "id": "fcdl-17181612",
-   "title": "Double Edge Book Club",
-   "start": "2026-11-29T13:00-05:00",
-   "end": "2026-11-29T14:00-05:00",
-   "allDay": false,
-   "venue": "Offsite",
-   "address": "",
-   "town": "Lancaster",
-   "lat": null,
-   "lon": null,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17181612",
-   "source": "Fairfield County District Library",
-   "desc": "Come hang out, grab a seat, and talk books with us. No stress if you didn’t finish the book — listening and chatting totally counts. Books are voted on via Bookclubs App. Books are chosen 2 months before we discuss them.\n\nNo registration necessary."
-  },
-  {
-   "id": "vfc-32954",
-   "title": "Storytime at Blacklick Woods Metro Park",
-   "start": "2026-11-29T14:00-05:00",
-   "end": "2026-11-29T15:00-05:00",
-   "allDay": false,
-   "venue": "6975 E Livingston Ave",
-   "address": "6975 East Livingston Avenue, Reynoldsburg, Ohio 43068, United States",
-   "town": "Reynoldsburg",
-   "lat": 39.94379499999999,
-   "lon": -82.811707,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/storytime-at-blacklick-woods-metro-park/",
-   "source": "Visit Fairfield County",
-   "desc": "How do Ohio’s animals prepare for the winter cold? Join Blacklick Woods Metro Park for a reading of Goodbye Autumn, Hello Winter by Kenard Pak with a craft to follow. This program is for ages 2 to 7 years old!\n\n \n\nFor more information, please visit Blacklick Woods Metro Park’s website."
   },
   {
    "id": "dtc-10022851",
@@ -7602,6 +7497,27 @@
    "url": "https://www.sciotomile.com/event/wanderlights/2026-12-12/",
    "source": "Scioto Mile",
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
+  },
+  {
+   "id": "scioto-10000558",
+   "title": "Wander Nights at Wanderlights",
+   "start": "2026-12-12T17:00-05:00",
+   "end": "2026-12-12T21:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wander-nights-at-wanderlights/2026-12-12/",
+   "source": "Scioto Mile",
+   "desc": "Take part in an ultra-festive holiday atmosphere and free activities while exploring all three Wanderlights stops. During Wander Nights, you’ll find complimentary hot chocolate and carousel rides at Columbus Commons, crackling fire pits at the Scioto Mile Fountain, special visits from Santa in the Lazarus Building galleria, and more!"
   },
   {
    "id": "vfc-33390",
@@ -15484,6 +15400,69 @@
    "url": "https://downtowncolumbus.com/event/november-project-scioto-mile-free-workout/2027-01-13/",
    "source": "Downtown Columbus",
    "desc": "November Project is a free outside fitness group that started in Boston in 2011 to break down barriers to movement! Now in 53 cities around the globe, we create free, fun, scalable (adjustable to your fitness level) workouts for all ages – and doggos!\n\nOur workout starts at 6:14a every Wednesday morning in Genoa Park on the Scioto Mile (on the steps behind COSI). We work out for 45 minutes together until 7am, then walk down to One Line Coffee to hang out before work!\n\nCome join us if you’re an off-the-couch fitness newbie, a runner looking to cross-train, or any fitness level in between, we’d love to see you!"
+  },
+  {
+   "id": "cw-2929",
+   "title": "Kid Zone",
+   "start": "2027-01-13T09:00-05:00",
+   "end": "2027-01-13T11:00-05:00",
+   "allDay": false,
+   "venue": "",
+   "address": "- City Hall Council Chambers 45 E. Waterloo Street Canal Winchester OH 43110",
+   "town": "Canal Winchester",
+   "lat": 39.8428,
+   "lon": -82.8046,
+   "area": "Fairfield County",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": true,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "City of Canal Winchester",
+   "desc": "https://www.canalwinchesterohio.gov/calendar.aspx?EID=2929"
+  },
+  {
+   "id": "dtc-10022730",
+   "title": "FREE Wanderlights",
+   "start": "2027-01-13T17:00-05:00",
+   "end": "2027-01-13T22:00-05:00",
+   "allDay": false,
+   "venue": "",
+   "address": "OH",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/free-wanderlights-2/2027-01-13/",
+   "source": "Downtown Columbus",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Bicentennial Park. Wander your way through the kaleidoscope of color in the heart of Downtown Columbus. Learn more about Wanderlights here! \n\nPlus, during Wander Nights at Wanderlights, find an ultra-festive atmosphere on Fridays and Saturdays from December 4 – 19."
+  },
+  {
+   "id": "scioto-10000615",
+   "title": "Wanderlights",
+   "start": "2027-01-13T17:00-05:00",
+   "end": "2027-01-13T22:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wanderlights/2027-01-13/",
+   "source": "Scioto Mile",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   }
  ]
 }
