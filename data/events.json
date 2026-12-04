@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-04T08:45:25.759Z",
+ "generated": "2026-12-04T18:06:50.977Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
-   "rows": 214,
-   "kept": 164,
-   "ms": 4500
+   "rows": 217,
+   "kept": 166,
+   "ms": 6450
   },
   {
    "source": "Fairfield County District Library",
    "rows": 121,
    "kept": 121,
-   "ms": 618
+   "ms": 643
   },
   {
    "source": "Pickerington Public Library",
    "rows": 206,
-   "kept": 206,
-   "ms": 844
+   "kept": 205,
+   "ms": 716
   },
   {
    "source": "City of Canal Winchester",
    "rows": 110,
    "kept": 8,
-   "ms": 335
+   "ms": 398
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 316
+   "ms": 312
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 73
+   "ms": 72
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 14,
    "kept": 3,
-   "ms": 1633
+   "ms": 1722
   },
   {
    "source": "Downtown Columbus",
-   "rows": 213,
-   "kept": 211,
-   "ms": 19137
+   "rows": 227,
+   "kept": 225,
+   "ms": 35410
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 14,
    "kept": 14,
-   "ms": 918
+   "ms": 808
   },
   {
    "source": "Metro Parks",
    "rows": 14,
    "kept": 14,
-   "ms": 6108
+   "ms": 1647
   },
   {
    "source": "Columbus Commons",
    "rows": 52,
    "kept": 51,
-   "ms": 4660
+   "ms": 1570
   },
   {
    "source": "Scioto Mile",
    "rows": 52,
    "kept": 51,
-   "ms": 1619
+   "ms": 1579
   },
   {
    "source": "City of Gahanna",
    "rows": 78,
    "kept": 8,
-   "ms": 524
+   "ms": 633
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 74,
    "kept": 4,
-   "ms": 94
+   "ms": 108
   },
   {
    "source": "City of Grove City",
    "rows": 8,
    "kept": 8,
-   "ms": 309
+   "ms": 256
   },
   {
    "source": "City of Worthington",
    "rows": 85,
-   "kept": 15,
-   "ms": 667
+   "kept": 16,
+   "ms": 463
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 20,
    "kept": 4,
-   "ms": 282
+   "ms": 287
   },
   {
    "source": "Standing freebies",
    "rows": 11,
    "kept": 11,
-   "ms": 7
+   "ms": 10
   }
  ],
  "events": [
@@ -362,27 +362,6 @@
    "url": "https://columbusrecparks.com/calendar/season-hue-exhibit/",
    "source": "Columbus Recreation & Parks",
    "desc": "Enjoy Columbus nostalgia and say hello to the Talking Tree in the former Lazarus display window at the Fran Ryan Center’s Season & Hue Exhibit. The exhibit will run from Dec. 4 to Jan. 11, 2027."
-  },
-  {
-   "id": "ppl-16822736",
-   "title": "Stories and Songs: Books That Sing",
-   "start": "2026-12-04T10:00-05:00",
-   "end": "2026-12-04T10:30-05:00",
-   "allDay": false,
-   "venue": "Sycamore Plaza Library · Meeting Room",
-   "address": "7861 Refugee Rd, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.9173,
-   "lon": -82.7918,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/16822736",
-   "source": "Pickerington Public Library",
-   "desc": "Great for the whole family, this early literacy class will get children ages 2 - 5 excited about reading! We feature talking, singing, reading, writing, and playing to help your child assemble the necessary building blocks of early literacy. Open to children, their caregivers, and siblings. Early literacy is what children learn and know about reading, writing, and math before they can read or write or perform basic math. \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
    "id": "dtc-10017887",
@@ -826,6 +805,27 @@
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
+   "id": "scioto-10000555",
+   "title": "Wander Nights at Wanderlights",
+   "start": "2026-12-04T17:00-05:00",
+   "end": "2026-12-04T21:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wander-nights-at-wanderlights/2026-12-04/",
+   "source": "Scioto Mile",
+   "desc": "Take part in an ultra-festive holiday atmosphere and free activities while exploring all three Wanderlights stops. During Wander Nights, you’ll find complimentary hot chocolate and carousel rides at Columbus Commons, crackling fire pits at the Scioto Mile Fountain, special visits from Santa in the Lazarus Building galleria, and more!"
+  },
+  {
    "id": "vfc-33207",
    "title": "Kids’ Christmas Party at 4 Seasons Event Center",
    "start": "2026-12-04T18:00-05:00",
@@ -887,6 +887,27 @@
    "url": "https://downtowncolumbus.com/event/holiday-wine-tasting-benefiting-kaleidoscope-youth-center/",
    "source": "Downtown Columbus",
    "desc": "Join us for a holiday wine tasting benefiting Kaleidoscope Youth Center.\n\nSip, celebrate, and support a great cause!\n\nWe’re bringing back a favorite community event with our Holiday Wine Tasting! There will be up to 15 different festive wines, a cheese & charcuterie spread, samples of local treats & a few surprises along the way!\n\nThere will also be non alcoholic options including a Blackcurrant NA cocktail and celebratory sparking options!\n\nKick off your holiday party season by picking up a few new champagnes, ordering your party platters and meeting your neighbors – ALL while supporting KYC’s mission of creating safer and empowering spaces for LGBTQ+ youth!"
+  },
+  {
+   "id": "dtc-10025048",
+   "title": "The Mistletoe Lounge",
+   "start": "2026-12-04T18:00-05:00",
+   "end": "2026-12-04T23:00-05:00",
+   "allDay": false,
+   "venue": "Renaissance Columbus Downtown Hotel",
+   "address": "50 N 3rd St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/the-mistletoe-lounge/2026-12-04/",
+   "source": "Downtown Columbus",
+   "desc": "A pop up holiday speakeasy high above Columbus."
   },
   {
    "id": "crp-29603",
@@ -971,6 +992,27 @@
    "url": "https://downtowncolumbus.com/event/cathedral-choir-performances/2026-12-04/",
    "source": "Downtown Columbus",
    "desc": "Experience performances by various choirs this holiday season, alongside the lifesize Nativity scene at the cathedral. \n\nFriday, December 4- Ensemble Una Voce\n\nSaturday, December 5- Columbus International Children’s Choir\n\nFriday, December 11- Urban Strings of Columbus\n\nSaturday, December 12- Columbus St. Margaret of Cortona Church Choir\n\nFriday, December 18- Columbus St. Patrick Church Choir\n\nSaturday, December 19- Luces Stellarum"
+  },
+  {
+   "id": "dtc-10025057",
+   "title": "Home for the Holidays",
+   "start": "2026-12-04T19:00-05:00",
+   "end": "2026-12-04T21:00-05:00",
+   "allDay": false,
+   "venue": "Southern Theatre",
+   "address": "21 E Main St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": 39.9560565,
+   "lon": -82.9986564,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": true,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/home-for-the-holidays/2026-12-04/",
+   "source": "Downtown Columbus",
+   "desc": "Come home for the holidays with the Columbus Jazz. Byron and the band are back with the jazz favorites you know by heart and the joyful spirit you wait for all year. And in a very special feature, the great Bobby Floyd leads a heartfelt set from A Charlie Brown Christmas, bringing the timeless music of Vince Guaraldi to life. Santa joins the festivities, adding a touch of magic for audiences of all ages. Nothing says the holidays in Columbus quite like this beloved swinging annual tradition."
   },
   {
    "id": "grovecity-2744",
@@ -1985,6 +2027,27 @@
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
+   "id": "scioto-10000556",
+   "title": "Wander Nights at Wanderlights",
+   "start": "2026-12-05T17:00-05:00",
+   "end": "2026-12-05T21:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wander-nights-at-wanderlights/2026-12-05/",
+   "source": "Scioto Mile",
+   "desc": "Take part in an ultra-festive holiday atmosphere and free activities while exploring all three Wanderlights stops. During Wander Nights, you’ll find complimentary hot chocolate and carousel rides at Columbus Commons, crackling fire pits at the Scioto Mile Fountain, special visits from Santa in the Lazarus Building galleria, and more!"
+  },
+  {
    "id": "vfc-33265",
    "title": "Nick Ellas Toy Drive at Weidner’s Corner 2",
    "start": "2026-12-05T18:00-05:00",
@@ -2090,6 +2153,27 @@
    "desc": "Join us at The Holiday Shoppe during Wander Nights for a FREE wreath-making experience. Spend an hour creating something beautiful with your own hands, connecting with your neighbors, and making new holiday memories!\n\n \n\nPersonalize your wreath with festive greenery and handmade ceramic Christmas tree ornaments, thoughtfully crafted by Restalgic Atelier.\n\n \n\nWhat’s Included:\n\nOne holiday wreath to personalize and take home\n\nFestive greenery and decorative materials\n\nHandmade ceramic Christmas tree ornaments\n\nAll necessary tools and supplies\n\nCreative guidance from the Restalgic Atelier team\n\nRegister here!"
   },
   {
+   "id": "dtc-10025049",
+   "title": "The Mistletoe Lounge",
+   "start": "2026-12-05T18:00-05:00",
+   "end": "2026-12-05T23:00-05:00",
+   "allDay": false,
+   "venue": "Renaissance Columbus Downtown Hotel",
+   "address": "50 N 3rd St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/the-mistletoe-lounge/2026-12-05/",
+   "source": "Downtown Columbus",
+   "desc": "A pop up holiday speakeasy high above Columbus."
+  },
+  {
    "id": "vfc-33287",
    "title": "Slay Bells and Brain Cells Holiday Trivia with Rockside Winery and Vineyards",
    "start": "2026-12-05T19:00-05:00",
@@ -2130,6 +2214,27 @@
    "url": "https://downtowncolumbus.com/event/cathedral-choir-performances/2026-12-05/",
    "source": "Downtown Columbus",
    "desc": "Experience performances by various choirs this holiday season, alongside the lifesize Nativity scene at the cathedral. \n\nFriday, December 4- Ensemble Una Voce\n\nSaturday, December 5- Columbus International Children’s Choir\n\nFriday, December 11- Urban Strings of Columbus\n\nSaturday, December 12- Columbus St. Margaret of Cortona Church Choir\n\nFriday, December 18- Columbus St. Patrick Church Choir\n\nSaturday, December 19- Luces Stellarum"
+  },
+  {
+   "id": "dtc-10025058",
+   "title": "Home for the Holidays",
+   "start": "2026-12-05T19:00-05:00",
+   "end": "2026-12-05T21:00-05:00",
+   "allDay": false,
+   "venue": "Southern Theatre",
+   "address": "21 E Main St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": 39.9560565,
+   "lon": -82.9986564,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": true,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/home-for-the-holidays/2026-12-05/",
+   "source": "Downtown Columbus",
+   "desc": "Come home for the holidays with the Columbus Jazz. Byron and the band are back with the jazz favorites you know by heart and the joyful spirit you wait for all year. And in a very special feature, the great Bobby Floyd leads a heartfelt set from A Charlie Brown Christmas, bringing the timeless music of Vince Guaraldi to life. Santa joins the festivities, adding a touch of magic for audiences of all ages. Nothing says the holidays in Columbus quite like this beloved swinging annual tradition."
   },
   {
    "id": "dtc-10024777",
@@ -2476,6 +2581,27 @@
    "desc": "The Columbus Symphony brings magic to the Ohio Theatre in December, transforming it with a show of lights, festive music, heavenly voices, and seasonal cheer! The Columbus Symphony Chorus, Columbus Children’s Choir, and special guests join to present the most-loved holiday songs and carols!\n\nIn partnership with NBC4, the Columbus Symphony is collecting toys for the FireFighters 4 Kids toy drive! Bring an unwrapped toy, drop it off in the Galbreath Pavilion concessions area adjoining the main lobby, and receive one free lawn seat voucher to the 2027 Nationwide Picnic with the Pops OSU Marching Band performance.\n\nMake memories and join us on the 4th floor for photos with Santa after the show!"
   },
   {
+   "id": "dtc-10025059",
+   "title": "Home for the Holidays",
+   "start": "2026-12-06T15:00-05:00",
+   "end": "2026-12-06T17:00-05:00",
+   "allDay": false,
+   "venue": "Southern Theatre",
+   "address": "21 E Main St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": 39.9560565,
+   "lon": -82.9986564,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": true,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/home-for-the-holidays/2026-12-06/",
+   "source": "Downtown Columbus",
+   "desc": "Come home for the holidays with the Columbus Jazz. Byron and the band are back with the jazz favorites you know by heart and the joyful spirit you wait for all year. And in a very special feature, the great Bobby Floyd leads a heartfelt set from A Charlie Brown Christmas, bringing the timeless music of Vince Guaraldi to life. Santa joins the festivities, adding a touch of magic for audiences of all ages. Nothing says the holidays in Columbus quite like this beloved swinging annual tradition."
+  },
+  {
    "id": "vfc-33176",
    "title": "The Nostalgics Christmas Show at Victoria Opera House",
    "start": "2026-12-06T15:30-05:00",
@@ -2642,6 +2768,27 @@
    "url": "https://visitfairfieldcounty.org/events/baltimores-annual-hometown-holiday-lighted-parade/",
    "source": "Visit Fairfield County",
    "desc": "Ho-ho-ho, parade lovers! The elves Holly Sparkle, Jingle Spruce, and Tinsel Snowflake are bursting with joy to invite YOU to the 10th Annual Hometown Holiday Lighted Parade in Baltimore, Ohio!\n\nThe parade sparkles from Summer’s Choice Dr. through downtown, ending at Market & Basil Streets! Bundle up, grab some cocoa, and come watch the lights, music, and magic fill the streets. It’s the merriest night of the year! The parade begins at 6 p.m. sharp!\n\nFollow Hometown Holidays for more information on vendors and activities."
+  },
+  {
+   "id": "dtc-10025056",
+   "title": "The Mistletoe Lounge",
+   "start": "2026-12-06T18:00-05:00",
+   "end": "2027-01-05T23:00-05:00",
+   "allDay": false,
+   "venue": "Renaissance Columbus Downtown Hotel",
+   "address": "50 N 3rd St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/the-mistletoe-lounge/2026-12-06/",
+   "source": "Downtown Columbus",
+   "desc": "A pop up holiday speakeasy high above Columbus."
   },
   {
    "id": "dtc-1047450",
@@ -4576,6 +4723,27 @@
    "desc": "R.O.X. “Ruling Our eXperiences” is a non-profit, educational program for girls. During the 20-week curriculum, participants will be equipped with knowledge on topics such as confidence, healthy communications, navigating relationships, goal setting, and self-defense. Open to girls in grades 7-12.\n\nFacilitated by Sycamore Plaza Library’s Teen Services Librarian, participants will meet on Thursdays from 6:00-7:00 p.m. to engage in guided discussions and activities based on the R.O.X. curriculum. \n\nThe program is free and open to girls in grades 7-12. If you or your teen is interested, please contact Amanda at Sycamore Plaza Library in person or via email at amcevoy@pickeringtonlibrary.org.\n\nRegistering for this event does not guarantee your spot. Amanda will reach out to you with additional paperwork and information.\n\nTo learn more about R.O.X. please visit their website: Ruling Our eXperiences (ROX). \n\nThank you to South Central Power for graciously providing a grant for registration costs.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
+   "id": "dtc-10025050",
+   "title": "The Mistletoe Lounge",
+   "start": "2026-12-10T18:00-05:00",
+   "end": "2026-12-10T23:00-05:00",
+   "allDay": false,
+   "venue": "Renaissance Columbus Downtown Hotel",
+   "address": "50 N 3rd St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/the-mistletoe-lounge/2026-12-10/",
+   "source": "Downtown Columbus",
+   "desc": "A pop up holiday speakeasy high above Columbus."
+  },
+  {
    "id": "vfc-32910",
    "title": "Karaoke Night at Pink Cricket",
    "start": "2026-12-10T19:00-05:00",
@@ -5099,6 +5267,27 @@
    "url": "https://downtowncolumbus.com/event/wreath-making-at-wander-nights/2026-12-11/2/",
    "source": "Downtown Columbus",
    "desc": "Join us at The Holiday Shoppe during Wander Nights for a FREE wreath-making experience. Spend an hour creating something beautiful with your own hands, connecting with your neighbors, and making new holiday memories!\n\n \n\nPersonalize your wreath with festive greenery and handmade ceramic Christmas tree ornaments, thoughtfully crafted by Restalgic Atelier.\n\n \n\nWhat’s Included:\n\nOne holiday wreath to personalize and take home\n\nFestive greenery and decorative materials\n\nHandmade ceramic Christmas tree ornaments\n\nAll necessary tools and supplies\n\nCreative guidance from the Restalgic Atelier team\n\nRegister here!"
+  },
+  {
+   "id": "dtc-10025051",
+   "title": "The Mistletoe Lounge",
+   "start": "2026-12-11T18:00-05:00",
+   "end": "2026-12-11T23:00-05:00",
+   "allDay": false,
+   "venue": "Renaissance Columbus Downtown Hotel",
+   "address": "50 N 3rd St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/the-mistletoe-lounge/2026-12-11/",
+   "source": "Downtown Columbus",
+   "desc": "A pop up holiday speakeasy high above Columbus."
   },
   {
    "id": "worthington-9540",
@@ -6277,6 +6466,27 @@
    "desc": "Join us at The Holiday Shoppe during Wander Nights for a FREE wreath-making experience. Spend an hour creating something beautiful with your own hands, connecting with your neighbors, and making new holiday memories!\n\n \n\nPersonalize your wreath with festive greenery and handmade ceramic Christmas tree ornaments, thoughtfully crafted by Restalgic Atelier.\n\n \n\nWhat’s Included:\n\nOne holiday wreath to personalize and take home\n\nFestive greenery and decorative materials\n\nHandmade ceramic Christmas tree ornaments\n\nAll necessary tools and supplies\n\nCreative guidance from the Restalgic Atelier team\n\nRegister here!"
   },
   {
+   "id": "dtc-10025052",
+   "title": "The Mistletoe Lounge",
+   "start": "2026-12-12T18:00-05:00",
+   "end": "2026-12-12T23:00-05:00",
+   "allDay": false,
+   "venue": "Renaissance Columbus Downtown Hotel",
+   "address": "50 N 3rd St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/the-mistletoe-lounge/2026-12-12/",
+   "source": "Downtown Columbus",
+   "desc": "A pop up holiday speakeasy high above Columbus."
+  },
+  {
    "id": "gahanna-1847",
    "title": "Santa at The Log House",
    "start": "2026-12-12T18:00-05:00",
@@ -6338,6 +6548,27 @@
    "url": "https://downtowncolumbus.com/event/cathedral-choir-performances/2026-12-12/",
    "source": "Downtown Columbus",
    "desc": "Experience performances by various choirs this holiday season, alongside the lifesize Nativity scene at the cathedral. \n\nFriday, December 4- Ensemble Una Voce\n\nSaturday, December 5- Columbus International Children’s Choir\n\nFriday, December 11- Urban Strings of Columbus\n\nSaturday, December 12- Columbus St. Margaret of Cortona Church Choir\n\nFriday, December 18- Columbus St. Patrick Church Choir\n\nSaturday, December 19- Luces Stellarum"
+  },
+  {
+   "id": "dtc-10025060",
+   "title": "Sassy Brassy Season",
+   "start": "2026-12-12T19:30-05:00",
+   "end": "2026-12-12T21:30-05:00",
+   "allDay": false,
+   "venue": "Davidson Theater –  Riffe Center Theatre Complex",
+   "address": "77 S. High Street, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/sassy-brassy-season/2026-12-12/",
+   "source": "Downtown Columbus",
+   "desc": "There’s no better way to start your holiday season than with the brassy and sassy sounds of the Columbus Gay Men’s Chorus. Your favorite sacred and secular music sung by the sassy chorus and accompanied by brassy instruments will get you in the holiday mood."
   },
   {
    "id": "dtc-10024782",
@@ -6552,6 +6783,27 @@
    "url": "https://downtowncolumbus.com/event/a-christmas-carol-15/2026-12-13/",
    "source": "Downtown Columbus",
    "desc": "Back by popular demand, A Christmas Carol returns to The Contemporary stage again this December! In this masterful solo retelling of Charles Dickens’ famous Christmas story, over 30 characters– every Ghost, every Cratchit, and Scrooge himself– are brought to life in the virtuosic performance of audience-favorite Angela Iannone. This one-person show shines a dazzling new light on a beloved classic, leaving you utterly spellbound and filled with the holiday spirit."
+  },
+  {
+   "id": "dtc-10025061",
+   "title": "Sassy Brassy Season",
+   "start": "2026-12-13T14:00-05:00",
+   "end": "2026-12-13T16:00-05:00",
+   "allDay": false,
+   "venue": "Davidson Theater –  Riffe Center Theatre Complex",
+   "address": "77 S. High Street, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/sassy-brassy-season/2026-12-13/",
+   "source": "Downtown Columbus",
+   "desc": "There’s no better way to start your holiday season than with the brassy and sassy sounds of the Columbus Gay Men’s Chorus. Your favorite sacred and secular music sung by the sassy chorus and accompanied by brassy instruments will get you in the holiday mood."
   },
   {
    "id": "crp-30839",
@@ -8255,6 +8507,27 @@
    "desc": "Mix, drink, and be merry at our holiday cocktail class! Learn the tricks of the trade while crafting festive cocktails to recreate at your Christmas and NYE celebrations at home. Ticket required."
   },
   {
+   "id": "dtc-10025053",
+   "title": "The Mistletoe Lounge",
+   "start": "2026-12-17T18:00-05:00",
+   "end": "2026-12-17T23:00-05:00",
+   "allDay": false,
+   "venue": "Renaissance Columbus Downtown Hotel",
+   "address": "50 N 3rd St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/the-mistletoe-lounge/2026-12-17/",
+   "source": "Downtown Columbus",
+   "desc": "A pop up holiday speakeasy high above Columbus."
+  },
+  {
    "id": "vfc-33402",
    "title": "Leftovers and Legends Music Bingo at Tavern 22",
    "start": "2026-12-17T19:00-05:00",
@@ -8612,6 +8885,27 @@
    "desc": "Happy hour at Buckeye Bourbon House, the bourbon bar on East Gay Street in Downtown Columbus, runs Monday through Friday from 4 to 6pm.\n\nThe happy hour menu has spinach and artichoke dip and meatballs for $7, hummus and naan for $8, $7 cocktails including a classic Old Fashioned and a classic Manhattan, $3 domestic beer and $6 select wines.\n\nTimes and prices are from Buckeye Bourbon House’s own happy hour menu. Specials can change, so check before heading out.\n\nFull details: Buckeye Bourbon House on HappyHourHawk. More happy hours in Columbus."
   },
   {
+   "id": "vfc-33477",
+   "title": "A Very Merry Christmas Dinner at Valley View Hills Winery",
+   "start": "2026-12-18T17:00-05:00",
+   "end": "2026-12-18T22:00-05:00",
+   "allDay": false,
+   "venue": "29176 Klump Rd",
+   "address": "29176 Klump Road, Sugar Grove, OH, USA",
+   "town": "Sugar Grove",
+   "lat": 39.6379893,
+   "lon": -82.4686333,
+   "area": "Fairfield County",
+   "cost": "$50",
+   "costNum": 50,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/a-very-merry-christmas-dinner-at-valley-view-hills-winery/",
+   "source": "Visit Fairfield County",
+   "desc": "An evening of Christmas magic awaits! Join Valley View Hills Winery for a very special Christmas dinner with exceptional food, amazing wines, and the holiday season that comes together. Indulge in the sounds of live music by Casey Redmond as you celebrate the season.\n\n \n\nThe menu for the event has been selected.\n\nStarters: Bacon wrapped water chestnuts, Swedish meatballs, and three cheese stuffed mushrooms.\n\nSides: House salad, honey glazed carrots, rosemary red skin potatoes, and baked ziti.\n\nMains: Beef tenderloins with sauteed mushrooms and onions, and pork tenderloin with orange bourbon sauce.\n\n \n\nThis is a private ticketed event. Prepaid reservations are required. Last dinner reservation at 8 PM. Call 740-746-8704 to secure your reservation for $50 per person.\n\n \n\nVisit Valley View Hills Winery’s Facebook page for more information."
+  },
+  {
    "id": "vfc-32848",
    "title": "2nd Annual Christmas Dinner Fundraiser at Lancaster Camp Ground",
    "start": "2026-12-18T17:00-05:00",
@@ -8799,6 +9093,27 @@
    "url": "https://downtowncolumbus.com/event/wreath-making-at-wander-nights/2026-12-18/2/",
    "source": "Downtown Columbus",
    "desc": "Join us at The Holiday Shoppe during Wander Nights for a FREE wreath-making experience. Spend an hour creating something beautiful with your own hands, connecting with your neighbors, and making new holiday memories!\n\n \n\nPersonalize your wreath with festive greenery and handmade ceramic Christmas tree ornaments, thoughtfully crafted by Restalgic Atelier.\n\n \n\nWhat’s Included:\n\nOne holiday wreath to personalize and take home\n\nFestive greenery and decorative materials\n\nHandmade ceramic Christmas tree ornaments\n\nAll necessary tools and supplies\n\nCreative guidance from the Restalgic Atelier team\n\nRegister here!"
+  },
+  {
+   "id": "dtc-10025054",
+   "title": "The Mistletoe Lounge",
+   "start": "2026-12-18T18:00-05:00",
+   "end": "2026-12-18T23:00-05:00",
+   "allDay": false,
+   "venue": "Renaissance Columbus Downtown Hotel",
+   "address": "50 N 3rd St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/the-mistletoe-lounge/2026-12-18/",
+   "source": "Downtown Columbus",
+   "desc": "A pop up holiday speakeasy high above Columbus."
   },
   {
    "id": "vfc-32930",
@@ -9452,27 +9767,6 @@
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
-   "id": "scioto-10000560",
-   "title": "Wander Nights at Wanderlights",
-   "start": "2026-12-19T17:00-05:00",
-   "end": "2026-12-19T21:00-05:00",
-   "allDay": false,
-   "venue": "Bicentennial Park",
-   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": null,
-   "url": "https://www.sciotomile.com/event/wander-nights-at-wanderlights/2026-12-19/",
-   "source": "Scioto Mile",
-   "desc": "Take part in an ultra-festive holiday atmosphere and free activities while exploring all three Wanderlights stops. During Wander Nights, you’ll find complimentary hot chocolate and carousel rides at Columbus Commons, crackling fire pits at the Scioto Mile Fountain, special visits from Santa in the Lazarus Building galleria, and more!"
-  },
-  {
    "id": "vfc-32757",
    "title": "Once Upon a Christmas at The Pines at Buckeye Ridge",
    "start": "2026-12-19T17:30-05:00",
@@ -9555,6 +9849,27 @@
    "url": "https://downtowncolumbus.com/event/wreath-making-at-wander-nights/2026-12-19/2/",
    "source": "Downtown Columbus",
    "desc": "Join us at The Holiday Shoppe during Wander Nights for a FREE wreath-making experience. Spend an hour creating something beautiful with your own hands, connecting with your neighbors, and making new holiday memories!\n\n \n\nPersonalize your wreath with festive greenery and handmade ceramic Christmas tree ornaments, thoughtfully crafted by Restalgic Atelier.\n\n \n\nWhat’s Included:\n\nOne holiday wreath to personalize and take home\n\nFestive greenery and decorative materials\n\nHandmade ceramic Christmas tree ornaments\n\nAll necessary tools and supplies\n\nCreative guidance from the Restalgic Atelier team\n\nRegister here!"
+  },
+  {
+   "id": "dtc-10025055",
+   "title": "The Mistletoe Lounge",
+   "start": "2026-12-19T18:00-05:00",
+   "end": "2026-12-19T23:00-05:00",
+   "allDay": false,
+   "venue": "Renaissance Columbus Downtown Hotel",
+   "address": "50 N 3rd St, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/the-mistletoe-lounge/2026-12-19/",
+   "source": "Downtown Columbus",
+   "desc": "A pop up holiday speakeasy high above Columbus."
   },
   {
    "id": "gahanna-1848",
@@ -14302,6 +14617,27 @@
    "desc": "Move, Breathe & Reset : An all-inclusive yoga on the farm winter wellness experience. Join SunRay Farms, Paisley Yoga Project and Angie Gallis for a cozy, 90-minute wellness session featuring gentle yoga, mindful movement, fun-flavored coffee, and an adorable baby goat feed & cuddle experience—all included!\n\nTickets are $40 per person. You can purchase yours here at the link. It includes 60 minutes of yoga followed by 30 minutes of baby goat snuggles, refreshments, and time to unwind.\n\nVisit SunRay Farm’s Facebook page for more details."
   },
   {
+   "id": "vfc-33475",
+   "title": "Christmas Tree Recycling & Mulch Giveaway",
+   "start": "2027-01-09T10:00-05:00",
+   "end": "2027-01-09T12:30-05:00",
+   "allDay": false,
+   "venue": "Fairfield County Agriculture Center",
+   "address": "Fairfield County Agriculture Center, College Avenue, Lancaster, OH, USA",
+   "town": "Lancaster",
+   "lat": 39.7414644,
+   "lon": -82.5819591,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/christmas-tree-recycling-mulch-giveaway/",
+   "source": "Visit Fairfield County",
+   "desc": "Bring your Christmas tree to be recycled for free from 10 a.m. to 12 p.m. at the Fairfield County Agriculture Center! Stop by from 12 p.m. to 12:30 p.m. to take home the free mulch. Please ensure trees are clear of decorations. Don’t forget a bag and shovel if you’d like to take home mulch!"
+  },
+  {
    "id": "vfc-33357",
    "title": "Winter Hike Series with Fairfield County Park District",
    "start": "2027-01-09T10:00-05:00",
@@ -16807,6 +17143,27 @@
    "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27",
    "source": "City of Gahanna",
    "desc": "City Recognized Holiday - Closed https://www.gahanna.gov/calendar.aspx?EID=784"
+  },
+  {
+   "id": "worthington-9542",
+   "title": "Martin Luther King, Jr. Day Celebration",
+   "start": "2027-01-18T11:00-05:00",
+   "end": "2027-01-18T23:59-05:00",
+   "allDay": false,
+   "venue": "",
+   "address": "- Worthington United Methodist Church 600 High Street Worthington OH 43085",
+   "town": "Worthington",
+   "lat": 40.0931,
+   "lon": -83.018,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=28",
+   "source": "City of Worthington",
+   "desc": "Join the Worthington community to celebrate and honor Dr. Martin Luther King, Jr., at the annual celebration on Monday, January 18, 2026, at 11:00 AM at the Worthington United Methodist Church, 600 High Street. https://worthington.org/calendar.aspx?EID=9542"
   }
  ]
 }
