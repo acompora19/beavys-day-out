@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-04T18:06:50.977Z",
+ "generated": "2026-12-05T02:57:29.721Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
-   "rows": 217,
-   "kept": 166,
-   "ms": 6450
+   "rows": 218,
+   "kept": 165,
+   "ms": 8051
   },
   {
    "source": "Fairfield County District Library",
-   "rows": 121,
-   "kept": 121,
-   "ms": 643
+   "rows": 124,
+   "kept": 123,
+   "ms": 516
   },
   {
    "source": "Pickerington Public Library",
    "rows": 206,
-   "kept": 205,
-   "ms": 716
+   "kept": 201,
+   "ms": 704
   },
   {
    "source": "City of Canal Winchester",
-   "rows": 110,
-   "kept": 8,
-   "ms": 398
+   "rows": 109,
+   "kept": 7,
+   "ms": 384
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 312
+   "ms": 318
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 72
+   "ms": 90
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 14,
    "kept": 3,
-   "ms": 1722
+   "ms": 1394
   },
   {
    "source": "Downtown Columbus",
-   "rows": 227,
-   "kept": 225,
-   "ms": 35410
+   "rows": 228,
+   "kept": 226,
+   "ms": 47491
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 14,
-   "kept": 14,
-   "ms": 808
+   "kept": 13,
+   "ms": 750
   },
   {
    "source": "Metro Parks",
    "rows": 14,
-   "kept": 14,
-   "ms": 1647
+   "kept": 13,
+   "ms": 1605
   },
   {
    "source": "Columbus Commons",
    "rows": 52,
-   "kept": 51,
-   "ms": 1570
+   "kept": 52,
+   "ms": 2771
   },
   {
    "source": "Scioto Mile",
    "rows": 52,
-   "kept": 51,
-   "ms": 1579
+   "kept": 52,
+   "ms": 1920
   },
   {
    "source": "City of Gahanna",
    "rows": 78,
    "kept": 8,
-   "ms": 633
+   "ms": 580
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 74,
    "kept": 4,
-   "ms": 108
+   "ms": 91
   },
   {
    "source": "City of Grove City",
-   "rows": 8,
-   "kept": 8,
-   "ms": 256
+   "rows": 6,
+   "kept": 6,
+   "ms": 268
   },
   {
    "source": "City of Worthington",
    "rows": 85,
    "kept": 16,
-   "ms": 463
+   "ms": 531
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 20,
    "kept": 4,
-   "ms": 287
+   "ms": 296
   },
   {
    "source": "Standing freebies",
    "rows": 11,
    "kept": 11,
-   "ms": 10
+   "ms": 7
   }
  ],
  "events": [
@@ -364,90 +364,6 @@
    "desc": "Enjoy Columbus nostalgia and say hello to the Talking Tree in the former Lazarus display window at the Fran Ryan Center’s Season & Hue Exhibit. The exhibit will run from Dec. 4 to Jan. 11, 2027."
   },
   {
-   "id": "dtc-10017887",
-   "title": "Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors",
-   "start": "2026-12-04T10:00-05:00",
-   "end": "2026-12-04T17:00-05:00",
-   "allDay": false,
-   "venue": "National Veterans Memorial and Museum",
-   "address": "300 W Broad Street, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/portraits-of-courage-a-commander-in-chiefs-tribute-to-americas-warriors/2026-12-04/",
-   "source": "Downtown Columbus",
-   "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
-  },
-  {
-   "id": "fcdl-17881742",
-   "title": "Mobile Phones: Choosing the Right Phone and Plan for You",
-   "start": "2026-12-04T11:00-05:00",
-   "end": "2026-12-04T12:00-05:00",
-   "allDay": false,
-   "venue": "*Main Library · Boardroom (Lancaster)",
-   "address": "",
-   "town": "Lancaster",
-   "lat": null,
-   "lon": null,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17881742",
-   "source": "Fairfield County District Library",
-   "desc": "Interested in making the switch from flip phones to smartphones? Tired of dealing with an expensive smartphone that does more than you want? Join your Guiding Ohio Online Technology trainer for a discussion on mobile phone form factors, how to read smartphone specifications, and definitions of some common terms included in phone service plans. If you're ready to get a new phone or just interested in being a more informed shopper, this program is for you!\n\nThis project was made possible in part by the Institute of Museum and Library Services and the State Library of Ohio."
-  },
-  {
-   "id": "ppl-16833793",
-   "title": "Teen Hang",
-   "start": "2026-12-04T15:00-05:00",
-   "end": "2026-12-04T17:00-05:00",
-   "allDay": false,
-   "venue": "Sycamore Plaza Library · Learning Kitchen",
-   "address": "7861 Refugee Rd, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.9173,
-   "lon": -82.7918,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/16833793",
-   "source": "Pickerington Public Library",
-   "desc": "A great space for kids over 12 years old to hang out and relax after school. Enjoy a snack after school while you wait for practice or a ride home. \n\nCrafts: Bedazzling, bracelet-making, coloring pages, nail art, and more!\n\nVideo Games: Choose from a selection of PS5 video games always available (Madden ‘26, NBA 2K ‘26, DreamWorks All-Star Kart Racing, and NC ‘26) or choose something else from our video game collection! A Nintendo Switch is also available for those looking for a solo game or Mario Kart dual with a friend. \n\nTeen Hang follows the PLSD School Calendar. However, video games and craft supplies are available upon request when school is not in session. \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
-   "id": "ppl-16812659",
-   "title": "Crafternoon & Cinema",
-   "start": "2026-12-04T15:00-05:00",
-   "end": "2026-12-04T17:00-05:00",
-   "allDay": false,
-   "venue": "Sycamore Plaza Library · Meeting Room",
-   "address": "7861 Refugee Rd, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.9173,
-   "lon": -82.7918,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/16812659",
-   "source": "Pickerington Public Library",
-   "desc": "Relax into your weekend with a movie & crafts with friends. Our Teen Librarian will choose a family-friendly movie from our collection to show after school. If you’re a fan of Crafternoon, you will love this too! We will also have a special craft out for you to work on during the movie. Popcorn provided, as well!\n\nCheck out Final Friday: Karaoke & Chill for an extra special Friday event! \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
    "id": "vfc-31756",
    "title": "Pickerington Holiday Gathering and Tree Lighting",
    "start": "2026-12-04T16:00-05:00",
@@ -490,27 +406,6 @@
    "desc": "The first Friday night of every month in Lancaster just got a whole lot more interesting! The Downtown Lancaster Gallery Hop is back! Stop in one of the shops and see, or perhaps purchase, some of their local artists’ work. Participating businesses include Gay Fad Studios, the Ohio Glass Museum, Hall Pass Gallery (inside O’Huids Gaelic Pub), Mud Gallery, Rosechic Boutique, STUMP, Wayfarer Books, and Mermgoddess Tattoo. Lancaster and Fairfield County have produced some amazing artists and many of them are Fathom members. Come on out for a fun evening and show them your support!\n\n \n\n \n\n \n\nFor more information, please visit Fathom’s Facebook page."
   },
   {
-   "id": "ppl-17409923",
-   "title": "Friday Chill",
-   "start": "2026-12-04T16:00-05:00",
-   "end": "2026-12-04T17:30-05:00",
-   "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room A",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/17409923",
-   "source": "Pickerington Public Library",
-   "desc": "Friday Chill is a dedicated space for students in grades 7-12 to relax at the end of the school week. Stop by for a snack to refuel before extracurricular activities, or stick around and hang out with friends! Each week, we'll have a different craft, video game, movie screening, or other activity to fill your afternoon.\n\nFriday Chill follows the PLSD scheduled school calendar.\n\nFor specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
    "id": "crp-30858",
    "title": "Golden Hobby Gift Shop: Sip & Shop",
    "start": "2026-12-04T16:00-05:00",
@@ -530,69 +425,6 @@
    "url": "https://columbusrecparks.com/calendar/golden-hobby-gift-shop-sip-shop/",
    "source": "Columbus Recreation & Parks",
    "desc": "Join us on Friday, December 4, from 4-8 p.m. for the annual Sip & Shop at the Golden Hobby Gift Shop at the Fran Ryan Center. Find one-of-a-kind holiday gifts, festive decor and unique creations while supporting local senior artists! Admission is $1 at the door and includes a beverage.\n\nLearn more about the Golden Hobby Gift Shop."
-  },
-  {
-   "id": "crp-30862",
-   "title": "Season & Hue: Opening Reception",
-   "start": "2026-12-04T16:00-05:00",
-   "end": "2026-12-04T19:30-05:00",
-   "allDay": false,
-   "venue": "Fran Ryan Center",
-   "address": "865 E Capital S, Columbus, OH, 43204",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://columbusrecparks.com/calendar/season-hue-exhibition-opening-reception/",
-   "source": "Columbus Recreation & Parks",
-   "desc": "Join us at the Fran Ryan Center for the opening reception of Season & Hue on Dec. 4 from 4-7:30 pm. Enjoy Columbus nostalgia and say hello to the Talking Tree from the former Lazarus display window. The exhibit runs from Dec. 4 to Jan. 11, 2027."
-  },
-  {
-   "id": "grovecity-2745",
-   "title": "Mistletoe Market | Grove City Town Center",
-   "start": "2026-12-04T16:00-05:00",
-   "end": "2026-12-04T21:00-05:00",
-   "allDay": false,
-   "venue": "Town Center Park",
-   "address": "3359 Park St. Grove City OH 43123",
-   "town": "Grove City",
-   "lat": 39.8814,
-   "lon": -83.0929,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=35",
-   "source": "City of Grove City",
-   "desc": "https://www.grovecityohio.gov/calendar.aspx?EID=2745"
-  },
-  {
-   "id": "vfc-33432",
-   "title": "Pictures with Santa at The Moon and Molt",
-   "start": "2026-12-04T17:00-05:00",
-   "end": "2026-12-04T19:00-05:00",
-   "allDay": false,
-   "venue": "6 Lockville Rd",
-   "address": "6 Lockville Rd, Pickerington, OH, USA",
-   "town": "Pickerington",
-   "lat": 39.8838893,
-   "lon": -82.7529399,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/pictures-with-santa-at-the-moon-and-molt/",
-   "source": "Visit Fairfield County",
-   "desc": "Stop in at The Molt and Moon during the 2026 Pickerington Village Holiday Gathering for pictures with Santa! There will be plenty of holiday cheer and fun for the whole family. Tell the big guy what you want for Christmas and then enjoy the festivities around town.\n\nSee The Molt and Moon’s Facebook page for more information."
   },
   {
    "id": "vfc-33381",
@@ -763,27 +595,6 @@
    "desc": "Gay & High Streets are transforming into a winter wonderland at this FREE festival on December 4! From stunning ice sculptures and gallery hopping to seasonal cocktails, live music, and holiday shopping, you won’t want to miss this extra festive night in the Gay Street Neighborhood! Plus, get to the event on the covered trolley from any Wander Nights stop (📍Columbus Commons, Lazarus Building, Bicentennial Park). \n\nCheck out the participating businesses and offerings!\n\nFood & Beverages: \n\nHank’s Low Country Seafood: hot chocolate, hot toddy, hushpuppies, and she crab soup\n\nChouette: mulled wine, hot toddy, and other light bites\n\nSpeck: fried olives, lemon cookies, red and white wines, warm cocktails, and pistachiochello \n\nThe Citizens Trust: egg nog and warm bourbon cider\n\nBuckeye Bourbon House: happy hour pricing and specialty cocktails\n\nGalleries & Retail: \n\nRestalgic: ornament making\n\nArtisans &: specialty holiday collection, live pianist, complimentary gift wrapping on purchases over $50\n\nzerOz Wallets\n\nLe Masseur\n\nChaos Contemporary Craft: vintage pop up shop and artists from the Art Quilt Alliance\n\nSarah Gormley Gallery \n\nYao Cheng Design: wrapping paper and holiday gift bags"
   },
   {
-   "id": "mp-10004109",
-   "title": "Luminary Hikes",
-   "start": "2026-12-04T17:00-05:00",
-   "end": "2026-12-04T19:00-05:00",
-   "allDay": false,
-   "venue": "Chestnut Ridge",
-   "address": "8445 Winchester Rd NW, Carroll, OH, 43112",
-   "town": "Carroll",
-   "lat": null,
-   "lon": null,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "https://www.metroparks.net/event/luminary-hikes-3/2026-12-04/",
-   "source": "Metro Parks",
-   "desc": "Join us for evening lantern hikes at Chestnut Ridge as a part of our annual Winter Hike Series!\n\nLearn more about the Winter Hike Series here!"
-  },
-  {
    "id": "scioto-10000575",
    "title": "Wanderlights",
    "start": "2026-12-04T17:00-05:00",
@@ -845,27 +656,6 @@
    "url": "https://visitfairfieldcounty.org/events/kids-christmas-party-at-4-seasons-event-center/",
    "source": "Visit Fairfield County",
    "desc": "Get ready for an evening filled with Christmas magic, laughter, excitement, and unforgettable memories! 4 Seasons Event Center in Lancaster, Ohio, is excited to host a special Kids’ Christmas Party for the children and families in the community! They’ve planned a fun-filled evening featuring 9 exciting games, 8 creative Christmas crafts, pictures, snacks, prizes, and lots of holiday surprises! There’s something for every child to enjoy! Simply bring a canned food item to help support the local homeless shelter as your admission. It’s a wonderful opportunity to teach children the joy of giving while having a fantastic time! Their goal is simple – to bring the community together, put smiles on children’s faces, and create special Christmas memories that will last a lifetime!\n\n \n\nFor more information, please visit 4 Seasons Event Center’s Facebook page."
-  },
-  {
-   "id": "cw-3123",
-   "title": "Christmas in the Village",
-   "start": "2026-12-04T18:00-05:00",
-   "end": "2026-12-04T21:00-05:00",
-   "allDay": false,
-   "venue": "Historic Downtown Canal Winchester",
-   "address": "Canal Winchester OH 43110",
-   "town": "Canal Winchester",
-   "lat": 39.8428,
-   "lon": -82.8046,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
-   "source": "City of Canal Winchester",
-   "desc": "https://www.canalwinchesterohio.gov/calendar.aspx?EID=3123"
   },
   {
    "id": "dtc-1047053",
@@ -973,27 +763,6 @@
    "desc": "Celebrate the season with complimentary live music and seasonal cocktails in The Trade Room from 7-9pm. Event is free, reserve your spot at the links below:\n\nDecember 4: Music from Honey & Blue\n\nDecember 11: Music from Sydney McSweeney Trio\n\nDecember 18: Music from Renee Dion + band"
   },
   {
-   "id": "dtc-10025041",
-   "title": "Cathedral Choir Performances",
-   "start": "2026-12-04T19:00-05:00",
-   "end": null,
-   "allDay": false,
-   "venue": "St. Joseph Cathedral",
-   "address": "212 East Broad Street, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/cathedral-choir-performances/2026-12-04/",
-   "source": "Downtown Columbus",
-   "desc": "Experience performances by various choirs this holiday season, alongside the lifesize Nativity scene at the cathedral. \n\nFriday, December 4- Ensemble Una Voce\n\nSaturday, December 5- Columbus International Children’s Choir\n\nFriday, December 11- Urban Strings of Columbus\n\nSaturday, December 12- Columbus St. Margaret of Cortona Church Choir\n\nFriday, December 18- Columbus St. Patrick Church Choir\n\nSaturday, December 19- Luces Stellarum"
-  },
-  {
    "id": "dtc-10025057",
    "title": "Home for the Holidays",
    "start": "2026-12-04T19:00-05:00",
@@ -1013,27 +782,6 @@
    "url": "https://downtowncolumbus.com/event/home-for-the-holidays/2026-12-04/",
    "source": "Downtown Columbus",
    "desc": "Come home for the holidays with the Columbus Jazz. Byron and the band are back with the jazz favorites you know by heart and the joyful spirit you wait for all year. And in a very special feature, the great Bobby Floyd leads a heartfelt set from A Charlie Brown Christmas, bringing the timeless music of Vince Guaraldi to life. Santa joins the festivities, adding a touch of magic for audiences of all ages. Nothing says the holidays in Columbus quite like this beloved swinging annual tradition."
-  },
-  {
-   "id": "grovecity-2744",
-   "title": "Grove City Christmas Parade & Tree Lighting",
-   "start": "2026-12-04T19:00-05:00",
-   "end": "2026-12-04T20:00-05:00",
-   "allDay": false,
-   "venue": "",
-   "address": "- 4035 Broadway Grove City OH 43123",
-   "town": "Grove City",
-   "lat": 39.8814,
-   "lon": -83.0929,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=35",
-   "source": "City of Grove City",
-   "desc": "https://www.grovecityohio.gov/calendar.aspx?EID=2744"
   },
   {
    "id": "vfc-26561",
@@ -1876,7 +1624,7 @@
    "desc": "https://www.reynoldsburg.gov/calendar.aspx?EID=1415"
   },
   {
-   "id": "recurring-short-north-gallery-hop-2026-12-05",
+   "id": "recurring-short-north-gallery-hop-2026-12-04",
    "title": "Short North Gallery Hop",
    "start": "2026-12-05T16:00-05:00",
    "end": "2026-12-05T20:00-05:00",
@@ -2025,27 +1773,6 @@
    "url": "https://www.sciotomile.com/event/wanderlights/2026-12-05/",
    "source": "Scioto Mile",
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
-  },
-  {
-   "id": "scioto-10000556",
-   "title": "Wander Nights at Wanderlights",
-   "start": "2026-12-05T17:00-05:00",
-   "end": "2026-12-05T21:00-05:00",
-   "allDay": false,
-   "venue": "Bicentennial Park",
-   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": null,
-   "url": "https://www.sciotomile.com/event/wander-nights-at-wanderlights/2026-12-05/",
-   "source": "Scioto Mile",
-   "desc": "Take part in an ultra-festive holiday atmosphere and free activities while exploring all three Wanderlights stops. During Wander Nights, you’ll find complimentary hot chocolate and carousel rides at Columbus Commons, crackling fire pits at the Scioto Mile Fountain, special visits from Santa in the Lazarus Building galleria, and more!"
   },
   {
    "id": "vfc-33265",
@@ -2321,7 +2048,7 @@
    "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-06",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-05",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-06T10:00-05:00",
    "end": "2026-12-06T17:00-05:00",
@@ -2346,7 +2073,7 @@
    ]
   },
   {
-   "id": "recurring-community-day-at-franklin-park-conservatory-2026-12-06",
+   "id": "recurring-community-day-at-franklin-park-conservatory-2026-12-05",
    "title": "Community Day at Franklin Park Conservatory",
    "start": "2026-12-06T10:00-05:00",
    "end": "2026-12-06T17:00-05:00",
@@ -3272,6 +2999,27 @@
    "url": "https://pickeringtonlibrary.libnet.info/event/16833795",
    "source": "Pickerington Public Library",
    "desc": "A great space for kids over 12 years old to hang out and relax after school. Enjoy a snack after school while you wait for practice or a ride home. \n\nCrafts: Bedazzling, bracelet-making, coloring pages, nail art, and more!\n\nVideo Games: Choose from a selection of PS5 video games always available (Madden ‘26, NBA 2K ‘26, DreamWorks All-Star Kart Racing, and NC ‘26) or choose something else from our video game collection! A Nintendo Switch is also available for those looking for a solo game or Mario Kart dual with a friend. \n\nTeen Hang follows the PLSD School Calendar. However, video games and craft supplies are available upon request when school is not in session. \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "fcdl-18082600",
+   "title": "Teen Book Club",
+   "start": "2026-12-08T16:00-05:00",
+   "end": "2026-12-08T17:00-05:00",
+   "allDay": false,
+   "venue": "Bremen Branch Library · Meeting Room (Bremen)",
+   "address": "220 Marietta St, Bremen, OH 43107",
+   "town": "Bremen",
+   "lat": 39.7066,
+   "lon": -82.4258,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://www.fcdlibrary.org/event/18082600",
+   "source": "Fairfield County District Library",
+   "desc": "Have you just read a great book? Bring it with you and share what you liked about it! You bring the discussion and we'll bring the snacks. No registration necessary."
   },
   {
    "id": "ppl-17409120",
@@ -5143,27 +4891,6 @@
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
-   "id": "scioto-10000557",
-   "title": "Wander Nights at Wanderlights",
-   "start": "2026-12-11T17:00-05:00",
-   "end": "2026-12-11T21:00-05:00",
-   "allDay": false,
-   "venue": "Bicentennial Park",
-   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": null,
-   "url": "https://www.sciotomile.com/event/wander-nights-at-wanderlights/2026-12-11/",
-   "source": "Scioto Mile",
-   "desc": "Take part in an ultra-festive holiday atmosphere and free activities while exploring all three Wanderlights stops. During Wander Nights, you’ll find complimentary hot chocolate and carousel rides at Columbus Commons, crackling fire pits at the Scioto Mile Fountain, special visits from Santa in the Lazarus Building galleria, and more!"
-  },
-  {
    "id": "vfc-32754",
    "title": "Once Upon a Christmas at The Pines at Buckeye Ridge",
    "start": "2026-12-11T17:30-05:00",
@@ -6151,6 +5878,27 @@
    "desc": "A family friendly event! Step into the holiday hilarity of Uptown Scrooge: Abridged!, Good Medicine Productions’ wildly interactive twist on Charles Dickens’ beloved classic. This isn’t a show where you sit quietly in the dark—it’s a Christmas party where the audience becomes part of the story.\n\nFilled with quick wit, outrageous characters, live music, and joyful audience participation, Uptown Scrooge delivers all the heart of Dickens with a healthy dose of laughter. Whether you’re cheering on Tiny Tim, booing Nephew Fred or finding yourself unexpectedly pulled into the action, every performance is a one-of-a-kind experience.\n\nPerfect for families, homeschool groups, date nights, office parties, and anyone looking to laugh their way into the Christmas spirit, Uptown Scrooge:Abridged! reminds us that it’s never too late to choose generosity, joy & silliness."
   },
   {
+   "id": "dtc-1047500",
+   "title": "NWSL Fan Fest",
+   "start": "2026-12-12T15:00-05:00",
+   "end": "2026-12-12T19:00-05:00",
+   "allDay": false,
+   "venue": "ScottsMiracle-Gro Field",
+   "address": "96 Columbus Crew Way, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/nwsl-fan-fest/",
+   "source": "Downtown Columbus",
+   "desc": "Be there live on December 12 from 3:00 p.m. to 7:00 p.m. to see our official look up close, obsess over the very first drop of exclusive team gear and celebrate with a day packed full of live music, amazing energy and family-friendly fun. The secret drops Monday. The party starts Saturday at ScottsMiracle-Gro Field. Trust us, you’ll want to be there. \n\nThe event features:\n\nHeadline performance by O.A.R\n\nLocal vendors from Not Your Mama’s Craft Market\n\nMusic from local DJ, Bella Grazia\n\nSynthetic ice rink\n\nFree family activities\n\nAnd more!\n\nRSVP for free!"
+  },
+  {
    "id": "vfc-33075",
    "title": "Wild Wreathmaking at Mambourg Park",
    "start": "2026-12-12T16:00-05:00",
@@ -6634,7 +6382,7 @@
    "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-13",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-12",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-13T10:00-05:00",
    "end": "2026-12-13T17:00-05:00",
@@ -9767,6 +9515,27 @@
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
+   "id": "scioto-10000560",
+   "title": "Wander Nights at Wanderlights",
+   "start": "2026-12-19T17:00-05:00",
+   "end": "2026-12-19T21:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wander-nights-at-wanderlights/2026-12-19/",
+   "source": "Scioto Mile",
+   "desc": "Take part in an ultra-festive holiday atmosphere and free activities while exploring all three Wanderlights stops. During Wander Nights, you’ll find complimentary hot chocolate and carousel rides at Columbus Commons, crackling fire pits at the Scioto Mile Fountain, special visits from Santa in the Lazarus Building galleria, and more!"
+  },
+  {
    "id": "vfc-32757",
    "title": "Once Upon a Christmas at The Pines at Buckeye Ridge",
    "start": "2026-12-19T17:30-05:00",
@@ -10082,7 +9851,7 @@
    "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-20",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-19",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-20T10:00-05:00",
    "end": "2026-12-20T17:00-05:00",
@@ -11556,7 +11325,7 @@
    "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-27",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-26",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-27T10:00-05:00",
    "end": "2026-12-27T17:00-05:00",
@@ -12862,7 +12631,7 @@
    "desc": "Family storytimes are early literacy programs designed for children (typically ages 0-6) and their caregivers. They feature a dynamic mix of read-aloud books, songs, rhymes, and movement activities meant to expand imaginations and build cooperative skills in a welcoming environment.\n\nThe Big Book Nook is located at 624 W. 5th Ave. Lancaster, Ohio."
   },
   {
-   "id": "recurring-short-north-gallery-hop-2027-01-02",
+   "id": "recurring-short-north-gallery-hop-2027-01-01",
    "title": "Short North Gallery Hop",
    "start": "2027-01-02T16:00-05:00",
    "end": "2027-01-02T20:00-05:00",
@@ -12971,7 +12740,7 @@
    "desc": "Cheer on the Columbus Blue Jackets in this regular season game at Nationwide Arena!\n\nGet tickets here!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-03",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-02",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -12996,7 +12765,7 @@
    ]
   },
   {
-   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-03",
+   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-02",
    "title": "Community Day at Franklin Park Conservatory",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -13460,6 +13229,27 @@
    "url": "https://downtowncolumbus.com/event/happy-hour-at-buckeye-bourbon-house/2027-01-05/",
    "source": "Downtown Columbus",
    "desc": "Happy hour at Buckeye Bourbon House, the bourbon bar on East Gay Street in Downtown Columbus, runs Monday through Friday from 4 to 6pm.\n\nThe happy hour menu has spinach and artichoke dip and meatballs for $7, hummus and naan for $8, $7 cocktails including a classic Old Fashioned and a classic Manhattan, $3 domestic beer and $6 select wines.\n\nTimes and prices are from Buckeye Bourbon House’s own happy hour menu. Specials can change, so check before heading out.\n\nFull details: Buckeye Bourbon House on HappyHourHawk. More happy hours in Columbus."
+  },
+  {
+   "id": "fcdl-18095868",
+   "title": "After School Art: Axolotl Shrinky Dinks",
+   "start": "2027-01-05T16:30-05:00",
+   "end": "2027-01-05T17:30-05:00",
+   "allDay": false,
+   "venue": "Bremen Branch Library",
+   "address": "220 Marietta St, Bremen, OH 43107",
+   "town": "Bremen",
+   "lat": 39.7066,
+   "lon": -82.4258,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://www.fcdlibrary.org/event/18095868",
+   "source": "Fairfield County District Library",
+   "desc": "Using special plastic sheets, we will color, cut out and shrink our designs to make charms or keychains. Register online, on our app, or by calling the Bremen Branch at 740-569-7246."
   },
   {
    "id": "dtc-10022722",
@@ -14827,7 +14617,7 @@
    "desc": "The Little Black Fish is an original interdisciplinary performance that brings a beloved Persian story to life through textile art, bilingual storytelling, music, movement, and light. Inspired by Samad Behrangi’s celebrated tale of a small fish who leaves the safety of a narrow stream in search of the wider world, the performance explores themes of curiosity, courage, transformation, and independent thought. \n \nAt the heart of the production is a 20-foot-long handcrafted textile tapestry river, created using embroidery, fabric collage, and layered transparent materials inspired by Persian textile traditions and the original illustrations of Farshid Mesghali. As performers animate the textile through movement, light, and sound, the stitched imagery transforms into a living storytelling landscape. \n \nThe Little Black Fish reimagines tapestry as a dynamic storytelling medium and introduces audiences to one of the most influential works of modern Persian literature. https://worthington.org/calendar.aspx?EID=9455"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-10",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-09",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-10T10:00-05:00",
    "end": "2027-01-10T17:00-05:00",
@@ -15461,6 +15251,27 @@
    "desc": "Can you imagine living in the last Ice Age? What did the earth look like? What kinds of animals were there? Explore these questions and more with activities and crafts.\n\nRegister online, on our app, by by calling (740) 969-2785"
   },
   {
+   "id": "fcdl-18082601",
+   "title": "Teen Book Club",
+   "start": "2027-01-12T16:00-05:00",
+   "end": "2027-01-12T17:00-05:00",
+   "allDay": false,
+   "venue": "Bremen Branch Library",
+   "address": "220 Marietta St, Bremen, OH 43107",
+   "town": "Bremen",
+   "lat": 39.7066,
+   "lon": -82.4258,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://www.fcdlibrary.org/event/18082601",
+   "source": "Fairfield County District Library",
+   "desc": "Have you just read a great book? Bring it with you and share what you liked about it! You bring the discussion and we'll bring the snacks. No registration necessary."
+  },
+  {
    "id": "ppl-17409125",
    "title": "Board Game Club",
    "start": "2027-01-12T16:00-05:00",
@@ -15508,7 +15319,7 @@
    "start": "2027-01-12T16:30-05:00",
    "end": "2027-01-12T17:30-05:00",
    "allDay": false,
-   "venue": "Bremen Branch Library · Meeting Room (Bremen)",
+   "venue": "Bremen Branch Library",
    "address": "220 Marietta St, Bremen, OH 43107",
    "town": "Bremen",
    "lat": 39.7066,
@@ -17036,7 +16847,7 @@
    "desc": "America’s LARGEST interactive true crime mystery dinner show is now playing in Columbus, OH!\n\nAt The Dinner Detective Murder Mystery Dinner Show, you’ll tackle a challenging crime while you feast on a fantastic dinner. Just beware! The criminal is lurking somewhere in the room, and you may find yourself as a Prime Suspect before you know it!\n\nEach admission includes our fantastic dinner, mystery entertainment, wait staff gratuity, prize package for Top Sleuth, and much more!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-17",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-16",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-17T10:00-05:00",
    "end": "2027-01-17T17:00-05:00",
@@ -17164,6 +16975,69 @@
    "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=28",
    "source": "City of Worthington",
    "desc": "Join the Worthington community to celebrate and honor Dr. Martin Luther King, Jr., at the annual celebration on Monday, January 18, 2026, at 11:00 AM at the Worthington United Methodist Church, 600 High Street. https://worthington.org/calendar.aspx?EID=9542"
+  },
+  {
+   "id": "dtc-10024828",
+   "title": "Happy Hour at Buckeye Bourbon House",
+   "start": "2027-01-18T16:00-05:00",
+   "end": "2027-01-18T18:00-05:00",
+   "allDay": false,
+   "venue": "Buckeye Bourbon House",
+   "address": "36 E Gay Street, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "$3–$8",
+   "costNum": 3,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/happy-hour-at-buckeye-bourbon-house/2027-01-18/",
+   "source": "Downtown Columbus",
+   "desc": "Happy hour at Buckeye Bourbon House, the bourbon bar on East Gay Street in Downtown Columbus, runs Monday through Friday from 4 to 6pm.\n\nThe happy hour menu has spinach and artichoke dip and meatballs for $7, hummus and naan for $8, $7 cocktails including a classic Old Fashioned and a classic Manhattan, $3 domestic beer and $6 select wines.\n\nTimes and prices are from Buckeye Bourbon House’s own happy hour menu. Specials can change, so check before heading out.\n\nFull details: Buckeye Bourbon House on HappyHourHawk. More happy hours in Columbus."
+  },
+  {
+   "id": "dtc-10022735",
+   "title": "FREE Wanderlights",
+   "start": "2027-01-18T17:00-05:00",
+   "end": "2027-01-18T22:00-05:00",
+   "allDay": false,
+   "venue": "",
+   "address": "OH",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/free-wanderlights-2/2027-01-18/",
+   "source": "Downtown Columbus",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Bicentennial Park. Wander your way through the kaleidoscope of color in the heart of Downtown Columbus. Learn more about Wanderlights here! \n\nPlus, during Wander Nights at Wanderlights, find an ultra-festive atmosphere on Fridays and Saturdays from December 4 – 19."
+  },
+  {
+   "id": "scioto-10000620",
+   "title": "Wanderlights",
+   "start": "2027-01-18T17:00-05:00",
+   "end": "2027-01-18T22:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wanderlights/2027-01-18/",
+   "source": "Scioto Mile",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   }
  ]
 }
