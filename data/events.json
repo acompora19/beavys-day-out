@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-06T12:08:29.221Z",
+ "generated": "2026-12-06T22:24:46.444Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
    "rows": 218,
-   "kept": 142,
-   "ms": 8174
+   "kept": 138,
+   "ms": 5367
   },
   {
    "source": "Fairfield County District Library",
    "rows": 124,
    "kept": 124,
-   "ms": 577
+   "ms": 323
   },
   {
    "source": "Pickerington Public Library",
    "rows": 209,
    "kept": 209,
-   "ms": 598
+   "ms": 390
   },
   {
    "source": "City of Canal Winchester",
    "rows": 108,
-   "kept": 6,
-   "ms": 352
+   "kept": 7,
+   "ms": 283
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 281
+   "ms": 191
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 72
+   "ms": 49
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 2,
-   "ms": 1293
+   "ms": 213
   },
   {
    "source": "Downtown Columbus",
    "rows": 203,
-   "kept": 201,
-   "ms": 11622
+   "kept": 203,
+   "ms": 28534
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 7,
    "kept": 7,
-   "ms": 717
+   "ms": 619
   },
   {
    "source": "Metro Parks",
    "rows": 12,
    "kept": 12,
-   "ms": 1646
+   "ms": 1769
   },
   {
    "source": "Columbus Commons",
    "rows": 50,
-   "kept": 49,
-   "ms": 2104
+   "kept": 50,
+   "ms": 1118
   },
   {
    "source": "Scioto Mile",
    "rows": 50,
-   "kept": 49,
-   "ms": 1218
+   "kept": 50,
+   "ms": 898
   },
   {
    "source": "City of Gahanna",
    "rows": 76,
    "kept": 6,
-   "ms": 646
+   "ms": 284
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 74,
    "kept": 4,
-   "ms": 82
+   "ms": 68
   },
   {
    "source": "City of Grove City",
-   "rows": 3,
-   "kept": 3,
-   "ms": 266
+   "rows": 2,
+   "kept": 2,
+   "ms": 152
   },
   {
    "source": "City of Worthington",
    "rows": 83,
    "kept": 14,
-   "ms": 615
+   "ms": 204
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 281
+   "ms": 207
   },
   {
    "source": "Standing freebies",
    "rows": 10,
    "kept": 10,
-   "ms": 6
+   "ms": 5
   }
  ],
  "events": [
@@ -280,48 +280,6 @@
    "desc": "Join Hometown Holidays in Baltimore, Ohio for a festive holiday celebration like no other! Mark your calendars for December 5th-6th, because Santa Claus is coming to town, and he’s bringing the magic of the season with him! Enjoy thousands of twinkling lights rolling through town, local businesses spreading plenty of holiday cheer, festive fun, surprises, and maybe a little Christmas magic!\n\n \n\nFind more Hometown Holidays activities and events on the Baltimore, Ohio Facebook page."
   },
   {
-   "id": "vfc-33069",
-   "title": "Bend & Brew at Double Edge Brewing",
-   "start": "2026-12-06T10:00-05:00",
-   "end": "2026-12-06T11:00-05:00",
-   "allDay": false,
-   "venue": "158 W Chestnut St",
-   "address": "158 West Chestnut Street, Lancaster, Ohio 43130, United States of America",
-   "town": "Lancaster",
-   "lat": 39.7123144,
-   "lon": -82.6041679,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/bend-brew-at-double-edge-brewing/",
-   "source": "Visit Fairfield County",
-   "desc": "Join Dr. Monica for Yoga on Sunday, December 6th at 10 a.m. at Double Edge Brewing Co! Dr. Monica has over 8 years of experience treating patients and practicing physical medicine. Her classes take a biomechanical, body-aware approach to yoga. Think less about memorizing poses and more about getting the most out of every stretch. Expect clear verbal cues, helpful visualizations, and intentional breathwork. All skill levels are welcome! This is a ticketed event and there is a limited number of participants per class. Purchasing your ticket solidifies your place in the class. Drinks are sold separately and can be bought after class directly from Double Edge. They offer non-alcoholic, mocktails, ciders, seltzers and beer.\n\nPromotional image for Double Edge Brewing’s Facebook page."
-  },
-  {
-   "id": "vfc-32805",
-   "title": "Fused Glass Holiday Classes at the Ohio Glass Museum",
-   "start": "2026-12-06T10:00-05:00",
-   "end": "2026-12-06T12:00-05:00",
-   "allDay": false,
-   "venue": "124 W Main St",
-   "address": "124 West Main Street, Lancaster, Ohio 43130, United States of America",
-   "town": "Lancaster",
-   "lat": 39.7134997,
-   "lon": -82.60296450000001,
-   "area": "Fairfield County",
-   "cost": "$55",
-   "costNum": 55,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/2026-12-06-fused-glass-holiday-classes-at-the-ohio-glass-museum/",
-   "source": "Visit Fairfield County",
-   "desc": "Design your own snowman, candy cane, or gingerbread man with crushed glass frit, round dots, stringers, and some Dicro glass to add some extra sparkle to this holiday season at the Ohio Glass Museum! Tickets are $55 per person with groups of up to 6. Please enter through the glass double doors in the front of the building. Walk through the front lobby and take the elevator to the lower level and it will take you straight into the Fused Glass Department. Purchase your tickets online today before they sell out!\n\n \n\nFor more information, please visit the Ohio Glass Museum’s Facebook page."
-  },
-  {
    "id": "dtc-10017889",
    "title": "Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors",
    "start": "2026-12-06T10:00-05:00",
@@ -393,27 +351,6 @@
    ]
   },
   {
-   "id": "vfc-33182",
-   "title": "Free Needle Felt Open Studio at Mud Gallery",
-   "start": "2026-12-06T11:00-05:00",
-   "end": "2026-12-06T14:00-05:00",
-   "allDay": false,
-   "venue": "123 N Columbus St",
-   "address": "123 North Columbus Street, Lancaster, Ohio 43130, United States",
-   "town": "Lancaster",
-   "lat": 39.714615,
-   "lon": -82.60466339999999,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/free-needle-felt-open-studio-at-mud-gallery/",
-   "source": "Visit Fairfield County",
-   "desc": "Needle Felt Open Studio at Mud Gallery on Sunday, December 6th is free and designed as a space to gather and needle-felt with others. Bring your own supplies and learn from and be inspired by each other! Mud Gallery also has a small selection of wool, needles, felting pads, and kits available for purchase.\n\n \n\nFor more information, please visit Mud Gallery’s Facebook page."
-  },
-  {
    "id": "vfc-33443",
    "title": "Its Beginning To Look A Latte Like Christmas with Juniper & Ivy Coffeehouse",
    "start": "2026-12-06T12:00-05:00",
@@ -435,27 +372,6 @@
    "desc": "Juniper & Ivy is getting into the holiday spirit with free face painting featuring a very talented artist! Bring the kids, grab your favorite drink, and come help them celebrate 10 years of Hometown Holidays. The kids can leave with a little Christmas magic on their cheeks while the grown-ups enjoy one of Juniper & Ivy’s fantastic drinks.\n\nKeep an eye out for a possible specialty drink!\n\nFree face painting: 12:00–6:00 PM\n\nJuniper & Ivy opens at 7AM\n\nVisit Juniper & Ivy’s Facebook page for more information."
   },
   {
-   "id": "vfc-33210",
-   "title": "Needle Felt Ornaments Playshop at Mud Gallery",
-   "start": "2026-12-06T12:00-05:00",
-   "end": "2026-12-06T14:00-05:00",
-   "allDay": false,
-   "venue": "123 N Columbus St",
-   "address": "123 North Columbus Street, Lancaster, Ohio 43130, United States",
-   "town": "Lancaster",
-   "lat": 39.714615,
-   "lon": -82.60466339999999,
-   "area": "Fairfield County",
-   "cost": "$55",
-   "costNum": 55,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/needle-felt-ornaments-playshop-at-mud-gallery/",
-   "source": "Visit Fairfield County",
-   "desc": "Join Mud Gallery in making needle-felted ornaments! You will learn the basics of needle felting with step-by-step instructions. You’ll have everything you need to make ornaments of your own design, or copy one of theirs.\n\nYou will get a kit with colored wool, special felting needles, and a felting pad for you to keep so you can make more later! Tickets are $55 and can be purchased at the link here.\n\nThey are in the DORA district- alcoholic beverages allowed.\n\nVisit the Mud Gallery Facebook page to see further details!"
-  },
-  {
    "id": "vfc-26480",
    "title": "A Rock Mill Holiday",
    "start": "2026-12-06T13:00-05:00",
@@ -475,27 +391,6 @@
    "url": "https://visitfairfieldcounty.org/events/a-rock-mill-holiday/",
    "source": "Visit Fairfield County",
    "desc": "Take a break from the hustle and bustle of the holiday season with a visit to this historical site – Stebelton Park at Rock Mill – a restored gristmill from the early 1800s. Cookies and hot drinks will be served. The park is open year-round during daylight hours. The mill, though, is only open during “Rock Mill Days” or special events such as this one. The 2026 season has ended but will resume in 2027.\n\nRock Mill stands at least 90’ above the gorge of Hocking River Falls. In 1905, it closed for business and fell into disrepair. After a decade-long restoration effort ending in 2017, it roared to life and milled grain again for the first time in over 100 years! Come see this amazing piece of history, enjoy the view from Rock Mill Covered Bridge and the beautiful setting! Bring your own drinking water. Potable water is not available at this location. There is no heat inside the mill so be sure to dress for the weather, including footwear. Pets are welcome in the park but are not allowed inside Rock Mill. Pets must be under control at all times and on a leash no longer than 6’. For the health and safety of all, pick up and properly dispose of pets’ waste.\n\nFor more information, please "
-  },
-  {
-   "id": "grovecity-2749",
-   "title": "Cram the Cruiser Toy Drive",
-   "start": "2026-12-06T13:00-05:00",
-   "end": "2026-12-06T16:00-05:00",
-   "allDay": false,
-   "venue": "Grove City United Methodist Church",
-   "address": "2684 Columbus St. Grove City OH 43123",
-   "town": "Grove City",
-   "lat": 39.8814,
-   "lon": -83.0929,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=35",
-   "source": "City of Grove City",
-   "desc": "https://www.grovecityohio.gov/calendar.aspx?EID=2749"
   },
   {
    "id": "vfc-32752",
@@ -15732,6 +15627,90 @@
    "url": "https://downtowncolumbus.com/event/november-project-scioto-mile-free-workout/2027-01-20/",
    "source": "Downtown Columbus",
    "desc": "November Project is a free outside fitness group that started in Boston in 2011 to break down barriers to movement! Now in 53 cities around the globe, we create free, fun, scalable (adjustable to your fitness level) workouts for all ages – and doggos!\n\nOur workout starts at 6:14a every Wednesday morning in Genoa Park on the Scioto Mile (on the steps behind COSI). We work out for 45 minutes together until 7am, then walk down to One Line Coffee to hang out before work!\n\nCome join us if you’re an off-the-couch fitness newbie, a runner looking to cross-train, or any fitness level in between, we’d love to see you!"
+  },
+  {
+   "id": "cw-2930",
+   "title": "Kid Zone",
+   "start": "2027-01-20T09:00-05:00",
+   "end": "2027-01-20T11:00-05:00",
+   "allDay": false,
+   "venue": "",
+   "address": "- City Hall Council Chambers 45 E. Waterloo Street Canal Winchester OH 43110",
+   "town": "Canal Winchester",
+   "lat": 39.8428,
+   "lon": -82.8046,
+   "area": "Fairfield County",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": true,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "City of Canal Winchester",
+   "desc": "https://www.canalwinchesterohio.gov/calendar.aspx?EID=2930"
+  },
+  {
+   "id": "dtc-10024830",
+   "title": "Happy Hour at Buckeye Bourbon House",
+   "start": "2027-01-20T16:00-05:00",
+   "end": "2027-01-20T18:00-05:00",
+   "allDay": false,
+   "venue": "Buckeye Bourbon House",
+   "address": "36 E Gay Street, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "$3–$8",
+   "costNum": 3,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/happy-hour-at-buckeye-bourbon-house/2027-01-20/",
+   "source": "Downtown Columbus",
+   "desc": "Happy hour at Buckeye Bourbon House, the bourbon bar on East Gay Street in Downtown Columbus, runs Monday through Friday from 4 to 6pm.\n\nThe happy hour menu has spinach and artichoke dip and meatballs for $7, hummus and naan for $8, $7 cocktails including a classic Old Fashioned and a classic Manhattan, $3 domestic beer and $6 select wines.\n\nTimes and prices are from Buckeye Bourbon House’s own happy hour menu. Specials can change, so check before heading out.\n\nFull details: Buckeye Bourbon House on HappyHourHawk. More happy hours in Columbus."
+  },
+  {
+   "id": "dtc-10022737",
+   "title": "FREE Wanderlights",
+   "start": "2027-01-20T17:00-05:00",
+   "end": "2027-01-20T22:00-05:00",
+   "allDay": false,
+   "venue": "",
+   "address": "OH",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/free-wanderlights-2/2027-01-20/",
+   "source": "Downtown Columbus",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Bicentennial Park. Wander your way through the kaleidoscope of color in the heart of Downtown Columbus. Learn more about Wanderlights here! \n\nPlus, during Wander Nights at Wanderlights, find an ultra-festive atmosphere on Fridays and Saturdays from December 4 – 19."
+  },
+  {
+   "id": "scioto-10000622",
+   "title": "Wanderlights",
+   "start": "2027-01-20T17:00-05:00",
+   "end": "2027-01-20T22:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wanderlights/2027-01-20/",
+   "source": "Scioto Mile",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   }
  ]
 }
