@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-17T10:00:42.918Z",
+ "generated": "2026-12-17T19:47:21.845Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
-   "rows": 284,
-   "kept": 115,
-   "ms": 4291
+   "rows": 291,
+   "kept": 122,
+   "ms": 4317
   },
   {
    "source": "Fairfield County District Library",
-   "rows": 139,
-   "kept": 139,
-   "ms": 518
+   "rows": 138,
+   "kept": 138,
+   "ms": 628
   },
   {
    "source": "Pickerington Public Library",
-   "rows": 278,
-   "kept": 278,
-   "ms": 819
+   "rows": 280,
+   "kept": 280,
+   "ms": 987
   },
   {
    "source": "City of Canal Winchester",
    "rows": 150,
    "kept": 5,
-   "ms": 430
+   "ms": 529
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 242
+   "ms": 350
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 73
+   "ms": 69
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 3,
-   "ms": 267
+   "ms": 793
   },
   {
    "source": "Downtown Columbus",
    "rows": 129,
    "kept": 127,
-   "ms": 17481
+   "ms": 6532
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 5,
    "kept": 5,
-   "ms": 567
+   "ms": 656
   },
   {
    "source": "Metro Parks",
    "rows": 10,
    "kept": 10,
-   "ms": 1593
+   "ms": 1742
   },
   {
    "source": "Columbus Commons",
    "rows": 48,
    "kept": 47,
-   "ms": 1362
+   "ms": 1127
   },
   {
    "source": "Scioto Mile",
    "rows": 48,
    "kept": 47,
-   "ms": 984
+   "ms": 1373
   },
   {
    "source": "City of Gahanna",
    "rows": 107,
    "kept": 5,
-   "ms": 428
+   "ms": 669
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 105,
    "kept": 4,
-   "ms": 88
+   "ms": 169
   },
   {
    "source": "City of Grove City",
    "rows": 3,
    "kept": 3,
-   "ms": 193
+   "ms": 285
   },
   {
    "source": "City of Worthington",
    "rows": 93,
    "kept": 22,
-   "ms": 360
+   "ms": 548
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 260
+   "ms": 284
   },
   {
    "source": "Standing freebies",
    "rows": 9,
-   "kept": 8,
-   "ms": 5
+   "kept": 9,
+   "ms": 6
   }
  ],
  "events": [
@@ -320,27 +320,6 @@
    "url": "https://visitfairfieldcounty.org/events/saturday-pop-ups-with-juniper-and-ivy-coffeehouse/",
    "source": "Visit Fairfield County",
    "desc": "Have you been meaning to try Dockside Donuts in Buckeye Lake? Head over to Juniper and Ivy Coffeehouse to celebrate their collaborative pop-ups throughout the winter season! The dates are as follows:\n\nDecember 12th & 19th\n\nJanuary 9th, 16th, 23rd & 30th\n\nCompliment your morning coffee run with the perfect sweet treat!\n\n \n\nVisit Juniper and Ivy’s Facebook page for more information."
-  },
-  {
-   "id": "vfc-32796",
-   "title": "Fused Glass Holiday Classes at the Ohio Glass Museum",
-   "start": "2026-12-17T10:00-05:00",
-   "end": "2026-12-17T12:00-05:00",
-   "allDay": false,
-   "venue": "124 W Main St",
-   "address": "124 West Main Street, Lancaster, Ohio 43130, United States of America",
-   "town": "Lancaster",
-   "lat": 39.7134997,
-   "lon": -82.60296450000001,
-   "area": "Fairfield County",
-   "cost": "$55",
-   "costNum": 55,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/2026-12-17-fused-glass-holiday-classes-at-the-ohio-glass-museum/",
-   "source": "Visit Fairfield County",
-   "desc": "Design your own Snowman or Candy Cane with crushed glass frit, round dots, stringers, and some Dicro glass to add some extra sparkle to this holiday season at the Ohio Glass Museum! Tickets are $55 per person with groups of up to 6. Please enter through the glass double doors in the front of the building. Walk through the front lobby and take the elevator to the lower level and it will take you straight into the Fused Glass Department. Purchase your tickets online today before they sell out!\n\n \n\nFor more information, please visit the Ohio Glass Museum’s Facebook page."
   },
   {
    "id": "fcdl-17514638",
@@ -2084,6 +2063,27 @@
    "url": "https://downtowncolumbus.com/event/uptown-scrooge-abridged/2026-12-19/2/",
    "source": "Downtown Columbus",
    "desc": "A family friendly event! Step into the holiday hilarity of Uptown Scrooge: Abridged!, Good Medicine Productions’ wildly interactive twist on Charles Dickens’ beloved classic. This isn’t a show where you sit quietly in the dark—it’s a Christmas party where the audience becomes part of the story.\n\nFilled with quick wit, outrageous characters, live music, and joyful audience participation, Uptown Scrooge delivers all the heart of Dickens with a healthy dose of laughter. Whether you’re cheering on Tiny Tim, booing Nephew Fred or finding yourself unexpectedly pulled into the action, every performance is a one-of-a-kind experience.\n\nPerfect for families, homeschool groups, date nights, office parties, and anyone looking to laugh their way into the Christmas spirit, Uptown Scrooge:Abridged! reminds us that it’s never too late to choose generosity, joy & silliness."
+  },
+  {
+   "id": "vfc-33679",
+   "title": "Live Music with Katie Paxton at Buckeye Lake Winery",
+   "start": "2026-12-19T17:00-05:00",
+   "end": "2026-12-19T20:00-05:00",
+   "allDay": false,
+   "venue": "13750 Rosewood Dr NE",
+   "address": "13750 Rosewood Dr NE, Thornville, Ohio 43076, United States",
+   "town": "Thornville",
+   "lat": 39.9220166,
+   "lon": -82.4675908,
+   "area": "Fairfield County",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/live-music-with-katie-paxton-at-buckeye-lake-winery/",
+   "source": "Visit Fairfield County",
+   "desc": "Join Buckeye Lake Winery this Saturday for live music with the one and only Katie Paxton! She will be there from 5PM – 8PM playing her guitar and keeping the mood lively. So sit down with a glass of wine and enjoy good food this weekend.\n\n \n\nFor more information visit Buckeye Lake Winery’s Facebook page."
   },
   {
    "id": "vfc-32850",
@@ -6558,6 +6558,27 @@
    "desc": "Join our Open Play Chess Club for an inviting, drop-in experience where players of all ages and skill levels can enjoy casual games, share strategies, and learn from one another in a friendly, relaxed setting. Whether you're a beginner or a seasoned player, come to sharpen your skills, meet fellow chess enthusiasts, and have fun—no registration required! Chess sets provided.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
+   "id": "ppl-18229387",
+   "title": "Teen Book Club",
+   "start": "2027-01-06T17:00-05:00",
+   "end": "2027-01-06T18:00-05:00",
+   "allDay": false,
+   "venue": "Sycamore Plaza Library · Learning Kitchen",
+   "address": "7861 Refugee Rd, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.9173,
+   "lon": -82.7918,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/18229387",
+   "source": "Pickerington Public Library",
+   "desc": "Get ready for a story filled with love, loyalty, mythology, and adventure! Join us for Teen Book Club as we read The Song of Achilles by Madeline Miller. Journey back to ancient Greece and follow the story of Achilles and Patroclus as their friendship grows into something deeper, set against the backdrop of gods, heroes, and the Trojan War.\n\nWe'll chat about the book, share our favorite moments, discuss the characters and relationships, and explore the mythology behind the story. Whether you're coming for the discussion, the drama, or to meet fellow readers, we'd love to have you! Next month's book and meeting day will be selected at the meeting!\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
    "id": "dtc-10022723",
    "title": "FREE Wanderlights",
    "start": "2027-01-06T17:00-05:00",
@@ -7543,6 +7564,27 @@
    "url": "https://www.fcdlibrary.org/event/17878224",
    "source": "Fairfield County District Library",
    "desc": "Step into a magical world of fairytale fun. Dress as your favorite storybook character and join us for a costume parade, read-aloud adventures, crafts, and more.\n\nRegister online, on our app, by by calling (740) 653 - 2745 ext. 140"
+  },
+  {
+   "id": "vfc-33684",
+   "title": "Live Music with Jarron Sollee at Buckeye Lake Winery",
+   "start": "2027-01-09T17:00-05:00",
+   "end": "2027-01-09T20:00-05:00",
+   "allDay": false,
+   "venue": "13750 Rosewood Dr NE",
+   "address": "13750 Rosewood Dr NE, Thornville, Ohio 43076, United States",
+   "town": "Thornville",
+   "lat": 39.9220166,
+   "lon": -82.4675908,
+   "area": "Fairfield County",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/live-music-with-jarron-sollee-at-buckeye-lake-winery/",
+   "source": "Visit Fairfield County",
+   "desc": "Come to Buckeye Lake Winery and see Jarron Sollee perform live with his guitar! Jarron is an original singer/songwriter with a passion for performing. The winery has a full service restaurant. Sit by the water and have a class of wine in good company!\n\n \n\nVisit Buckeye Lake Winery’s Facebook page for more information."
   },
   {
    "id": "dtc-10022726",
@@ -8935,12 +8977,12 @@
    "desc": "Terrariums are closed planters that keep plants alive year-round, even in small spaces. Once built, they thrive with minimal effort. In this program, teens will fill their own terrarium with gravel, dirt, and plants. Participants will also learn about the types of plants that thrive in terrariums and the science behind what makes terrariums their own unique biomes.\n\nAll supplies provided. Registration is encouraged, but walk-ins are welcome while supplies last.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
-   "id": "fcdl-17569312",
+   "id": "fcdl-17771276",
    "title": "Pokémon Club",
    "start": "2027-01-13T16:30-05:00",
    "end": "2027-01-13T17:30-05:00",
    "allDay": false,
-   "venue": "*Main Library",
+   "venue": "Northwest Branch",
    "address": "",
    "town": "Lancaster",
    "lat": null,
@@ -8951,7 +8993,7 @@
    "free": true,
    "kids": true,
    "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17569312",
+   "url": "https://www.fcdlibrary.org/event/17771276",
    "source": "Fairfield County District Library",
    "desc": "“I Choose You” to come learn, play, and connect with other Pok&eacute;mon fans through the trading card game and other fun activities. No experience or materials required.\n\nNo registration necessary."
   },
@@ -9418,6 +9460,27 @@
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
+   "id": "ppl-18229943",
+   "title": "Life Aboard the International Space Station",
+   "start": "2027-01-14T17:30-05:00",
+   "end": "2027-01-14T18:30-05:00",
+   "allDay": false,
+   "venue": "Pickerington Main Library · Meeting Room A",
+   "address": "201 Opportunity Way, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.8958,
+   "lon": -82.7563,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/18229943",
+   "source": "Pickerington Public Library",
+   "desc": "What does it take for humans to survive in space? Much more than you might think. This presentation by local NASA/JPL Solar System Ambassador Carol Abbott will explore the many vital resources that are needed for humans to live aboard the International Space Station. These include resupply of essential materials, recycling of air and water, and exposure to cosmic radiation. All of these and more would also be required for long-term interplanetary voyages to the Moon and Mars.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
    "id": "ppl-18147138",
    "title": "Reading Buddies",
    "start": "2027-01-14T17:45-05:00",
@@ -9528,7 +9591,7 @@
    "start": "2027-01-14T18:30-05:00",
    "end": "2027-01-14T19:30-05:00",
    "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room A",
+   "venue": "Pickerington Main Library",
    "address": "201 Opportunity Way, Pickerington, OH 43147",
    "town": "Pickerington",
    "lat": 39.8958,
@@ -10067,6 +10130,27 @@
    "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=28",
    "source": "City of Worthington",
    "desc": "The Worthington Chamber Orchestra partners with the renowned Monteux School and Music Festival in an afternoon that looks toward music’s future. Under the leadership of MSMF Music Director Tiffany Lu, emerging conductors take the podium alongside WCO’s professional musicians. https://worthington.org/calendar.aspx?EID=9414"
+  },
+  {
+   "id": "vfc-33687",
+   "title": "Live Music with Dr. Laura at Buckeye Lake Winery",
+   "start": "2027-01-16T17:00-05:00",
+   "end": "2027-01-16T20:00-05:00",
+   "allDay": false,
+   "venue": "13750 Rosewood Dr NE",
+   "address": "13750 Rosewood Dr NE, Thornville, Ohio 43076, United States",
+   "town": "Thornville",
+   "lat": 39.9220166,
+   "lon": -82.4675908,
+   "area": "Fairfield County",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/live-music-with-dr-laura-at-buckeye-lake-winery/",
+   "source": "Visit Fairfield County",
+   "desc": "Experience Dr. Laura on guitar, ukulele, and her famous skull violin for a live performance at Buckeye Lake Winery! If you like original performances with flare, come down, grab a chair, and a glass of wine and enjoy the show. Hungry too? Grab a bite to eat from the winery’s restaurant to complete your dining experience.\n\nVisit Buckeye Lake Winery’s Facebook page for more information."
   },
   {
    "id": "dtc-10022733",
@@ -12345,6 +12429,27 @@
    ]
   },
   {
+   "id": "vfc-33689",
+   "title": "Snowman Paint and Sip at Buckeye Lake Winery",
+   "start": "2027-01-24T12:00-05:00",
+   "end": "2027-01-24T14:00-05:00",
+   "allDay": false,
+   "venue": "13750 Rosewood Dr NE",
+   "address": "13750 Rosewood Dr NE, Thornville, Ohio 43076, United States",
+   "town": "Thornville",
+   "lat": 39.9220166,
+   "lon": -82.4675908,
+   "area": "Fairfield County",
+   "cost": "$40",
+   "costNum": 40,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/snowman-paint-and-sip-at-buckeye-lake-winery/",
+   "source": "Visit Fairfield County",
+   "desc": "Join Buckeye Lake Winery for a relaxing and creative afternoon with a glass of wine! Their paint and sip event is open to the public and perfect for a fun outing with friends or a unique way to unwind. Tickets are $40.00 per person and includes 2 hours of guided instruction and one glass of wine with purchase. You can reserve your tickets here at the link. No experience necessary—just bring your creativity and they’ll provide everything else you need.\n\nCome sip, paint, and enjoy the beautiful setting at Buckeye Lake Winery!\n\nVisit the Buckeye Lake Winery Facebook page for more information."
+  },
+  {
    "id": "ppl-18078838",
    "title": "Edge of Your Cup - Mystery/Thriller Book Club",
    "start": "2027-01-24T12:00-05:00",
@@ -14571,6 +14676,27 @@
    "desc": "Visit Buckeye Lake for the biggest party of the year! Join “Benny the Bass” on the last Saturday of January to see if he takes the bait and predicts an early spring or refuses breakfast, which means six more weeks of winter. Regardless of the outcome, Buckeye Lake celebrates Winterfest with fireworks, activities around the lake, live music, art shows, food and drink specials, food trucks, and more. Winterfest festivities begin at 6:30 a.m. at North Shore Ramp in Buckeye Lake.\n\nFind more details about participating businesses and specials here! Download and use the Escape To Buckeye Lake app for easy access to all the great specials and entertainment around the lake.\n\nFollow BLRCC Buckeye Lake Winterfest for additional information or visit the website."
   },
   {
+   "id": "vfc-33672",
+   "title": "Winterfest 2027 at The Escape to Buckeye Lake Welcome Center",
+   "start": "2027-01-30T07:00-05:00",
+   "end": "2027-01-30T14:00-05:00",
+   "allDay": false,
+   "venue": "4894 Walnut Rd",
+   "address": "4894 Walnut Road, Buckeye Lake, OH, USA",
+   "town": "Buckeye Lake",
+   "lat": 39.9292001,
+   "lon": -82.4872683,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/winterfest-2027-at-the-escape-to-buckeye-lake-welcome-center/",
+   "source": "Visit Fairfield County",
+   "desc": "Warm up, take a break, and plan your next Winterfest stop at The Escape to Buckeye Lake Welcome Center – your Winterfest HQ! Whether you’re a Buckeye Lake regular or visiting for the first time, we’re your one-stop spot to get in the Winterfest spirit and discover everything happening around the lake. Swing by to learn about all things Buckeye Lake, get the scoop on upcoming events, and pick up everything you need to make the most of your Winterfest experience! From shuttle information and participating business specials to noteworthy stops and local attractions – we’ve got the information to help you navigate the festivities! You can also learn all about the Winterfest Digital Trail on the Escape to Buckeye Lake app to discover even more ways to experience and enjoy the lake. Consider us your starting point for a full day of Winterfest fun!\n\nSpecials:FREE hot chocolate, s’mores, and chocolate shot glasses! Enjoy our outdoor firepit and get to know the team! Spin the wheel for a prize and enter our raffle for a Winterfest basket! Be sure to stay for a chance to see Benny the Bass!\n\nThe Escape to Buckeye Lake Welcome Center serves as the seasonal hub for information on all things in"
+  },
+  {
    "id": "vfc-33499",
    "title": "Winterfest 2027 at Louie’s Corner House in Buckeye Lake",
    "start": "2027-01-30T07:00-05:00",
@@ -14823,6 +14949,27 @@
    "desc": "Join us for a special program featuring Mo Willem’s Pigeon, Gerald, Piggie & more! Will the Pigeon get to run storytime? Will Gerald lead a dance? Will the duckling do a craft? Come find out and bring one of your best friends to share in this celebration of favorite storybook friends.\n\nRegister to receive reminders about the event! Register online, on our app, or by calling (740) 756-4391."
   },
   {
+   "id": "vfc-33692",
+   "title": "Sexy Weekend Beer Release: Sideswipe Brewery Remembrance Day",
+   "start": "2027-01-30T12:00-05:00",
+   "end": "2027-01-30T20:00-05:00",
+   "allDay": false,
+   "venue": "158 W Chestnut St",
+   "address": "158 West Chestnut Street, Lancaster, Ohio 43130, United States of America",
+   "town": "Lancaster",
+   "lat": 39.7123144,
+   "lon": -82.6041679,
+   "area": "Fairfield County",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": true,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/sexy-weekend-beer-release-sideswipe-brewery-remembrance-day/",
+   "source": "Visit Fairfield County",
+   "desc": "Some beers disappear for a while… but the legends always find their way back! Double Edge Brewing Co. is returning Sexy Weekend to the tap with a little help from their friends at Sideswipe Brewing. This beer brings bright citrus, soft floral hop aromas, and a crisp finish without the heavy bitterness of a traditional IPA. All the flavor, a little less of the alcohol, and plenty of reasons to stick around for another pint.\n\nDouble Edge is also taking the day to remember and celebrate Sideswipe Brewing. Their proud to share a connection with the brewery and the people who have been part of its story.\n\nKermit’s Food Truck from 3PM–8PM. Kermit is no stranger to the brewery world — he’s a former brewery owner and bartender at The Wipe himself! We’re pretty excited to have him back at the Edge serving up some good food.\n\nVisit Double Edge Brewing Co.’s Facebook page for more information."
+  },
+  {
    "id": "vfc-33626",
    "title": "Psychic Saturday at the Boundless Moon",
    "start": "2027-01-30T12:00-05:00",
@@ -14989,6 +15136,73 @@
    "url": "https://downtowncolumbus.com/event/columbus-blue-jackets-game-6/2027-01-30/",
    "source": "Downtown Columbus",
    "desc": "Cheer on the Columbus Blue Jackets in this regular season game at Nationwide Arena!\n\nGet tickets here!"
+  },
+  {
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-31",
+   "title": "Free Sunday at Columbus Museum of Art",
+   "start": "2027-01-31T10:00-05:00",
+   "end": "2027-01-31T17:00-05:00",
+   "allDay": false,
+   "venue": "Columbus Museum of Art",
+   "address": "480 E Broad St, Columbus, OH 43215",
+   "town": "Columbus",
+   "lat": 39.964,
+   "lon": -82.9878,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://www.columbusmuseum.org/free-discounted-tickets",
+   "source": "Standing freebies",
+   "desc": "General admission is free every Sunday at the Broad Street museum. (Visitors 25 and under get in free every day.) Sunday hours 10–5.",
+   "tags": [
+    "art",
+    "museum"
+   ]
+  },
+  {
+   "id": "vfc-33571",
+   "title": "2027 Buckeye Lake Winery Polar Plunge",
+   "start": "2027-01-31T11:00-05:00",
+   "end": "2027-01-31T16:00-05:00",
+   "allDay": false,
+   "venue": "13750 Rosewood Dr NE",
+   "address": "13750 Rosewood Dr NE, Thornville, Ohio 43076, United States",
+   "town": "Thornville",
+   "lat": 39.9220166,
+   "lon": -82.4675908,
+   "area": "Fairfield County",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/2027-buckeye-lake-winery-polar-plunge/",
+   "source": "Visit Fairfield County",
+   "desc": "Come out for the 13th Annual Polar Plunge with Buckeye Lake Winery! This year they are pleased to have partnered with the The Lighthouse Domestic Violence Shelter of Fairfield County. Sip, dip, and be ready to support a great cause!\n\nVisit the Buckeye Lake Winery Facebook page for updates about event information and a way to donate to the cause."
+  },
+  {
+   "id": "vfc-33669",
+   "title": "Double Edge Brewery’s January Book Club",
+   "start": "2027-01-31T13:00-05:00",
+   "end": "2027-01-31T15:00-05:00",
+   "allDay": false,
+   "venue": "158 W Chestnut St",
+   "address": "158 West Chestnut Street, Lancaster, Ohio 43130, United States of America",
+   "town": "Lancaster",
+   "lat": 39.7123144,
+   "lon": -82.6041679,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/double-edge-brewerys-january-book-club/",
+   "source": "Visit Fairfield County",
+   "desc": "For January, Double Edge Brewery Co. and is diving into the classic: Treasure Island by Robert Louis Stevenson for book club. This is available for free download on the Libby app and Hoopla (through the Fairfield County District Library). They meet on the last Sunday of every month at 1:00 PM. So come hang out, grab a seat, and talk books with with the brewery team!\n\nNo stress if you didn’t finish the book — listening and chatting totally counts.\n\nFor January’s meeting, bring a memoir pick for March and they’ll put it up for a vote.\n\nAs always, they’ve got beer, cider, seltzers, and non-alcoholic drinks & mocktails. Zero pressure to drink — just come as you are!\n\nSon in Law Pizza Co food truck will be on the patio from 2PM-6PM. Not feeling pizza? feel free to bring you your own food.\n\nThis club is open to anyone 16+ and is all about being welcoming, relaxed, and meeting new people.\n\nVisit Double Edge Brewery Co.’s Facebook page for more information."
   }
  ]
 }
