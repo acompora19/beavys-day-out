@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-18T00:44:35.565Z",
+ "generated": "2026-12-18T09:48:10.181Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
    "rows": 291,
-   "kept": 123,
-   "ms": 4810
+   "kept": 117,
+   "ms": 4057
   },
   {
    "source": "Fairfield County District Library",
-   "rows": 138,
-   "kept": 136,
-   "ms": 466
+   "rows": 134,
+   "kept": 134,
+   "ms": 476
   },
   {
    "source": "Pickerington Public Library",
-   "rows": 255,
-   "kept": 253,
-   "ms": 543
+   "rows": 249,
+   "kept": 249,
+   "ms": 691
   },
   {
    "source": "City of Canal Winchester",
    "rows": 150,
    "kept": 5,
-   "ms": 321
+   "ms": 460
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 183
+   "ms": 184
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 38
+   "ms": 49
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 3,
-   "ms": 542
+   "ms": 565
   },
   {
    "source": "Downtown Columbus",
-   "rows": 129,
-   "kept": 128,
-   "ms": 24028
+   "rows": 123,
+   "kept": 122,
+   "ms": 8585
   },
   {
    "source": "Columbus Recreation & Parks",
-   "rows": 5,
+   "rows": 4,
    "kept": 4,
-   "ms": 556
+   "ms": 536
   },
   {
    "source": "Metro Parks",
    "rows": 10,
    "kept": 10,
-   "ms": 1609
+   "ms": 1463
   },
   {
    "source": "Columbus Commons",
    "rows": 48,
-   "kept": 48,
-   "ms": 1068
+   "kept": 47,
+   "ms": 1537
   },
   {
    "source": "Scioto Mile",
    "rows": 48,
-   "kept": 48,
-   "ms": 911
+   "kept": 47,
+   "ms": 861
   },
   {
    "source": "City of Gahanna",
    "rows": 107,
    "kept": 5,
-   "ms": 360
+   "ms": 284
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 105,
    "kept": 4,
-   "ms": 72
+   "ms": 103
   },
   {
    "source": "City of Grove City",
    "rows": 2,
    "kept": 2,
-   "ms": 186
+   "ms": 204
   },
   {
    "source": "City of Worthington",
-   "rows": 93,
-   "kept": 22,
-   "ms": 332
+   "rows": 92,
+   "kept": 21,
+   "ms": 380
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 182
+   "ms": 168
   },
   {
    "source": "Standing freebies",
    "rows": 9,
    "kept": 9,
-   "ms": 3
+   "ms": 8
   }
  ],
  "events": [
@@ -322,27 +322,6 @@
    "desc": "Have you been meaning to try Dockside Donuts in Buckeye Lake? Head over to Juniper and Ivy Coffeehouse to celebrate their collaborative pop-ups throughout the winter season! The dates are as follows:\n\nDecember 12th & 19th\n\nJanuary 9th, 16th, 23rd & 30th\n\nCompliment your morning coffee run with the perfect sweet treat!\n\n \n\nVisit Juniper and Ivy’s Facebook page for more information."
   },
   {
-   "id": "fcdl-17915519",
-   "title": "Reindeer Jar - make and take",
-   "start": "2026-12-17T10:00-05:00",
-   "end": "2026-12-17T18:00-05:00",
-   "allDay": false,
-   "venue": "Johns Branch",
-   "address": "",
-   "town": "Lancaster",
-   "lat": null,
-   "lon": null,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17915519",
-   "source": "Fairfield County District Library",
-   "desc": "Make a reindeer jar with our craft supplies"
-  },
-  {
    "id": "vfc-33615",
    "title": "FYN and Co. Annual After Christmas Before Christmas Sale",
    "start": "2026-12-17T11:00-05:00",
@@ -362,405 +341,6 @@
    "url": "https://visitfairfieldcounty.org/events/fyn-and-co-annual-after-christmas-before-christmas-sale/",
    "source": "Visit Fairfield County",
    "desc": "Join FYN and Co Mercantile for the biggest discounts of the season before Christmas! They want you to enjoy all the pretties holiday finds before its over. Their offers are as follows:\n\nAll Holiday Decor & Apparel 50% OFF\n\nThis includes all garlands, ornaments, pillows, greenery/floral picks, tabletop decor, Santas, wreaths, holiday themed fleece – EVERYTHING holiday!\n\nAll Jar Candles are 2/$28\n\nAll scents and sizes – mix or match.\n\nEverything Else – 30% OFF\n\nYes. Everything.\n\nEvent Hours:\n\nThursday, 12/17 11-6pmFriday, 12/18 11-6pmSaturday, 12/19 10-4pmSunday, 12/20 11-4pmMonday, 12/21 11-4pm\n\n \n\nVisit FYN and Co Mercantile’s Facebook page for more information."
-  },
-  {
-   "id": "ppl-16423370",
-   "title": "Homework Help Center",
-   "start": "2026-12-17T15:00-05:00",
-   "end": "2026-12-17T18:00-05:00",
-   "allDay": false,
-   "venue": "Sycamore Plaza Library · Meeting Room",
-   "address": "7861 Refugee Rd, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.9173,
-   "lon": -82.7918,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/16423370",
-   "source": "Pickerington Public Library",
-   "desc": "The Homework Help Center is a community resource that serves the entire Pickerington Local School District. Unlike tutoring services that provide one-on-one help in specific subject areas, the Library’s Homework Help service supports students by ensuring they are able to complete specific work assigned by their classroom teachers. \n\nLibrary staff and volunteers are knowledgeable in guiding students through homework assignments in many subjects and grade levels. If the subject material is beyond the knowledge of staff and volunteers or students need more individual assistance than we can provide, we can direct them to resources for additional help.\n\nOpen Monday-Thursday following the PLSD calendar.\n\nFor more information and online resources, visit https://pickeringtonlibrary.org/homework-help-center/."
-  },
-  {
-   "id": "dtc-10022703",
-   "title": "FREE Wanderlights",
-   "start": "2026-12-17T17:00-05:00",
-   "end": "2026-12-17T22:00-05:00",
-   "allDay": false,
-   "venue": "",
-   "address": "OH",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/free-wanderlights-2/2026-12-17/",
-   "source": "Downtown Columbus",
-   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Bicentennial Park. Wander your way through the kaleidoscope of color in the heart of Downtown Columbus. Learn more about Wanderlights here! \n\nPlus, during Wander Nights at Wanderlights, find an ultra-festive atmosphere on Fridays and Saturdays from December 4 – 19."
-  },
-  {
-   "id": "scioto-10000588",
-   "title": "Wanderlights",
-   "start": "2026-12-17T17:00-05:00",
-   "end": "2026-12-17T22:00-05:00",
-   "allDay": false,
-   "venue": "Bicentennial Park",
-   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": null,
-   "url": "https://www.sciotomile.com/event/wanderlights/2026-12-17/",
-   "source": "Scioto Mile",
-   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
-  },
-  {
-   "id": "vfc-33447",
-   "title": "Christmas Cookie Class with Rhonemus Cellars",
-   "start": "2026-12-17T18:00-05:00",
-   "end": "2026-12-17T20:00-05:00",
-   "allDay": false,
-   "venue": "1511 George Rd NE",
-   "address": "1511 George Road Northeast, Lancaster, OH, USA",
-   "town": "Lancaster",
-   "lat": 39.7436328,
-   "lon": -82.5312751,
-   "area": "Fairfield County",
-   "cost": "$45",
-   "costNum": 45,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/christmas-cookie-class-with-rhonemus-cellars/",
-   "source": "Visit Fairfield County",
-   "desc": "Get into the holiday spirit and join Rhonemus Cellars for a cookie decorating class! Learn step-by-step royal icing techniques on how to decorate 6 Christmas-inspired sugar cookies. All icing, cookies, and a box to take cookies home is supplied. No cookies decorating experience needed.\n\nTickets for this event are $45.00 and can be purchased here at the link.\n\nVisit Rhonemus Cellar’s Facebook page for more information."
-  },
-  {
-   "id": "vfc-33244",
-   "title": "DIY Spa Gifting Items with Sheena Hanscel at the Pickerington Public Library",
-   "start": "2026-12-17T18:00-05:00",
-   "end": "2026-12-17T19:30-05:00",
-   "allDay": false,
-   "venue": "201 Opportunity Way",
-   "address": "201 Opportunity Way, Pickerington, OH 43147, USA",
-   "town": "Pickerington",
-   "lat": 39.8749358,
-   "lon": -82.7585725,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/diy-spa-gifting-items-with-sheena-hanscel-at-the-pickerington-public-library/",
-   "source": "Visit Fairfield County",
-   "desc": "Join Sheena Hanscel at the Pickerington Public Library to craft your own DIY bath and body care products for the holiday season! Discover how they can become thoughtful handmade gifts. In this hands-on workshop, explore the traditional uses and benefits of botanical oils and essential oils while creating your own personalized self care items.\n\nParticipants will make two body scrubs using their choice of salt, sugar, or coffee bases, along with botanical and essential oils. You’ll also create two shower steamers and receive reusable silicone molds to continue crafting at home. Make one set to enjoy yourself and one to share with someone special.\n\nSheena is an Indigenous educator, herbalist, and founder of The Pollen Patch, an urban educational space and native ethnobotanical garden in Columbus, Ohio. Through hands-on workshops and storytelling, she makes plant knowledge approachable and practical.\n\nThis program is for adults aged 18 and older.  Registration is required. Grab your spot at the link for the class here! The event will be held at the main location in meeting room A.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 6"
-  },
-  {
-   "id": "fcdl-17878802",
-   "title": "Teen Anime Club",
-   "start": "2026-12-17T18:00-05:00",
-   "end": "2026-12-17T19:30-05:00",
-   "allDay": false,
-   "venue": "*Main Library · Gallery (Lancaster)",
-   "address": "",
-   "town": "Lancaster",
-   "lat": null,
-   "lon": null,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17878802",
-   "source": "Fairfield County District Library",
-   "desc": "Join us for a night of watching anime, talking about manga, and eating snacks. Shows that we will be watching are rated G/TV-Y - PG-13/TV-14."
-  },
-  {
-   "id": "ppl-16423411",
-   "title": "Reading Buddies",
-   "start": "2026-12-17T18:00-05:00",
-   "end": "2026-12-17T19:00-05:00",
-   "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room C",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/16423411",
-   "source": "Pickerington Public Library",
-   "desc": "Join us Wednesdays at Sycamore Plaza and Thursdays at Pickerington Main. Limited space. In-person registration begins at the start of the event. \n\nIn Reading Buddies, children in kindergarten through 4th grade build confidence and improve their reading skills by reading one-on-one with a volunteer or staff member. Kids can bring a favorite book from home or pick one off the library shelves, then enjoy a 20-minute session of reading practice. It’s a great way to develop skills, share stories, and make reading fun. \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
-   "id": "ppl-16892431",
-   "title": "ROX: Ruling Our eXperiences",
-   "start": "2026-12-17T18:00-05:00",
-   "end": "2026-12-17T19:00-05:00",
-   "allDay": false,
-   "venue": "Sycamore Plaza Library · Meeting Room",
-   "address": "7861 Refugee Rd, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.9173,
-   "lon": -82.7918,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/16892431",
-   "source": "Pickerington Public Library",
-   "desc": "R.O.X. “Ruling Our eXperiences” is a non-profit, educational program for girls. During the 20-week curriculum, participants will be equipped with knowledge on topics such as confidence, healthy communications, navigating relationships, goal setting, and self-defense. Open to girls in grades 7-12.\n\nFacilitated by Sycamore Plaza Library’s Teen Services Librarian, participants will meet on Thursdays from 6:00-7:00 p.m. to engage in guided discussions and activities based on the R.O.X. curriculum. \n\nThe program is free and open to girls in grades 7-12. If you or your teen is interested, please contact Amanda at Sycamore Plaza Library in person or via email at amcevoy@pickeringtonlibrary.org.\n\nRegistering for this event does not guarantee your spot. Amanda will reach out to you with additional paperwork and information.\n\nTo learn more about R.O.X. please visit their website: Ruling Our eXperiences (ROX). \n\nThank you to South Central Power for graciously providing a grant for registration costs.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
-   "id": "ppl-17493850",
-   "title": "DIY Spa Gifts",
-   "start": "2026-12-17T18:00-05:00",
-   "end": "2026-12-17T19:30-05:00",
-   "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room A",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/17493850",
-   "source": "Pickerington Public Library",
-   "desc": "Plants and natural ingredients have been used for generations to care for the body. Discover how they can become thoughtful handmade gifts. In this hands-on workshop, explore the traditional uses and benefits of botanical oils and essential oils while creating your own personalized bath and body products. \n\nParticipants will make two body scrubs using their choice of salt, sugar, or coffee bases, along with botanical and essential oils. You’ll also create two shower steamers and receive reusable silicone molds to continue crafting at home.\n\nMake one set to enjoy yourself and one to share with someone special, connecting with the tradition of giving handmade gifts. Each participant will take home two personalized body scrubs, two shower steamers, and reusable molds.\n\nSheena Hanscel is an Indigenous educator, herbalist, and founder of The Pollen Patch, an urban educational space and native ethnobotanical garden in Columbus, Ohio. Through hands-on workshops and storytelling, Sheena makes plant knowledge approachable and practical, sharing skills for creating teas, preparing simple remedies, and recognizing the plants growing all around us. Join her to explore the healing relationships"
-  },
-  {
-   "id": "dtc-1046679",
-   "title": "Holly, Jolly, Mixology Cocktail Class",
-   "start": "2026-12-17T18:00-05:00",
-   "end": "2026-12-17T19:30-05:00",
-   "allDay": false,
-   "venue": "The Junto Hotel",
-   "address": "77 Belle St, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/holly-jolly-mixology-cocktail-class/",
-   "source": "Downtown Columbus",
-   "desc": "Mix, drink, and be merry at our holiday cocktail class! Learn the tricks of the trade while crafting festive cocktails to recreate at your Christmas and NYE celebrations at home. Ticket required."
-  },
-  {
-   "id": "dtc-10025053",
-   "title": "The Mistletoe Lounge",
-   "start": "2026-12-17T18:00-05:00",
-   "end": "2026-12-17T23:00-05:00",
-   "allDay": false,
-   "venue": "Renaissance Columbus Downtown Hotel",
-   "address": "50 N 3rd St, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/the-mistletoe-lounge/2026-12-17/",
-   "source": "Downtown Columbus",
-   "desc": "A pop up holiday speakeasy high above Columbus."
-  },
-  {
-   "id": "vfc-33542",
-   "title": "Joe Manning from RadiOhio Returns to The Local Joint",
-   "start": "2026-12-17T19:00-05:00",
-   "end": "2026-12-17T21:00-05:00",
-   "allDay": false,
-   "venue": "434 N Columbus St",
-   "address": "434 North Columbus Street, Lancaster, OH, USA",
-   "town": "Lancaster",
-   "lat": 39.71868449999999,
-   "lon": -82.6041679,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/joe-manning-from-radiohio-returns-to-the-local-joint/",
-   "source": "Visit Fairfield County",
-   "desc": "Come see Joe Manning’s return to The Local Joint for all your favorite music hits! RadiOhio is a cover band out of Newark. Dial in as they make their next appearance here in Lancaster for your enjoyment!\n\n \n\nVisit The Local Joint’s Facebook page for more information."
-  },
-  {
-   "id": "vfc-33402",
-   "title": "Leftovers and Legends Music Bingo at Tavern 22",
-   "start": "2026-12-17T19:00-05:00",
-   "end": "2026-12-17T21:00-05:00",
-   "allDay": false,
-   "venue": "5270 Sand Hill Rd",
-   "address": "5270 Sand Hill Road, Amanda, OH, USA",
-   "town": "Amanda",
-   "lat": 39.65356609999999,
-   "lon": -82.74096639999999,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/leftovers-and-legends-music-bingo-at-tavern-22/",
-   "source": "Visit Fairfield County",
-   "desc": "Queens Entertainment is serving up a second helping of the greatest hits at Tavern 22, and this musical feast is stacked! They’re talking legendary voices, unforgettable choruses, guilty pleasures, and those classic hits that have you singing along before you even realize you know every word. Who’s ready to rock out to Queen, belt it out with Dolly, hit the dance floor with Madonna, and throw it back to the days of boy bands and big hair? Grab your crew, bring your A-game, and get ready to mark those bingo cards! These legends aren’t leftovers.\n\nVisit Queens Entertainment’s Facebook page for more information."
-  },
-  {
-   "id": "vfc-32928",
-   "title": "Rise Up Arts Alliance Presents: A Christmas Carol",
-   "start": "2026-12-17T19:00-05:00",
-   "end": "2026-12-17T22:00-05:00",
-   "allDay": false,
-   "venue": "632 W 5th Ave",
-   "address": "632 West 5th Avenue, Lancaster, OH, USA",
-   "town": "Lancaster",
-   "lat": 39.7187916,
-   "lon": -82.6139889,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/rise-up-arts-alliance-presents-a-christmas-carol/",
-   "source": "Visit Fairfield County",
-   "desc": "Experience the timeless story of A Christmas Carol, a heartwarming tale of redemption, generosity, and the true spirit of the holiday season, presented by Rise Up Arts Alliance at the Lancaster City Parks office! Follow the miserly Ebenezer Scrooge as a visit from three mysterious spirits leads him on an unforgettable journey through his past, present, and future—revealing that it’s never too late to change. Filled with memorable characters, festive cheer, and a message that has inspired generations, this beloved holiday classic is perfect for audiences of all ages. Tickets will sell quickly, so be sure to reserve your spot today! Join Rise Up Arts Alliance as they bring this cherished Christmas tradition to life on stage and celebrate the joy, hope, and wonder of the season.\n\nFor more information, please visit Rise Up Arts Alliance’s Facebook page."
-  },
-  {
-   "id": "vfc-31480",
-   "title": "Crazy Train Trivia at Combustion Brewery",
-   "start": "2026-12-17T19:00-05:00",
-   "end": "2026-12-17T20:30-05:00",
-   "allDay": false,
-   "venue": "80 W Church St",
-   "address": "80 West Church Street, Pickerington, Ohio 43147, United States",
-   "town": "Pickerington",
-   "lat": 39.885268,
-   "lon": -82.754857,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/2026-12-17-crazy-train-trivia-at-combustion-brewery/",
-   "source": "Visit Fairfield County",
-   "desc": "Head out to Combustion Brewery & Taproom every Thursday from 7 p.m. to 8:30 p.m. for Crazy Train Trivia! This fun event is sure to be a night you don’t want to miss!\n\n \n\nFor more information, please visit Combustion Brewery’s Facebook page."
-  },
-  {
-   "id": "dtc-10018537",
-   "title": "Columbus Blue Jackets Game",
-   "start": "2026-12-17T19:00-05:00",
-   "end": null,
-   "allDay": false,
-   "venue": "Nationwide Arena",
-   "address": "200 W Nationwide Blvd, Columbus, OH",
-   "town": "Columbus",
-   "lat": 39.9692575,
-   "lon": -83.0059922,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/columbus-blue-jackets-game-6/2026-12-17/",
-   "source": "Downtown Columbus",
-   "desc": "Cheer on the Columbus Blue Jackets in this regular season game at Nationwide Arena!\n\nGet tickets here!"
-  },
-  {
-   "id": "worthington-9452",
-   "title": "Mad, Mad Men Swingin' Holiday Show 2026",
-   "start": "2026-12-17T19:00-05:00",
-   "end": "2026-12-17T21:00-05:00",
-   "allDay": false,
-   "venue": "McConnell Arts Center",
-   "address": "777 Evening St Worthington OH 43085",
-   "town": "Worthington",
-   "lat": 40.0931,
-   "lon": -83.018,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=28",
-   "source": "City of Worthington",
-   "desc": "Playing hits from the Great American Songbook as well as Holiday faves from the early 1960’s, these talented and seasoned members of the well known “Phil Dirt and the Dozers” band are sure to turn out another memorable show! Come enjoy the season and let the music take you back to a simpler time in America… of sharkskin suits, polaroid cameras and the whiskey sour… a time when every AM car radio played the tunes that would become the “Baby-Boomer” hits of today by Sinatra, Dean Martin, Nat Cole and more. \n \nJoin us at 6 pm for a dessert reception before the show! Our bar will also be opening at this time. \n \nThe MAC will be collecting canned foods to support our neighbors through the great work of the Worthington Resource Pantry. Please check their website for most needed items: https://www.worthingtonresourcepantry.org/givehelp https://worthington.org/calendar.aspx?EID=9452"
-  },
-  {
-   "id": "dtc-10024759",
-   "title": "BalletMet: The Nutcracker",
-   "start": "2026-12-17T19:30-05:00",
-   "end": "2026-12-17T21:30-05:00",
-   "allDay": false,
-   "venue": "Ohio Theatre",
-   "address": "39 E State St, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": 39.960068,
-   "lon": -82.99889,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/balletmet-the-nutcracker/2026-12-17/",
-   "source": "Downtown Columbus",
-   "desc": "Join Clara on her enchanting journey through the Land of Snow and the courts of the Sugar Plum Fairy. Perfect for ballet and theatre lovers of all ages. The sounds of Tchaikovsky fill the Ohio Theatre as visions of dancers make special memories in this classic holiday story. Get tickets!"
-  },
-  {
-   "id": "dtc-10024784",
-   "title": "A Christmas Carol",
-   "start": "2026-12-17T19:30-05:00",
-   "end": "2026-12-17T21:30-05:00",
-   "allDay": false,
-   "venue": "Studio Two at the Riffe Center",
-   "address": "77 S High St, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/a-christmas-carol-15/2026-12-17/",
-   "source": "Downtown Columbus",
-   "desc": "Back by popular demand, A Christmas Carol returns to The Contemporary stage again this December! In this masterful solo retelling of Charles Dickens’ famous Christmas story, over 30 characters– every Ghost, every Cratchit, and Scrooge himself– are brought to life in the virtuosic performance of audience-favorite Angela Iannone. This one-person show shines a dazzling new light on a beloved classic, leaving you utterly spellbound and filled with the holiday spirit."
   },
   {
    "id": "ppl-18079061",
@@ -2401,7 +1981,7 @@
    "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-19",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-20",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-20T10:00-05:00",
    "end": "2026-12-20T17:00-05:00",
@@ -3980,7 +3560,7 @@
    "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-26",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-27",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-27T10:00-05:00",
    "end": "2026-12-27T17:00-05:00",
@@ -5328,7 +4908,7 @@
    "desc": "Family storytimes are early literacy programs designed for children (typically ages 0-6) and their caregivers. They feature a dynamic mix of read-aloud books, songs, rhymes, and movement activities meant to expand imaginations and build cooperative skills in a welcoming environment.\n\nThe Big Book Nook is located at 624 W. 5th Ave. Lancaster, Ohio."
   },
   {
-   "id": "recurring-short-north-gallery-hop-2027-01-01",
+   "id": "recurring-short-north-gallery-hop-2027-01-02",
    "title": "Short North Gallery Hop",
    "start": "2027-01-02T16:00-05:00",
    "end": "2027-01-02T20:00-05:00",
@@ -5437,7 +5017,7 @@
    "desc": "Cheer on the Columbus Blue Jackets in this regular season game at Nationwide Arena!\n\nGet tickets here!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-02",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-03",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -5462,7 +5042,7 @@
    ]
   },
   {
-   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-02",
+   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-03",
    "title": "Community Day at Franklin Park Conservatory",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -7545,7 +7125,7 @@
    "desc": "Starring Capathia Jenkins and Ryan Shaw, this program features songs by iconic artists like Michael Jackson, Prince, Whitney Houston, Gladys Knight, Elvis Presley, Diana Ross, Stevie Wonder, and more! Enjoy soaring full orchestrations featuring the Columbus Symphony conducted by Principal Pops Conductor Stuart Chafetz."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-09",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-10",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-10T10:00-05:00",
    "end": "2027-01-10T17:00-05:00",
@@ -10006,7 +9586,7 @@
    "desc": "America’s LARGEST interactive true crime mystery dinner show is now playing in Columbus, OH!\n\nAt The Dinner Detective Murder Mystery Dinner Show, you’ll tackle a challenging crime while you feast on a fantastic dinner. Just beware! The criminal is lurking somewhere in the room, and you may find yourself as a Prime Suspect before you know it!\n\nEach admission includes our fantastic dinner, mystery entertainment, wait staff gratuity, prize package for Top Sleuth, and much more!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-16",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-17",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-17T10:00-05:00",
    "end": "2027-01-17T17:00-05:00",
@@ -12173,7 +11753,7 @@
    "desc": "Head down to the Turtleneck Tavern to enjoy some live music from timeless cover artist Randy Gleason! He covers music from the ’60s to now with everything from Neil young to Three Doors Down. Watch him work his Boss pedal to loop material and split his guitar into some rocking solos!\n\nVisit the Turtleneck Tavern’s Facebook page for more information."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-23",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-24",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-24T10:00-05:00",
    "end": "2027-01-24T17:00-05:00",
@@ -14886,7 +14466,7 @@
    "desc": "Cheer on the Columbus Blue Jackets in this regular season game at Nationwide Arena!\n\nGet tickets here!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-30",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-31",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-31T10:00-05:00",
    "end": "2027-01-31T17:00-05:00",
@@ -14951,6 +14531,27 @@
    "url": "https://visitfairfieldcounty.org/events/double-edge-brewerys-january-book-club/",
    "source": "Visit Fairfield County",
    "desc": "For January, Double Edge Brewery Co. and is diving into the classic: Treasure Island by Robert Louis Stevenson for book club. This is available for free download on the Libby app and Hoopla (through the Fairfield County District Library). They meet on the last Sunday of every month at 1:00 PM. So come hang out, grab a seat, and talk books with with the brewery team!\n\nNo stress if you didn’t finish the book — listening and chatting totally counts.\n\nFor January’s meeting, bring a memoir pick for March and they’ll put it up for a vote.\n\nAs always, they’ve got beer, cider, seltzers, and non-alcoholic drinks & mocktails. Zero pressure to drink — just come as you are!\n\nSon in Law Pizza Co food truck will be on the patio from 2PM-6PM. Not feeling pizza? feel free to bring you your own food.\n\nThis club is open to anyone 16+ and is all about being welcoming, relaxed, and meeting new people.\n\nVisit Double Edge Brewery Co.’s Facebook page for more information."
+  },
+  {
+   "id": "ppl-18139670",
+   "title": "Human Heart of Science Fiction",
+   "start": "2027-01-31T15:00-05:00",
+   "end": "2027-01-31T16:30-05:00",
+   "allDay": false,
+   "venue": "Pickerington Main Library · Meeting Room A",
+   "address": "201 Opportunity Way, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.8958,
+   "lon": -82.7563,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/18139670",
+   "source": "Pickerington Public Library",
+   "desc": "When writing science fiction about big ideas like theoretical physics or post-humanism, it's easy to prioritize science over storytelling. Yet it’s the characters who make a story compelling. Through them, readers can explore not only fascinating “what if?” questions but also the emotional and ethical implications of a radically different world. In this interactive workshop, we’ll experiment with methods for writing character-driven science fiction, turning complex ideas into engaging scenes. We’ll also discuss examples from popular authors, including Martha Wells, Andy Weir, Octavia Butler, Ursula K. Le Guin, and Ted Chiang, and examine how they use their characters to make futuristic ideas resonate with contemporary audiences. Whether you’re writing “hard sci-fi” grounded in detailed technical explanations or “soft sci-fi” built around unexplained technologies, you’ll leave with practical strategies for reaching the human hearts of your readers.\n\nDesigned for teens (13+) and adults. If you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
    "id": "dtc-10022748",
