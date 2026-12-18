@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-17T19:47:21.845Z",
+ "generated": "2026-12-18T00:44:35.565Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
    "rows": 291,
-   "kept": 122,
-   "ms": 4317
+   "kept": 123,
+   "ms": 4810
   },
   {
    "source": "Fairfield County District Library",
    "rows": 138,
-   "kept": 138,
-   "ms": 628
+   "kept": 136,
+   "ms": 466
   },
   {
    "source": "Pickerington Public Library",
-   "rows": 280,
-   "kept": 280,
-   "ms": 987
+   "rows": 255,
+   "kept": 253,
+   "ms": 543
   },
   {
    "source": "City of Canal Winchester",
    "rows": 150,
    "kept": 5,
-   "ms": 529
+   "ms": 321
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 350
+   "ms": 183
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 69
+   "ms": 38
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 3,
-   "ms": 793
+   "ms": 542
   },
   {
    "source": "Downtown Columbus",
    "rows": 129,
-   "kept": 127,
-   "ms": 6532
+   "kept": 128,
+   "ms": 24028
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 5,
-   "kept": 5,
-   "ms": 656
+   "kept": 4,
+   "ms": 556
   },
   {
    "source": "Metro Parks",
    "rows": 10,
    "kept": 10,
-   "ms": 1742
+   "ms": 1609
   },
   {
    "source": "Columbus Commons",
    "rows": 48,
-   "kept": 47,
-   "ms": 1127
+   "kept": 48,
+   "ms": 1068
   },
   {
    "source": "Scioto Mile",
    "rows": 48,
-   "kept": 47,
-   "ms": 1373
+   "kept": 48,
+   "ms": 911
   },
   {
    "source": "City of Gahanna",
    "rows": 107,
    "kept": 5,
-   "ms": 669
+   "ms": 360
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 105,
    "kept": 4,
-   "ms": 169
+   "ms": 72
   },
   {
    "source": "City of Grove City",
-   "rows": 3,
-   "kept": 3,
-   "ms": 285
+   "rows": 2,
+   "kept": 2,
+   "ms": 186
   },
   {
    "source": "City of Worthington",
    "rows": 93,
    "kept": 22,
-   "ms": 548
+   "ms": 332
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 284
+   "ms": 182
   },
   {
    "source": "Standing freebies",
    "rows": 9,
    "kept": 9,
-   "ms": 6
+   "ms": 3
   }
  ],
  "events": [
@@ -322,27 +322,6 @@
    "desc": "Have you been meaning to try Dockside Donuts in Buckeye Lake? Head over to Juniper and Ivy Coffeehouse to celebrate their collaborative pop-ups throughout the winter season! The dates are as follows:\n\nDecember 12th & 19th\n\nJanuary 9th, 16th, 23rd & 30th\n\nCompliment your morning coffee run with the perfect sweet treat!\n\n \n\nVisit Juniper and Ivy’s Facebook page for more information."
   },
   {
-   "id": "fcdl-17514638",
-   "title": "December Craft",
-   "start": "2026-12-17T10:00-05:00",
-   "end": "2026-12-17T17:00-05:00",
-   "allDay": false,
-   "venue": "Bremen Branch Library",
-   "address": "220 Marietta St, Bremen, OH 43107",
-   "town": "Bremen",
-   "lat": 39.7066,
-   "lon": -82.4258,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17514638",
-   "source": "Fairfield County District Library",
-   "desc": "We're feeling festive! Stop in during open hours to make a holiday craft! No registration necessary. While Supplies Last."
-  },
-  {
    "id": "fcdl-17915519",
    "title": "Reindeer Jar - make and take",
    "start": "2026-12-17T10:00-05:00",
@@ -362,27 +341,6 @@
    "url": "https://www.fcdlibrary.org/event/17915519",
    "source": "Fairfield County District Library",
    "desc": "Make a reindeer jar with our craft supplies"
-  },
-  {
-   "id": "dtc-10017894",
-   "title": "Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors",
-   "start": "2026-12-17T10:00-05:00",
-   "end": "2026-12-17T17:00-05:00",
-   "allDay": false,
-   "venue": "National Veterans Memorial and Museum",
-   "address": "300 W Broad Street, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/portraits-of-courage-a-commander-in-chiefs-tribute-to-americas-warriors/2026-12-17/",
-   "source": "Downtown Columbus",
-   "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
   },
   {
    "id": "vfc-33615",
@@ -406,48 +364,6 @@
    "desc": "Join FYN and Co Mercantile for the biggest discounts of the season before Christmas! They want you to enjoy all the pretties holiday finds before its over. Their offers are as follows:\n\nAll Holiday Decor & Apparel 50% OFF\n\nThis includes all garlands, ornaments, pillows, greenery/floral picks, tabletop decor, Santas, wreaths, holiday themed fleece – EVERYTHING holiday!\n\nAll Jar Candles are 2/$28\n\nAll scents and sizes – mix or match.\n\nEverything Else – 30% OFF\n\nYes. Everything.\n\nEvent Hours:\n\nThursday, 12/17 11-6pmFriday, 12/18 11-6pmSaturday, 12/19 10-4pmSunday, 12/20 11-4pmMonday, 12/21 11-4pm\n\n \n\nVisit FYN and Co Mercantile’s Facebook page for more information."
   },
   {
-   "id": "crp-30544",
-   "title": "Conversations and Coffee: Matt Munhall",
-   "start": "2026-12-17T12:00-05:00",
-   "end": "2026-12-17T13:30-05:00",
-   "allDay": false,
-   "venue": "Priscilla R. Tyson Cultural Arts Center",
-   "address": "139 W Main St., Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://columbusrecparks.com/calendar/conversations-and-coffee-matt-munhall/",
-   "source": "Columbus Recreation & Parks",
-   "desc": "Pianist and Song Writer: Celebrating the Holidays"
-  },
-  {
-   "id": "ppl-14748205",
-   "title": "Brown Bag Book Club",
-   "start": "2026-12-17T13:00-05:00",
-   "end": "2026-12-17T14:00-05:00",
-   "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room A",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/14748205",
-   "source": "Pickerington Public Library",
-   "desc": "Brown Bag Book Club meets the third Thursday of every month for a spirited discussion of popular and classic books in a variety of genres.\n\nNo registration is required to attend.\n\n**If you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221.\n\nJanuary\nThe Book Club for Troublesome Women\nMarie Bostwick\n\nFebruary\nEverything is Tuberculous\nJohn Green\n\nMarch\nDear Committee Members\nJulie Schumacher\n\nApril\nThe God of the Woods\nLiz Moore\n\nMay\nMrs. Dalloway/The Hours (two titles)\nVirginia Woolf/Michael Cunningham\n\nJune\nI Must Betray You\nRuta Septys\n\nJuly\nProject Hail Mary\nAndrew Weir\n\nAugust\nThis Motherless Land\nNikki May\n\nSeptember \nFun Home: A Family Tragicomic\nAlison Bechdel\n\nOctober\nWe Used to Live Here\nMarcus Kliewer\n\nNovember\nIn the Dream House\nCarmen Maria Machado\n\nDecember\nSmall Things Like These\nClaire Keegan"
-  },
-  {
    "id": "ppl-16423370",
    "title": "Homework Help Center",
    "start": "2026-12-17T15:00-05:00",
@@ -467,69 +383,6 @@
    "url": "https://pickeringtonlibrary.libnet.info/event/16423370",
    "source": "Pickerington Public Library",
    "desc": "The Homework Help Center is a community resource that serves the entire Pickerington Local School District. Unlike tutoring services that provide one-on-one help in specific subject areas, the Library’s Homework Help service supports students by ensuring they are able to complete specific work assigned by their classroom teachers. \n\nLibrary staff and volunteers are knowledgeable in guiding students through homework assignments in many subjects and grade levels. If the subject material is beyond the knowledge of staff and volunteers or students need more individual assistance than we can provide, we can direct them to resources for additional help.\n\nOpen Monday-Thursday following the PLSD calendar.\n\nFor more information and online resources, visit https://pickeringtonlibrary.org/homework-help-center/."
-  },
-  {
-   "id": "ppl-16833802",
-   "title": "Teen Hang",
-   "start": "2026-12-17T15:00-05:00",
-   "end": "2026-12-17T17:00-05:00",
-   "allDay": false,
-   "venue": "Sycamore Plaza Library · Learning Kitchen",
-   "address": "7861 Refugee Rd, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.9173,
-   "lon": -82.7918,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/16833802",
-   "source": "Pickerington Public Library",
-   "desc": "A great space for kids over 12 years old to hang out and relax after school. Enjoy a snack after school while you wait for practice or a ride home. \n\nCrafts: Bedazzling, bracelet-making, coloring pages, nail art, and more!\n\nVideo Games: Choose from a selection of PS5 video games always available (Madden ‘26, NBA 2K ‘26, DreamWorks All-Star Kart Racing, and NC ‘26) or choose something else from our video game collection! A Nintendo Switch is also available for those looking for a solo game or Mario Kart dual with a friend. \n\nTeen Hang follows the PLSD School Calendar. However, video games and craft supplies are available upon request when school is not in session. \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
-   "id": "fcdl-17970107",
-   "title": "Third Thursday Book Club",
-   "start": "2026-12-17T15:30-05:00",
-   "end": "2026-12-17T16:30-05:00",
-   "allDay": false,
-   "venue": "Bremen Branch Library · Meeting Room (Bremen)",
-   "address": "220 Marietta St, Bremen, OH 43107",
-   "town": "Bremen",
-   "lat": 39.7066,
-   "lon": -82.4258,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17970107",
-   "source": "Fairfield County District Library",
-   "desc": "Join us on December 17th for a discussion of Tapestry of Fortunes by Elizabeth Berg. Books are available at the Circulation Desk for checkout. The following month's book can be checked out during book club or picked up at a later time at the Bremen Branch."
-  },
-  {
-   "id": "grovecity-2725",
-   "title": "Books with Bo",
-   "start": "2026-12-17T16:30-05:00",
-   "end": "2026-12-17T17:30-05:00",
-   "allDay": false,
-   "venue": "Southwest Public Library: Grove CityLarge Meeting Room A",
-   "address": "3959 Broadway Grove City OH 43123",
-   "town": "Grove City",
-   "lat": 39.8814,
-   "lon": -83.0929,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=35",
-   "source": "City of Grove City",
-   "desc": "https://www.grovecityohio.gov/calendar.aspx?EID=2725"
   },
   {
    "id": "dtc-10022703",
@@ -1076,27 +929,6 @@
    "url": "https://pickeringtonlibrary.libnet.info/event/16834963",
    "source": "Pickerington Public Library",
    "desc": "Stop by the library after school each Final Friday (following the PLSD school calendar) for an enjoyable time with friends! Use our karaoke machine to sing a stellar solo or daring duet with a pal! Teens may also simply hang out as a viewer and work on a craft or enjoy a snack. All music selected must be family-friendly to create a peaceful environment for other library guests.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
-   "id": "ppl-17409925",
-   "title": "Friday Chill",
-   "start": "2026-12-18T16:00-05:00",
-   "end": "2026-12-18T17:30-05:00",
-   "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room A",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/17409925",
-   "source": "Pickerington Public Library",
-   "desc": "Friday Chill is a dedicated space for students in grades 7-12 to relax at the end of the school week. Stop by for a snack to refuel before extracurricular activities, or stick around and hang out with friends! Each week, we'll have a different craft, video game, movie screening, or other activity to fill your afternoon.\n\nFriday Chill follows the PLSD scheduled school calendar.\n\nFor specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
    "id": "vfc-33477",
@@ -2569,7 +2401,7 @@
    "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-20",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-19",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-20T10:00-05:00",
    "end": "2026-12-20T17:00-05:00",
@@ -4148,7 +3980,7 @@
    "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-27",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-26",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-27T10:00-05:00",
    "end": "2026-12-27T17:00-05:00",
@@ -5496,7 +5328,7 @@
    "desc": "Family storytimes are early literacy programs designed for children (typically ages 0-6) and their caregivers. They feature a dynamic mix of read-aloud books, songs, rhymes, and movement activities meant to expand imaginations and build cooperative skills in a welcoming environment.\n\nThe Big Book Nook is located at 624 W. 5th Ave. Lancaster, Ohio."
   },
   {
-   "id": "recurring-short-north-gallery-hop-2027-01-02",
+   "id": "recurring-short-north-gallery-hop-2027-01-01",
    "title": "Short North Gallery Hop",
    "start": "2027-01-02T16:00-05:00",
    "end": "2027-01-02T20:00-05:00",
@@ -5605,7 +5437,7 @@
    "desc": "Cheer on the Columbus Blue Jackets in this regular season game at Nationwide Arena!\n\nGet tickets here!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-03",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-02",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -5630,7 +5462,7 @@
    ]
   },
   {
-   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-03",
+   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-02",
    "title": "Community Day at Franklin Park Conservatory",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -7230,27 +7062,6 @@
    "desc": "Relax into your weekend with a movie & crafts with friends. Our Teen Librarian will choose a family-friendly movie from our collection to show after school. If you’re a fan of Crafternoon, you will love this too! We will also have a special craft out for you to work on during the movie. Popcorn provided, as well!\n\nCheck out Final Friday: Karaoke & Chill for an extra special Friday event! \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
-   "id": "ppl-17409926",
-   "title": "Friday Chill",
-   "start": "2027-01-08T16:00-05:00",
-   "end": "2027-01-08T17:30-05:00",
-   "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room A",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/17409926",
-   "source": "Pickerington Public Library",
-   "desc": "Friday Chill is a dedicated space for students in grades 7-12 to relax at the end of the school week. Stop by for a snack to refuel before extracurricular activities, or stick around and hang out with friends! Each week, we'll have a different craft, video game, movie screening, or other activity to fill your afternoon.\n\nFriday Chill follows the PLSD scheduled school calendar.\n\nFor specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
    "id": "ppl-18141558",
    "title": "ROX: Ruling Our eXperiences",
    "start": "2027-01-08T17:00-05:00",
@@ -7734,7 +7545,7 @@
    "desc": "Starring Capathia Jenkins and Ryan Shaw, this program features songs by iconic artists like Michael Jackson, Prince, Whitney Houston, Gladys Knight, Elvis Presley, Diana Ross, Stevie Wonder, and more! Enjoy soaring full orchestrations featuring the Columbus Symphony conducted by Principal Pops Conductor Stuart Chafetz."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-10",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-09",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-10T10:00-05:00",
    "end": "2027-01-10T17:00-05:00",
@@ -9754,27 +9565,6 @@
    "desc": "Relax into your weekend with a movie & crafts with friends. Our Teen Librarian will choose a family-friendly movie from our collection to show after school. If you’re a fan of Crafternoon, you will love this too! We will also have a special craft out for you to work on during the movie. Popcorn provided, as well!\n\nCheck out Final Friday: Karaoke & Chill for an extra special Friday event! \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
-   "id": "ppl-17409927",
-   "title": "Friday Chill",
-   "start": "2027-01-15T16:00-05:00",
-   "end": "2027-01-15T17:30-05:00",
-   "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room A",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/17409927",
-   "source": "Pickerington Public Library",
-   "desc": "Friday Chill is a dedicated space for students in grades 7-12 to relax at the end of the school week. Stop by for a snack to refuel before extracurricular activities, or stick around and hang out with friends! Each week, we'll have a different craft, video game, movie screening, or other activity to fill your afternoon.\n\nFriday Chill follows the PLSD scheduled school calendar.\n\nFor specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
    "id": "ppl-18141562",
    "title": "ROX: Ruling Our eXperiences",
    "start": "2027-01-15T17:00-05:00",
@@ -10216,7 +10006,7 @@
    "desc": "America’s LARGEST interactive true crime mystery dinner show is now playing in Columbus, OH!\n\nAt The Dinner Detective Murder Mystery Dinner Show, you’ll tackle a challenging crime while you feast on a fantastic dinner. Just beware! The criminal is lurking somewhere in the room, and you may find yourself as a Prime Suspect before you know it!\n\nEach admission includes our fantastic dinner, mystery entertainment, wait staff gratuity, prize package for Top Sleuth, and much more!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-17",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-16",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-17T10:00-05:00",
    "end": "2027-01-17T17:00-05:00",
@@ -11900,27 +11690,6 @@
    "desc": "Relax into your weekend with a movie & crafts with friends. Our Teen Librarian will choose a family-friendly movie from our collection to show after school. If you’re a fan of Crafternoon, you will love this too! We will also have a special craft out for you to work on during the movie. Popcorn provided, as well!\n\nCheck out Final Friday: Karaoke & Chill for an extra special Friday event! \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
-   "id": "ppl-17409928",
-   "title": "Friday Chill",
-   "start": "2027-01-22T16:00-05:00",
-   "end": "2027-01-22T17:30-05:00",
-   "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room A",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/17409928",
-   "source": "Pickerington Public Library",
-   "desc": "Friday Chill is a dedicated space for students in grades 7-12 to relax at the end of the school week. Stop by for a snack to refuel before extracurricular activities, or stick around and hang out with friends! Each week, we'll have a different craft, video game, movie screening, or other activity to fill your afternoon.\n\nFriday Chill follows the PLSD scheduled school calendar.\n\nFor specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
    "id": "vfc-33523",
    "title": "The Nordic Winter Market Festival",
    "start": "2027-01-22T17:00-05:00",
@@ -12404,7 +12173,7 @@
    "desc": "Head down to the Turtleneck Tavern to enjoy some live music from timeless cover artist Randy Gleason! He covers music from the ’60s to now with everything from Neil young to Three Doors Down. Watch him work his Boss pedal to loop material and split his guitar into some rocking solos!\n\nVisit the Turtleneck Tavern’s Facebook page for more information."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-24",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-23",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-24T10:00-05:00",
    "end": "2027-01-24T17:00-05:00",
@@ -14445,27 +14214,6 @@
    "desc": "Stop by the library after school each Final Friday (following the PLSD school calendar) for an enjoyable time with friends! Use our karaoke machine to sing a stellar solo or daring duet with a pal! Teens may also simply hang out as a viewer and work on a craft or enjoy a snack. All music selected must be family-friendly to create a peaceful environment for other library guests.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
-   "id": "ppl-17409929",
-   "title": "Friday Chill",
-   "start": "2027-01-29T16:00-05:00",
-   "end": "2027-01-29T17:30-05:00",
-   "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room A",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/17409929",
-   "source": "Pickerington Public Library",
-   "desc": "Friday Chill is a dedicated space for students in grades 7-12 to relax at the end of the school week. Stop by for a snack to refuel before extracurricular activities, or stick around and hang out with friends! Each week, we'll have a different craft, video game, movie screening, or other activity to fill your afternoon.\n\nFriday Chill follows the PLSD scheduled school calendar.\n\nFor specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
    "id": "ppl-18141591",
    "title": "ROX: Ruling Our eXperiences",
    "start": "2027-01-29T17:00-05:00",
@@ -15138,7 +14886,7 @@
    "desc": "Cheer on the Columbus Blue Jackets in this regular season game at Nationwide Arena!\n\nGet tickets here!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-31",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-30",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-31T10:00-05:00",
    "end": "2027-01-31T17:00-05:00",
@@ -15203,6 +14951,90 @@
    "url": "https://visitfairfieldcounty.org/events/double-edge-brewerys-january-book-club/",
    "source": "Visit Fairfield County",
    "desc": "For January, Double Edge Brewery Co. and is diving into the classic: Treasure Island by Robert Louis Stevenson for book club. This is available for free download on the Libby app and Hoopla (through the Fairfield County District Library). They meet on the last Sunday of every month at 1:00 PM. So come hang out, grab a seat, and talk books with with the brewery team!\n\nNo stress if you didn’t finish the book — listening and chatting totally counts.\n\nFor January’s meeting, bring a memoir pick for March and they’ll put it up for a vote.\n\nAs always, they’ve got beer, cider, seltzers, and non-alcoholic drinks & mocktails. Zero pressure to drink — just come as you are!\n\nSon in Law Pizza Co food truck will be on the patio from 2PM-6PM. Not feeling pizza? feel free to bring you your own food.\n\nThis club is open to anyone 16+ and is all about being welcoming, relaxed, and meeting new people.\n\nVisit Double Edge Brewery Co.’s Facebook page for more information."
+  },
+  {
+   "id": "dtc-10022748",
+   "title": "FREE Wanderlights",
+   "start": "2027-01-31T17:00-05:00",
+   "end": "2027-01-31T22:00-05:00",
+   "allDay": false,
+   "venue": "",
+   "address": "OH",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/free-wanderlights-2/2027-01-31/",
+   "source": "Downtown Columbus",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Bicentennial Park. Wander your way through the kaleidoscope of color in the heart of Downtown Columbus. Learn more about Wanderlights here! \n\nPlus, during Wander Nights at Wanderlights, find an ultra-festive atmosphere on Fridays and Saturdays from December 4 – 19."
+  },
+  {
+   "id": "scioto-10000633",
+   "title": "Wanderlights",
+   "start": "2027-01-31T17:00-05:00",
+   "end": "2027-01-31T22:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wanderlights/2027-01-31/",
+   "source": "Scioto Mile",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
+  },
+  {
+   "id": "vfc-33694",
+   "title": "Dylan LeBlanc and Phinley McKee Live at Rockmill Brewery",
+   "start": "2027-01-31T18:00-05:00",
+   "end": "2027-01-31T20:00-05:00",
+   "allDay": false,
+   "venue": "5705 Lithopolis Rd NW",
+   "address": "5705 Lithopolis Road Northwest, Lancaster, Ohio 43130, United States of America",
+   "town": "Lancaster",
+   "lat": 39.7483045,
+   "lon": -82.7100754,
+   "area": "Fairfield County",
+   "cost": "$33.85",
+   "costNum": 33.85,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/dylan-leblanc-and-phinley-mckee-live-at-rockmill-brewery/",
+   "source": "Visit Fairfield County",
+   "desc": "Join the Rockmill Brewery Farmhouse for an intimate, acoustic evening with Dylan LeBlanc and an opening set by Phinley McKee. Both are rising artists with a soulful feel and real talent. Doors open at 6 PM. Tickets are $33.85 per person, and can be purchased at the link here.\n\nVisit Rockmill Brewery’s Facebook page for more information."
+  },
+  {
+   "id": "dtc-10025078",
+   "title": "Columbus Fury Match",
+   "start": "2027-01-31T18:00-05:00",
+   "end": null,
+   "allDay": false,
+   "venue": "Nationwide Arena",
+   "address": "200 W Nationwide Blvd, Columbus, OH",
+   "town": "Columbus",
+   "lat": 39.9692575,
+   "lon": -83.0059922,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/columbus-fury-match/2027-01-31/",
+   "source": "Downtown Columbus",
+   "desc": "Cheer on the Columbus Fury in professional women’s volleyball action at Nationwide Arena with the Pro Volleyball Federation!"
   }
  ]
 }
