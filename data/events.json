@@ -1,112 +1,112 @@
 {
- "generated": "2026-12-18T19:50:21.069Z",
+ "generated": "2026-12-19T00:39:08.466Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
-   "rows": 359,
+   "rows": 360,
    "kept": 126,
-   "ms": 4290
+   "ms": 4511
   },
   {
    "source": "Fairfield County District Library",
    "rows": 134,
-   "kept": 133,
-   "ms": 732
+   "kept": 131,
+   "ms": 503
   },
   {
    "source": "Pickerington Public Library",
    "rows": 250,
-   "kept": 250,
-   "ms": 894
+   "kept": 249,
+   "ms": 710
   },
   {
    "source": "City of Canal Winchester",
    "rows": 150,
    "kept": 5,
-   "ms": 592
+   "ms": 593
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 382
+   "ms": 306
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 72
+   "ms": 71
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 3,
-   "ms": 1095
+   "ms": 1379
   },
   {
    "source": "Downtown Columbus",
    "error": "The operation was aborted due to timeout",
-   "ms": 33415
+   "ms": 41725
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 4,
    "kept": 4,
-   "ms": 679
+   "ms": 633
   },
   {
    "source": "Metro Parks",
    "rows": 10,
    "kept": 10,
-   "ms": 1529
+   "ms": 1641
   },
   {
    "source": "Columbus Commons",
    "rows": 48,
-   "kept": 47,
-   "ms": 1661
+   "kept": 48,
+   "ms": 1590
   },
   {
    "source": "Scioto Mile",
    "rows": 48,
-   "kept": 47,
-   "ms": 1437
+   "kept": 48,
+   "ms": 1419
   },
   {
    "source": "City of Gahanna",
    "rows": 107,
    "kept": 5,
-   "ms": 558
+   "ms": 508
   },
   {
    "source": "Gahanna Parks & Recreation",
-   "rows": 134,
-   "kept": 14,
-   "ms": 136
+   "rows": 176,
+   "kept": 25,
+   "ms": 168
   },
   {
    "source": "City of Grove City",
    "rows": 2,
    "kept": 2,
-   "ms": 280
+   "ms": 240
   },
   {
    "source": "City of Worthington",
    "rows": 93,
    "kept": 22,
-   "ms": 520
+   "ms": 515
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 312
+   "ms": 365
   },
   {
    "source": "Standing freebies",
    "rows": 9,
    "kept": 9,
-   "ms": 5
+   "ms": 8
   }
  ],
  "events": [
@@ -340,69 +340,6 @@
    "url": "https://pickeringtonlibrary.libnet.info/event/18079061",
    "source": "Pickerington Public Library",
    "desc": "From December 1 to December 18, come to the Pickerington Public Library and choose a tag from the Angel Tree. Use the tag as your guide to donate a gift to a child in need from your own community. Bring the tag and the gift back to the library's customer service desk to be given to the family in time for the holidays. \n\nNote: please keep the gift unwrapped, and keep the tag picked from the tree with the gift. \n\nPlease contact outreach@pickeringtonlibrary.org for any questions on this program. \n\nThank you for participating and helping us give back to our community!"
-  },
-  {
-   "id": "fcdl-17514639",
-   "title": "December Craft",
-   "start": "2026-12-18T10:00-05:00",
-   "end": "2026-12-18T16:00-05:00",
-   "allDay": false,
-   "venue": "Bremen Branch Library",
-   "address": "220 Marietta St, Bremen, OH 43107",
-   "town": "Bremen",
-   "lat": 39.7066,
-   "lon": -82.4258,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17514639",
-   "source": "Fairfield County District Library",
-   "desc": "We're feeling festive! Stop in during open hours to make a holiday craft! No registration necessary. While Supplies Last."
-  },
-  {
-   "id": "fcdl-17915520",
-   "title": "Reindeer Jar - make and take",
-   "start": "2026-12-18T10:00-05:00",
-   "end": "2026-12-18T17:00-05:00",
-   "allDay": false,
-   "venue": "Johns Branch",
-   "address": "",
-   "town": "Lancaster",
-   "lat": null,
-   "lon": null,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17915520",
-   "source": "Fairfield County District Library",
-   "desc": "Make a reindeer jar with our craft supplies"
-  },
-  {
-   "id": "ppl-16833803",
-   "title": "Teen Hang",
-   "start": "2026-12-18T15:00-05:00",
-   "end": "2026-12-18T17:00-05:00",
-   "allDay": false,
-   "venue": "Sycamore Plaza Library · Learning Kitchen",
-   "address": "7861 Refugee Rd, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.9173,
-   "lon": -82.7918,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/16833803",
-   "source": "Pickerington Public Library",
-   "desc": "A great space for kids over 12 years old to hang out and relax after school. Enjoy a snack after school while you wait for practice or a ride home. \n\nCrafts: Bedazzling, bracelet-making, coloring pages, nail art, and more!\n\nVideo Games: Choose from a selection of PS5 video games always available (Madden ‘26, NBA 2K ‘26, DreamWorks All-Star Kart Racing, and NC ‘26) or choose something else from our video game collection! A Nintendo Switch is also available for those looking for a solo game or Mario Kart dual with a friend. \n\nTeen Hang follows the PLSD School Calendar. However, video games and craft supplies are available upon request when school is not in session. \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
    "id": "ppl-16834963",
@@ -1329,7 +1266,7 @@
    "desc": "Design your own snowman, candy cane, or gingerbread man with crushed glass frit, round dots, stringers, and some Dicro glass to add some extra sparkle to this holiday season at the Ohio Glass Museum! Tickets are $55 per person with groups of up to 6. Please enter through the glass double doors in the front of the building. Walk through the front lobby and take the elevator to the lower level and it will take you straight into the Fused Glass Department. Purchase your tickets online today before they sell out!\n\n \n\nFor more information, please visit the Ohio Glass Museum’s Facebook page."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-20",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-19",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-20T10:00-05:00",
    "end": "2026-12-20T17:00-05:00",
@@ -2530,7 +2467,7 @@
    "desc": "All Library locations are closed."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-27",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-26",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-27T10:00-05:00",
    "end": "2026-12-27T17:00-05:00",
@@ -3752,7 +3689,7 @@
    "desc": "Family storytimes are early literacy programs designed for children (typically ages 0-6) and their caregivers. They feature a dynamic mix of read-aloud books, songs, rhymes, and movement activities meant to expand imaginations and build cooperative skills in a welcoming environment.\n\nThe Big Book Nook is located at 624 W. 5th Ave. Lancaster, Ohio."
   },
   {
-   "id": "recurring-short-north-gallery-hop-2027-01-02",
+   "id": "recurring-short-north-gallery-hop-2027-01-01",
    "title": "Short North Gallery Hop",
    "start": "2027-01-02T16:00-05:00",
    "end": "2027-01-02T20:00-05:00",
@@ -3819,7 +3756,7 @@
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-03",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-02",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -3844,7 +3781,7 @@
    ]
   },
   {
-   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-03",
+   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-02",
    "title": "Community Day at Franklin Park Conservatory",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -5801,7 +5738,7 @@
    "desc": "The Little Black Fish is an original interdisciplinary performance that brings a beloved Persian story to life through textile art, bilingual storytelling, music, movement, and light. Inspired by Samad Behrangi’s celebrated tale of a small fish who leaves the safety of a narrow stream in search of the wider world, the performance explores themes of curiosity, courage, transformation, and independent thought. \n \nAt the heart of the production is a 20-foot-long handcrafted textile tapestry river, created using embroidery, fabric collage, and layered transparent materials inspired by Persian textile traditions and the original illustrations of Farshid Mesghali. As performers animate the textile through movement, light, and sound, the stitched imagery transforms into a living storytelling landscape. \n \nThe Little Black Fish reimagines tapestry as a dynamic storytelling medium and introduces audiences to one of the most influential works of modern Persian literature. https://worthington.org/calendar.aspx?EID=9455"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-10",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-09",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-10T10:00-05:00",
    "end": "2027-01-10T17:00-05:00",
@@ -6244,6 +6181,48 @@
    "url": "https://www.sciotomile.com/event/wanderlights/2027-01-11/",
    "source": "Scioto Mile",
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
+  },
+  {
+   "id": "gahannapr-1937",
+   "title": "Kindertots",
+   "start": "2027-01-11T17:30-05:00",
+   "end": "2027-01-11T18:00-05:00",
+   "allDay": false,
+   "venue": "Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1937"
+  },
+  {
+   "id": "gahannapr-1921",
+   "title": "Kinderdance",
+   "start": "2027-01-11T18:05-05:00",
+   "end": "2027-01-11T18:50-05:00",
+   "allDay": false,
+   "venue": "The Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1921"
   },
   {
    "id": "ppl-17439645",
@@ -7252,6 +7231,27 @@
    "url": "https://pickeringtonlibrary.libnet.info/event/16796328",
    "source": "Pickerington Public Library",
    "desc": "In Reading Buddies, children in kindergarten through 4th grade build confidence and improve their reading skills by reading one-on-one with a volunteer or staff member. Kids can bring a favorite book from home or pick one off the library shelves, then enjoy a 20-minute session of reading practice. It’s a great way to develop skills, share stories, and make reading fun. Limited space. In-person registration begins at the start of the event. \n\nWednesdays at Sycamore Plaza Library\nThursdays at Pickerington Main Library\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "gahannapr-1953",
+   "title": "DramaKids: Fun with Improv",
+   "start": "2027-01-13T18:00-05:00",
+   "end": "2027-01-13T19:00-05:00",
+   "allDay": false,
+   "venue": "Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1953"
   },
   {
    "id": "ppl-17512851",
@@ -8367,7 +8367,7 @@
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-17",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-16",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-17T10:00-05:00",
    "end": "2027-01-17T17:00-05:00",
@@ -8579,6 +8579,48 @@
    "url": "https://www.sciotomile.com/event/wanderlights/2027-01-18/",
    "source": "Scioto Mile",
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
+  },
+  {
+   "id": "gahannapr-1938",
+   "title": "Kindertots",
+   "start": "2027-01-18T17:30-05:00",
+   "end": "2027-01-18T18:00-05:00",
+   "allDay": false,
+   "venue": "Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1938"
+  },
+  {
+   "id": "gahannapr-1922",
+   "title": "Kinderdance",
+   "start": "2027-01-18T18:05-05:00",
+   "end": "2027-01-18T18:50-05:00",
+   "allDay": false,
+   "venue": "The Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1922"
   },
   {
    "id": "fcdl-17563564",
@@ -9440,6 +9482,27 @@
    "url": "https://pickeringtonlibrary.libnet.info/event/16796329",
    "source": "Pickerington Public Library",
    "desc": "In Reading Buddies, children in kindergarten through 4th grade build confidence and improve their reading skills by reading one-on-one with a volunteer or staff member. Kids can bring a favorite book from home or pick one off the library shelves, then enjoy a 20-minute session of reading practice. It’s a great way to develop skills, share stories, and make reading fun. Limited space. In-person registration begins at the start of the event. \n\nWednesdays at Sycamore Plaza Library\nThursdays at Pickerington Main Library\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "gahannapr-1954",
+   "title": "DramaKids: Fun with Improv",
+   "start": "2027-01-20T18:00-05:00",
+   "end": "2027-01-20T19:00-05:00",
+   "allDay": false,
+   "venue": "Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1954"
   },
   {
    "id": "ppl-17533692",
@@ -10597,7 +10660,7 @@
    "desc": "Head down to the Turtleneck Tavern to enjoy some live music from timeless cover artist Randy Gleason! He covers music from the ’60s to now with everything from Neil young to Three Doors Down. Watch him work his Boss pedal to loop material and split his guitar into some rocking solos!\n\nVisit the Turtleneck Tavern’s Facebook page for more information."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-24",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-23",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-24T10:00-05:00",
    "end": "2027-01-24T17:00-05:00",
@@ -11231,6 +11294,27 @@
    "desc": "January's Monday Makers explores creative ways to decorate a wood slice. Explore different techniques, such as painting, vinyl, stamping, scorch paste, decoupage, and miniature scenes.\n\nWhich idea piques your curiosity the most?\n\nAll supplies are provided. Registration is required.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
+   "id": "gahannapr-1939",
+   "title": "Kindertots",
+   "start": "2027-01-25T17:30-05:00",
+   "end": "2027-01-25T18:00-05:00",
+   "allDay": false,
+   "venue": "Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1939"
+  },
+  {
    "id": "fcdl-17877957",
    "title": "Magic Monday!",
    "start": "2027-01-25T18:00-05:00",
@@ -11271,6 +11355,27 @@
    "url": "https://pickeringtonlibrary.libnet.info/event/17530750",
    "source": "Pickerington Public Library",
    "desc": "January's Monday Makers explores creative ways to decorate a wood slice. Explore different techniques, such as painting, vinyl, stamping, scorch paste, decoupage, and miniature scenes.\n\nWhich idea piques your curiosity the most?\n\nAll supplies are provided. Registration is required.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "gahannapr-1923",
+   "title": "Kinderdance",
+   "start": "2027-01-25T18:05-05:00",
+   "end": "2027-01-25T18:50-05:00",
+   "allDay": false,
+   "venue": "The Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1923"
   },
   {
    "id": "ppl-18114726",
@@ -12111,6 +12216,27 @@
    "url": "https://pickeringtonlibrary.libnet.info/event/18139866",
    "source": "Pickerington Public Library",
    "desc": "Join us as we discuss two episodes covering the case of Emily Noble, a Westerville, Ohio, woman whose disappearance in 2020 sparked a search and investigation that would raise troubling questions about what happened to her. As investigators pieced together the events surrounding her disappearance, suspicion turned toward those closest to her, including her husband. Explore the timeline, evidence, and unanswered questions surrounding Emily Noble’s case.\n\nCome ready to listen, reflect, and share your thoughts in a respectful and engaging discussion.\n\nRecommended for adults due to content.\n\nBefore the meeting, please listen to the following free podcasts on your favorite podcast platform:\n\nThe Vanished Podcast - “Emily Noble\" 9/21/20\nGoing West: True Crime - “Emily Noble: Woman of the Woods” 5/26/26\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "gahannapr-1955",
+   "title": "DramaKids: Fun with Improv",
+   "start": "2027-01-27T18:00-05:00",
+   "end": "2027-01-27T19:00-05:00",
+   "allDay": false,
+   "venue": "Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1955"
   },
   {
    "id": "ppl-17409505",
@@ -13310,7 +13436,7 @@
    "desc": "Join the Fairfield County Park District to see whoooo they can find in our own backyard at Coyote Run Nature Preserve. Be prepared to hike up to 1 mile in low light. They’ll be meeting at the shelter pavilion. All ages are welcome.\n\nVisit the Fairfield County Park District’s Facebook page for more information."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-31",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-30",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-31T10:00-05:00",
    "end": "2027-01-31T17:00-05:00",
@@ -13480,6 +13606,90 @@
    "url": "https://visitfairfieldcounty.org/events/dylan-leblanc-and-phinley-mckee-live-at-rockmill-brewery/",
    "source": "Visit Fairfield County",
    "desc": "Join the Rockmill Brewery Farmhouse for an intimate, acoustic evening with Dylan LeBlanc and an opening set by Phinley McKee. Both are rising artists with a soulful feel and real talent. Doors open at 6 PM. Tickets are $33.85 per person, and can be purchased at the link here.\n\nVisit Rockmill Brewery’s Facebook page for more information."
+  },
+  {
+   "id": "commons-10001478",
+   "title": "FREE Wanderlights",
+   "start": "2027-02-01T17:00-05:00",
+   "end": "2027-02-01T22:00-05:00",
+   "allDay": false,
+   "venue": "Columbus Commons",
+   "address": "160 S High St , OH, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": 39.9587,
+   "lon": -82.9999,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://columbuscommons.org/event/free-wanderlights/2027-02-01/",
+   "source": "Columbus Commons",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Bicentennial Park. Wander your way through the kaleidoscope of color in the heart of Downtown Columbus. Learn more about Wanderlights here!\n\nPlus, during Wander Nights at Wanderlights, find an ultra-festive atmosphere on Fridays and Saturdays from December 4 – 19."
+  },
+  {
+   "id": "scioto-10000634",
+   "title": "Wanderlights",
+   "start": "2027-02-01T17:00-05:00",
+   "end": "2027-02-01T22:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wanderlights/2027-02-01/",
+   "source": "Scioto Mile",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
+  },
+  {
+   "id": "gahannapr-1940",
+   "title": "Kindertots",
+   "start": "2027-02-01T17:30-05:00",
+   "end": "2027-02-01T18:00-05:00",
+   "allDay": false,
+   "venue": "Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1940"
+  },
+  {
+   "id": "gahannapr-1924",
+   "title": "Kinderdance",
+   "start": "2027-02-01T18:05-05:00",
+   "end": "2027-02-01T18:50-05:00",
+   "allDay": false,
+   "venue": "The Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1924"
   }
  ]
 }
