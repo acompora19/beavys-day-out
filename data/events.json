@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-21T10:48:25.754Z",
+ "generated": "2026-12-21T22:40:04.583Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
-   "rows": 360,
-   "kept": 104,
-   "ms": 4734
+   "rows": 362,
+   "kept": 105,
+   "ms": 4631
   },
   {
    "source": "Fairfield County District Library",
    "rows": 143,
-   "kept": 143,
-   "ms": 1025
+   "kept": 141,
+   "ms": 475
   },
   {
    "source": "Pickerington Public Library",
-   "rows": 276,
-   "kept": 276,
-   "ms": 813
+   "rows": 277,
+   "kept": 275,
+   "ms": 694
   },
   {
    "source": "City of Canal Winchester",
    "rows": 150,
    "kept": 6,
-   "ms": 614
+   "ms": 543
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 333
+   "ms": 243
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 90
+   "ms": 58
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 3,
-   "ms": 985
+   "ms": 359
   },
   {
    "source": "Downtown Columbus",
    "rows": 90,
-   "kept": 88,
-   "ms": 4633
+   "kept": 89,
+   "ms": 4684
   },
   {
    "source": "Columbus Recreation & Parks",
-   "rows": 4,
-   "kept": 4,
-   "ms": 699
+   "rows": 5,
+   "kept": 5,
+   "ms": 643
   },
   {
    "source": "Metro Parks",
    "rows": 5,
    "kept": 5,
-   "ms": 1630
+   "ms": 2587
   },
   {
    "source": "Columbus Commons",
    "rows": 46,
-   "kept": 45,
-   "ms": 1181
+   "kept": 46,
+   "ms": 2314
   },
   {
    "source": "Scioto Mile",
    "rows": 46,
-   "kept": 45,
-   "ms": 1138
+   "kept": 46,
+   "ms": 1073
   },
   {
    "source": "City of Gahanna",
    "rows": 106,
    "kept": 4,
-   "ms": 596
+   "ms": 381
   },
   {
    "source": "Gahanna Parks & Recreation",
-   "rows": 176,
-   "kept": 27,
-   "ms": 152
+   "rows": 178,
+   "kept": 29,
+   "ms": 171
   },
   {
    "source": "City of Grove City",
    "rows": 2,
    "kept": 2,
-   "ms": 247
+   "ms": 205
   },
   {
    "source": "City of Worthington",
    "rows": 89,
    "kept": 18,
-   "ms": 473
+   "ms": 505
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 343
+   "ms": 300
   },
   {
    "source": "Standing freebies",
    "rows": 8,
    "kept": 8,
-   "ms": 6
+   "ms": 8
   }
  ],
  "events": [
@@ -322,109 +322,25 @@
    "desc": "Join FYN and Co Mercantile for the biggest discounts of the season before Christmas! They want you to enjoy all the pretties holiday finds before its over. Their offers are as follows:\n\nAll Holiday Decor & Apparel 50% OFF\n\nThis includes all garlands, ornaments, pillows, greenery/floral picks, tabletop decor, Santas, wreaths, holiday themed fleece – EVERYTHING holiday!\n\nAll Jar Candles are 2/$28\n\nAll scents and sizes – mix or match.\n\nEverything Else – 30% OFF\n\nYes. Everything.\n\nEvent Hours:\n\nThursday, 12/17 11-6pmFriday, 12/18 11-6pmSaturday, 12/19 10-4pmSunday, 12/20 11-4pmMonday, 12/21 11-4pm\n\n \n\nVisit FYN and Co Mercantile’s Facebook page for more information."
   },
   {
-   "id": "fcdl-17870454",
-   "title": "Common Threads AM",
-   "start": "2026-12-21T10:00-05:00",
-   "end": "2026-12-21T12:00-05:00",
+   "id": "crp-31181",
+   "title": "Kapital Crusher",
+   "start": "2026-12-21T08:00-05:00",
+   "end": "2026-12-21T17:00-05:00",
    "allDay": false,
-   "venue": "*Main Library · Boardroom (Lancaster)",
-   "address": "",
-   "town": "Lancaster",
+   "venue": "Lou Berliner Sports Park",
+   "address": "325 Greenlawn Ave., Columbus, OH, 43223",
+   "town": "Columbus",
    "lat": null,
    "lon": null,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17870454",
-   "source": "Fairfield County District Library",
-   "desc": "Whether you want to spin a yarn or find a tight-knit community, Common Threads is the place for you.\n\nGather with fellow fiber enthusiasts for a relaxing session whatever yarn or thread-based craft fits your fancy.\n\nAll skill levels welcome even though meetings are communal, not instructional.\n\n \n\nRegister now on our website, our app, or by calling (740) 653-2745, extension 160."
-  },
-  {
-   "id": "fcdl-17877996",
-   "title": "Big Kid Yoga",
-   "start": "2026-12-21T10:00-05:00",
-   "end": "2026-12-21T12:00-05:00",
-   "allDay": false,
-   "venue": "*Main Library · Gallery (Lancaster)",
-   "address": "",
-   "town": "Lancaster",
-   "lat": null,
-   "lon": null,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17877996",
-   "source": "Fairfield County District Library",
-   "desc": "Start your school break with a relaxing session of Big Kid Yoga. Join us for playfulness and fun. \n\nRegister online, on our app, by by calling (740) 653 - 2745 ext. 140\n\nSpace for this program is limited. There will be a waiting list, so please call to cancel if you can no longer attend."
-  },
-  {
-   "id": "ppl-17607281",
-   "title": "STEAM Spots",
-   "start": "2026-12-21T10:00-05:00",
-   "end": "2026-12-21T12:00-05:00",
-   "allDay": false,
-   "venue": "Pickerington Main Library · Barn,Meeting Room A",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/17607281",
-   "source": "Pickerington Public Library",
-   "desc": "Start winter break off with some STEAM fun! The Works: Ohio Center for History, Art & Technology will bring their exhibits for all ages to explore at your own pace. Stations will include hands-on science, technology, engineering, art, and math activities. \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
-   "id": "vfc-33433",
-   "title": "Watch an Interactive Movie at the Wagnalls Community Theater",
-   "start": "2026-12-21T10:30-05:00",
-   "end": "2026-12-21T12:30-05:00",
-   "allDay": false,
-   "venue": "150 E Columbus St",
-   "address": "150 East Columbus Street, Lithopolis, Ohio 43136, United States of America",
-   "town": "Lithopolis",
-   "lat": 39.8020299,
-   "lon": -82.8052297,
-   "area": "Fairfield County",
+   "area": "Columbus",
    "cost": "",
    "costNum": null,
    "free": false,
-   "kids": false,
+   "kids": true,
    "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/watch-an-interactive-movie-at-the-wagnalls-community-theater/",
-   "source": "Visit Fairfield County",
-   "desc": "Wagnalls Community Theater is bringing you the ultimate viewing experience this holiday season. They will be showing the Christmas classic: The Polar Express! This screening will include special activities and surprises that help bring the story to life.\n\nFor more information about their events, visit the Wagnalls Community Theater’s Facebook page."
-  },
-  {
-   "id": "ppl-16802624",
-   "title": "Page Turners Book Club",
-   "start": "2026-12-21T13:00-05:00",
-   "end": "2026-12-21T14:00-05:00",
-   "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room A",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/16802624",
-   "source": "Pickerington Public Library",
-   "desc": "Page Turners Book Club meets every Monday. We read aloud and discuss the book together in a relaxed atmosphere. \n\nAll reading levels are welcome. For specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+   "url": "https://columbusrecparks.com/calendar/kapital-crusher/",
+   "source": "Columbus Recreation & Parks",
+   "desc": "MW Tournament Factory\n\n419-618-0936"
   },
   {
    "id": "ppl-17616176",
@@ -2657,6 +2573,27 @@
    "desc": "Get cozy, listen to some awesome jams, and stab some wool! Bring in the the 2027 New Year in this playshop at Mud Gallery where you can drink up and tap into your creativity. You will learn the basics of needle-felt painting with wool with step-by-step instructions. You will get a kit with everything you need to make a scenic 4″ to 5″ picture using colored wool, a felting pad, and special felting needles. Don’t worry, if you don’t complete it in the 2-hour session, you can finish it later.\n\nTickets are $60.00 per person and can be purchased here.\n\nAlcohol is permitted. This is a 21+ event.\n\nVisit Mud Gallery’s Facebook page for more information."
   },
   {
+   "id": "vfc-33839",
+   "title": "Pregame NYE Countdown Party at L-City Coffee",
+   "start": "2026-12-31T19:30-05:00",
+   "end": "2026-12-31T23:30-05:00",
+   "allDay": false,
+   "venue": "123 N Broad St",
+   "address": "123 North Broad Street, Lancaster, Ohio 43130, United States",
+   "town": "Lancaster",
+   "lat": 39.714573,
+   "lon": -82.60220439999999,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/pregame-nye-countdown-party-at-l-city-coffee/",
+   "source": "Visit Fairfield County",
+   "desc": "Get your pre-game on with L-City Coffee before you ring in the New Year! They are kicking it old school with over 200 tabletop games, 1200+ retro arcade games, billiards, and movies in the Underground. All are free to play and every age is welcome. There will be drinks available. To get entry, all you have to do is make a purchase upstairs!\n\nThe coffee shop will close down at 11:45PM to ring in 2027 at the annual Glass Town Countdown in the heart of downtown Lancaster. Explore local restaurants and shops, then make your way to Zane Square to warm up with hot chocolate, enjoy an adult beverage within the Designated Outdoor Refreshment Area, and count down the final moments of 2026 alongside friends and neighbors.\n\nVisit L-City Coffee’s Facebook page for more information."
+  },
+  {
    "id": "vfc-27122",
    "title": "Night at the Museum with The Ohio Glass Museum",
    "start": "2026-12-31T20:00-05:00",
@@ -2928,6 +2865,27 @@
    "url": "https://www.fcdlibrary.org/event/17881345",
    "source": "Fairfield County District Library",
    "desc": "Getting Ready to Write / Introduction to Plot\n\nintroduces you to the goals of the This Year You Will Write Your Novel program, the resources available for the project, and how the program works. It also prepares you for the writing process by explaining the Flash Writing technique, tapping into your unconscious mind for ideas, and tips to keep your creative juices flowing.\n\nThe session will also provide a brief overview of plot for your novel, and how to transform an idea into a novel-length story."
+  },
+  {
+   "id": "gahannapr-1961",
+   "title": "Adult & Pediatric First Aid, CPR, and AED Training",
+   "start": "2027-01-02T10:00-05:00",
+   "end": "2027-01-02T16:00-05:00",
+   "allDay": false,
+   "venue": "Gahanna Civic Center > The Landing at 825",
+   "address": "825 Tech Center Drive Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1961"
   },
   {
    "id": "fcdl-17623801",
@@ -5676,6 +5634,27 @@
    "desc": "https://www.gahanna.gov/calendar.aspx?EID=1937"
   },
   {
+   "id": "ppl-18258753",
+   "title": "Friends of the Pickerington Public Library",
+   "start": "2027-01-11T18:00-05:00",
+   "end": "2027-01-11T19:00-05:00",
+   "allDay": false,
+   "venue": "Pickerington Main Library · Meeting Room C",
+   "address": "201 Opportunity Way, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.8958,
+   "lon": -82.7563,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/18258753",
+   "source": "Pickerington Public Library",
+   "desc": "For more information, visit https://pickeringtonlibrary.org/about/friends-of-pickerington-public-library/"
+  },
+  {
    "id": "gahannapr-1921",
    "title": "Kinderdance",
    "start": "2027-01-11T18:05-05:00",
@@ -5723,7 +5702,7 @@
    "start": "2027-01-11T18:30-05:00",
    "end": "2027-01-11T19:00-05:00",
    "allDay": false,
-   "venue": "Pickerington Main Library · Meeting Room A",
+   "venue": "Pickerington Main Library",
    "address": "201 Opportunity Way, Pickerington, OH 43147",
    "town": "Pickerington",
    "lat": 39.8958,
@@ -13160,6 +13139,27 @@
    "desc": "Cheer on the Columbus Blue Jackets in this regular season game at Nationwide Arena!\n\nGet tickets here!"
   },
   {
+   "id": "vfc-33837",
+   "title": "Winterfest 2027 at Lucky’s Lakeside Grill",
+   "start": "2027-01-31T08:00-05:00",
+   "end": "2027-02-01T02:30-05:00",
+   "allDay": false,
+   "venue": "14595 Zion Rd",
+   "address": "14595 Zion Road, Thornville, OH, USA",
+   "town": "Thornville",
+   "lat": 39.9119802,
+   "lon": -82.4125116,
+   "area": "Fairfield County",
+   "cost": "$4",
+   "costNum": 4,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/winterfest-2027-at-luckys-lakeside-grill/",
+   "source": "Visit Fairfield County",
+   "desc": "Lucky’s Lakeside Grill is preparing for Benny the Bass to take the bait this season with music and bucket specials! Their doors will be open at 8AM on Saturday. The beats will be bumpin’ with a DJ and all your favorite tunes. Lucky Lemonades will be $4.00 alongside jello shots. Warm up here before going to any other outdoor festivities!\n\n \n\nVisit the Lucky’s Lakeside Grill Facebook page for more information."
+  },
+  {
    "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-31",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-31T10:00-05:00",
@@ -14527,6 +14527,69 @@
    "url": "https://visitfairfieldcounty.org/events/2027-02-03-winter-dart-league-at-combustion-brewery/",
    "source": "Visit Fairfield County",
    "desc": "The Winter Dart League at Combustion Brewery & Taproom starts on January 6th! This is an all skill levels welcome league! Steel tip darts and regulation board provided. Weekly on Wednesdays from 7:30 p.m. to 10 p.m. upstairs in the Combustion Private Event Space!\n\nFor more information, please visit Combustion’s Facebook page."
+  },
+  {
+   "id": "dtc-10022752",
+   "title": "FREE Wanderlights",
+   "start": "2027-02-04T17:00-05:00",
+   "end": "2027-02-04T22:00-05:00",
+   "allDay": false,
+   "venue": "",
+   "address": "OH",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/free-wanderlights-2/2027-02-04/",
+   "source": "Downtown Columbus",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Bicentennial Park. Wander your way through the kaleidoscope of color in the heart of Downtown Columbus. Learn more about Wanderlights here! \n\nPlus, during Wander Nights at Wanderlights, find an ultra-festive atmosphere on Fridays and Saturdays from December 4 – 19."
+  },
+  {
+   "id": "scioto-10000637",
+   "title": "Wanderlights",
+   "start": "2027-02-04T17:00-05:00",
+   "end": "2027-02-04T22:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wanderlights/2027-02-04/",
+   "source": "Scioto Mile",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
+  },
+  {
+   "id": "gahannapr-1901",
+   "title": "Sporties for Shorties",
+   "start": "2027-02-04T17:00-05:00",
+   "end": "2027-02-04T18:00-05:00",
+   "allDay": false,
+   "venue": "Peace Lutheran Church",
+   "address": "455 Clark State Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1901"
   }
  ]
 }
