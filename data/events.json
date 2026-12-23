@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-23T10:21:25.130Z",
+ "generated": "2026-12-23T20:45:41.032Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
    "rows": 399,
-   "kept": 114,
-   "ms": 5256
+   "kept": 116,
+   "ms": 4261
   },
   {
    "source": "Fairfield County District Library",
    "rows": 144,
    "kept": 144,
-   "ms": 657
+   "ms": 658
   },
   {
    "source": "Pickerington Public Library",
-   "rows": 288,
-   "kept": 288,
-   "ms": 980
+   "rows": 316,
+   "kept": 316,
+   "ms": 852
   },
   {
    "source": "City of Canal Winchester",
    "rows": 150,
    "kept": 6,
-   "ms": 524
+   "ms": 514
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 321
+   "ms": 347
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 78
+   "ms": 70
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 3,
-   "ms": 753
+   "ms": 808
   },
   {
    "source": "Downtown Columbus",
    "rows": 89,
-   "kept": 87,
-   "ms": 2712
+   "kept": 86,
+   "ms": 3801
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 4,
    "kept": 4,
-   "ms": 906
+   "ms": 653
   },
   {
    "source": "Metro Parks",
    "rows": 3,
    "kept": 3,
-   "ms": 1683
+   "ms": 1674
   },
   {
    "source": "Columbus Commons",
    "rows": 46,
    "kept": 45,
-   "ms": 1566
+   "ms": 1062
   },
   {
    "source": "Scioto Mile",
    "rows": 46,
    "kept": 45,
-   "ms": 1266
+   "ms": 1037
   },
   {
    "source": "City of Gahanna",
    "rows": 106,
    "kept": 4,
-   "ms": 553
+   "ms": 664
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 178,
-   "kept": 29,
-   "ms": 144
+   "kept": 30,
+   "ms": 121
   },
   {
    "source": "City of Grove City",
    "rows": 2,
    "kept": 2,
-   "ms": 289
+   "ms": 286
   },
   {
    "source": "City of Worthington",
    "rows": 89,
-   "kept": 19,
-   "ms": 445
+   "kept": 20,
+   "ms": 549
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 511
+   "ms": 353
   },
   {
    "source": "Standing freebies",
    "rows": 9,
    "kept": 8,
-   "ms": 5
+   "ms": 4
   }
  ],
  "events": [
@@ -299,27 +299,6 @@
    "url": "https://visitfairfieldcounty.org/events/saturday-pop-ups-with-juniper-and-ivy-coffeehouse/",
    "source": "Visit Fairfield County",
    "desc": "Have you been meaning to try Dockside Donuts in Buckeye Lake? Head over to Juniper and Ivy Coffeehouse to celebrate their collaborative pop-ups throughout the winter season! The dates are as follows:\n\nDecember 12th & 19th\n\nJanuary 9th, 16th, 23rd & 30th\n\nCompliment your morning coffee run with the perfect sweet treat!\n\n \n\nVisit Juniper and Ivy’s Facebook page for more information."
-  },
-  {
-   "id": "dtc-10004706",
-   "title": "November Project Scioto Mile Free Workout",
-   "start": "2026-12-23T06:00-05:00",
-   "end": "2026-12-23T08:00-05:00",
-   "allDay": false,
-   "venue": "Genoa Park",
-   "address": "303 W Broad St, Columbus, OH",
-   "town": "Columbus",
-   "lat": 39.9598672,
-   "lon": -83.0054187,
-   "area": "Columbus",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/november-project-scioto-mile-free-workout/2026-12-23/",
-   "source": "Downtown Columbus",
-   "desc": "November Project is a free outside fitness group that started in Boston in 2011 to break down barriers to movement! Now in 53 cities around the globe, we create free, fun, scalable (adjustable to your fitness level) workouts for all ages – and doggos!\n\nOur workout starts at 6:14a every Wednesday morning in Genoa Park on the Scioto Mile (on the steps behind COSI). We work out for 45 minutes together until 7am, then walk down to One Line Coffee to hang out before work!\n\nCome join us if you’re an off-the-couch fitness newbie, a runner looking to cross-train, or any fitness level in between, we’d love to see you!"
   },
   {
    "id": "fcdl-17771426",
@@ -4412,6 +4391,27 @@
    "desc": "Relax into your weekend with a movie & crafts with friends. Our Teen Librarian will choose a family-friendly movie from our collection to show after school. If you’re a fan of Crafternoon, you will love this too! We will also have a special craft out for you to work on during the movie. Popcorn provided, as well!\n\nCheck out Final Friday: Karaoke & Chill for an extra special Friday event! \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
+   "id": "ppl-17409926",
+   "title": "Friday Chill",
+   "start": "2027-01-08T16:00-05:00",
+   "end": "2027-01-08T17:30-05:00",
+   "allDay": false,
+   "venue": "Pickerington Main Library · Meeting Room C",
+   "address": "201 Opportunity Way, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.8958,
+   "lon": -82.7563,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/17409926",
+   "source": "Pickerington Public Library",
+   "desc": "Friday Chill is a dedicated space for students in grades 7-12 to relax at the end of the school week. Stop by for a snack to refuel before extracurricular activities, or stick around and hang out with friends! Each week, we'll have a different craft, video game, movie screening, or other activity to fill your afternoon.\n\nFriday Chill follows the PLSD scheduled school calendar.\n\nFor specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
    "id": "ppl-18141558",
    "title": "ROX: Ruling Our eXperiences",
    "start": "2027-01-08T17:00-05:00",
@@ -5002,6 +5002,27 @@
    "url": "https://pickeringtonlibrary.libnet.info/event/17506321",
    "source": "Pickerington Public Library",
    "desc": "Meet the cats from FurBaby 911, a local Pickerington cat rescue, while listening to fun feline stories. Give the cats comfort, companionship, and a little extra love while they wait for their forever homes.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "vfc-33931",
+   "title": "Mindful Living Playshop at Mud Gallery",
+   "start": "2027-01-10T14:30-05:00",
+   "end": "2027-01-10T16:00-05:00",
+   "allDay": false,
+   "venue": "123 N Columbus St",
+   "address": "123 North Columbus Street, Lancaster, Ohio 43130, United States",
+   "town": "Lancaster",
+   "lat": 39.714615,
+   "lon": -82.60466339999999,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/mindful-living-playshop-at-mud-gallery/",
+   "source": "Visit Fairfield County",
+   "desc": "Gather around this January to Mud Gallery for a mindful living playshop, where you will explore empathy with individual and small group practices. This is what we call empathy: listening for understanding without judgment, or trying to offer advice or fix anything. This is a donation-based event. Your gift helps Mud Gallery host events like these to be offered freely and allows anyone regardless of resources to attend.\n\nRegister for the event here at the link.\n\n“Deep listening is the kind of listening that can help relieve the suffering of another person. You can call it compassionate listening. You listen with only one purpose: to help him or her to empty his heart.” – Thich Nhat Hanh\n\nVisit Mud Gallery’s Facebook page for more information."
   },
   {
    "id": "vfc-33550",
@@ -7146,6 +7167,27 @@
    "desc": "Relax into your weekend with a movie & crafts with friends. Our Teen Librarian will choose a family-friendly movie from our collection to show after school. If you’re a fan of Crafternoon, you will love this too! We will also have a special craft out for you to work on during the movie. Popcorn provided, as well!\n\nCheck out Final Friday: Karaoke & Chill for an extra special Friday event! \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
+   "id": "ppl-17409927",
+   "title": "Friday Chill",
+   "start": "2027-01-15T16:00-05:00",
+   "end": "2027-01-15T17:30-05:00",
+   "allDay": false,
+   "venue": "Pickerington Main Library · Meeting Room A",
+   "address": "201 Opportunity Way, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.8958,
+   "lon": -82.7563,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/17409927",
+   "source": "Pickerington Public Library",
+   "desc": "Friday Chill is a dedicated space for students in grades 7-12 to relax at the end of the school week. Stop by for a snack to refuel before extracurricular activities, or stick around and hang out with friends! Each week, we'll have a different craft, video game, movie screening, or other activity to fill your afternoon.\n\nFriday Chill follows the PLSD scheduled school calendar.\n\nFor specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
    "id": "ppl-18141562",
    "title": "ROX: Ruling Our eXperiences",
    "start": "2027-01-15T17:00-05:00",
@@ -8683,6 +8725,27 @@
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
+   "id": "vfc-33935",
+   "title": "Life on the Ohio Canal with the Pickerington Library",
+   "start": "2027-01-20T17:30-05:00",
+   "end": "2027-01-20T18:30-05:00",
+   "allDay": false,
+   "venue": "201 Opportunity Way",
+   "address": "201 Opportunity Way, Pickerington, OH 43147, USA",
+   "town": "Pickerington",
+   "lat": 39.8749358,
+   "lon": -82.7585725,
+   "area": "Fairfield County",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": true,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/life-on-the-ohio-canal-with-the-pickerington-library/",
+   "source": "Visit Fairfield County",
+   "desc": "Join the Pickerington Public Library in attending a historical reenactment of Life on the Ohio Canal! Step back in time with historical reenactor Samuel Rowe, a canal boat captain who traveled the waterways from the 1840s through the 1880s. Hear stories about canal boats, travel, family life, and the people and places that shaped Fairfield County. Photographs of the canal at Lockville and nearby locations will accompany the presentation.\n\n \n\nVisit the Pickerington Public Library’s Facebook page for more information."
+  },
+  {
    "id": "ppl-18144969",
    "title": "Life on the Ohio Canal",
    "start": "2027-01-20T17:30-05:00",
@@ -9479,6 +9542,27 @@
    "url": "https://pickeringtonlibrary.libnet.info/event/16812663",
    "source": "Pickerington Public Library",
    "desc": "Relax into your weekend with a movie & crafts with friends. Our Teen Librarian will choose a family-friendly movie from our collection to show after school. If you’re a fan of Crafternoon, you will love this too! We will also have a special craft out for you to work on during the movie. Popcorn provided, as well!\n\nCheck out Final Friday: Karaoke & Chill for an extra special Friday event! \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "ppl-17409928",
+   "title": "Friday Chill",
+   "start": "2027-01-22T16:00-05:00",
+   "end": "2027-01-22T17:30-05:00",
+   "allDay": false,
+   "venue": "Pickerington Main Library · Meeting Room A",
+   "address": "201 Opportunity Way, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.8958,
+   "lon": -82.7563,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/17409928",
+   "source": "Pickerington Public Library",
+   "desc": "Friday Chill is a dedicated space for students in grades 7-12 to relax at the end of the school week. Stop by for a snack to refuel before extracurricular activities, or stick around and hang out with friends! Each week, we'll have a different craft, video game, movie screening, or other activity to fill your afternoon.\n\nFriday Chill follows the PLSD scheduled school calendar.\n\nFor specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
    "id": "vfc-33523",
@@ -12194,6 +12278,27 @@
    "desc": "Stop by the library after school each Final Friday (following the PLSD school calendar) for an enjoyable time with friends! Use our karaoke machine to sing a stellar solo or daring duet with a pal! Teens may also simply hang out as a viewer and work on a craft or enjoy a snack. All music selected must be family-friendly to create a peaceful environment for other library guests.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
   },
   {
+   "id": "ppl-17409929",
+   "title": "Friday Chill",
+   "start": "2027-01-29T16:00-05:00",
+   "end": "2027-01-29T17:30-05:00",
+   "allDay": false,
+   "venue": "Pickerington Main Library · Meeting Room A",
+   "address": "201 Opportunity Way, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.8958,
+   "lon": -82.7563,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/17409929",
+   "source": "Pickerington Public Library",
+   "desc": "Friday Chill is a dedicated space for students in grades 7-12 to relax at the end of the school week. Stop by for a snack to refuel before extracurricular activities, or stick around and hang out with friends! Each week, we'll have a different craft, video game, movie screening, or other activity to fill your afternoon.\n\nFriday Chill follows the PLSD scheduled school calendar.\n\nFor specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
    "id": "ppl-18141591",
    "title": "ROX: Ruling Our eXperiences",
    "start": "2027-01-29T17:00-05:00",
@@ -14865,6 +14970,27 @@
    "desc": "Make a Valentine's card for your loved one or someone special! Take a treat bag home, too! All supplies are provided; just bring your imagination. \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext 221."
   },
   {
+   "id": "ppl-17409930",
+   "title": "Friday Chill",
+   "start": "2027-02-05T16:00-05:00",
+   "end": "2027-02-05T17:30-05:00",
+   "allDay": false,
+   "venue": "Pickerington Main Library · Meeting Room A",
+   "address": "201 Opportunity Way, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.8958,
+   "lon": -82.7563,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/17409930",
+   "source": "Pickerington Public Library",
+   "desc": "Friday Chill is a dedicated space for students in grades 7-12 to relax at the end of the school week. Stop by for a snack to refuel before extracurricular activities, or stick around and hang out with friends! Each week, we'll have a different craft, video game, movie screening, or other activity to fill your afternoon.\n\nFriday Chill follows the PLSD scheduled school calendar.\n\nFor specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
    "id": "ppl-18141597",
    "title": "ROX: Ruling Our eXperiences",
    "start": "2027-02-05T17:00-05:00",
@@ -14947,6 +15073,48 @@
    "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=28",
    "source": "City of Worthington",
    "desc": "https://worthington.org/calendar.aspx?EID=9584"
+  },
+  {
+   "id": "worthington-9237",
+   "title": "Worthington Farmers Market",
+   "start": "2027-02-06T09:00-05:00",
+   "end": "2027-02-06T12:00-05:00",
+   "allDay": false,
+   "venue": "",
+   "address": "- The Shops at Worthington Place 7227 N High St Worthington OH 43085",
+   "town": "Worthington",
+   "lat": 40.0931,
+   "lon": -83.018,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=28",
+   "source": "City of Worthington",
+   "desc": "The Worthington Farmers Market was established in 1987 and is one of the largest and most respected markets in Ohio. The Market is held indoors at The Shops at Worthington Place during the months of November through April. During the summer months, the Market takes place outdoors in downtown Worthington. https://worthington.org/calendar.aspx?EID=9237"
+  },
+  {
+   "id": "gahannapr-1907",
+   "title": "Munchin' Munchkins",
+   "start": "2027-02-06T10:00-05:00",
+   "end": "2027-02-06T11:00-05:00",
+   "allDay": false,
+   "venue": "The Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1907"
   }
  ]
 }
