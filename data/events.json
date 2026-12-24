@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-23T20:45:41.032Z",
+ "generated": "2026-12-24T01:32:24.352Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
    "rows": 399,
    "kept": 116,
-   "ms": 4261
+   "ms": 9078
   },
   {
    "source": "Fairfield County District Library",
    "rows": 144,
-   "kept": 144,
-   "ms": 658
+   "kept": 143,
+   "ms": 639
   },
   {
    "source": "Pickerington Public Library",
    "rows": 316,
    "kept": 316,
-   "ms": 852
+   "ms": 796
   },
   {
    "source": "City of Canal Winchester",
    "rows": 150,
    "kept": 6,
-   "ms": 514
+   "ms": 665
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 347
+   "ms": 359
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 70
+   "ms": 88
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 3,
-   "ms": 808
+   "ms": 1005
   },
   {
    "source": "Downtown Columbus",
    "rows": 89,
-   "kept": 86,
-   "ms": 3801
+   "kept": 88,
+   "ms": 3661
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 4,
    "kept": 4,
-   "ms": 653
+   "ms": 688
   },
   {
    "source": "Metro Parks",
    "rows": 3,
    "kept": 3,
-   "ms": 1674
+   "ms": 1644
   },
   {
    "source": "Columbus Commons",
    "rows": 46,
-   "kept": 45,
-   "ms": 1062
+   "kept": 46,
+   "ms": 1418
   },
   {
    "source": "Scioto Mile",
    "rows": 46,
-   "kept": 45,
-   "ms": 1037
+   "kept": 46,
+   "ms": 1176
   },
   {
    "source": "City of Gahanna",
    "rows": 106,
    "kept": 4,
-   "ms": 664
+   "ms": 3921
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 178,
    "kept": 30,
-   "ms": 121
+   "ms": 2028
   },
   {
    "source": "City of Grove City",
    "rows": 2,
    "kept": 2,
-   "ms": 286
+   "ms": 280
   },
   {
    "source": "City of Worthington",
    "rows": 89,
-   "kept": 20,
-   "ms": 549
+   "kept": 21,
+   "ms": 408
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 353
+   "ms": 330
   },
   {
    "source": "Standing freebies",
-   "rows": 9,
-   "kept": 8,
-   "ms": 4
+   "rows": 11,
+   "kept": 9,
+   "ms": 9
   }
  ],
  "events": [
@@ -301,27 +301,6 @@
    "desc": "Have you been meaning to try Dockside Donuts in Buckeye Lake? Head over to Juniper and Ivy Coffeehouse to celebrate their collaborative pop-ups throughout the winter season! The dates are as follows:\n\nDecember 12th & 19th\n\nJanuary 9th, 16th, 23rd & 30th\n\nCompliment your morning coffee run with the perfect sweet treat!\n\n \n\nVisit Juniper and Ivy’s Facebook page for more information."
   },
   {
-   "id": "fcdl-17771426",
-   "title": "Ask the Tech Trainer",
-   "start": "2026-12-23T10:00-05:00",
-   "end": "2026-12-23T16:00-05:00",
-   "allDay": false,
-   "venue": "Northwest Branch",
-   "address": "",
-   "town": "Lancaster",
-   "lat": null,
-   "lon": null,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/17771426",
-   "source": "Fairfield County District Library",
-   "desc": "Not sure what to do with that new device? Locked out of an account? Struggling to figure out your mobile phone? Meet with Guiding Ohio Online Technology Trainer Andrew for one-on-one assistance with a variety of technology topics. Drop in between 10 am and 4 pm or schedule an appointment online: https://appt.link/FPLTechHelp\n\nThis project was made possible in part by the Institute of Museum and Library Services and the State Library of Ohio."
-  },
-  {
    "id": "vfc-33667",
    "title": "Ugly Sweater Party at Pickerington’s Combustion Brewery",
    "start": "2026-12-23T11:00-05:00",
@@ -446,27 +425,6 @@
    "url": "https://www.sciotomile.com/event/wanderlights/2026-12-23/",
    "source": "Scioto Mile",
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
-  },
-  {
-   "id": "vfc-32678",
-   "title": "Run Club at Double Edge Brewing",
-   "start": "2026-12-23T17:30-05:00",
-   "end": "2026-12-23T18:30-05:00",
-   "allDay": false,
-   "venue": "158 W Chestnut St",
-   "address": "158 West Chestnut Street, Lancaster, Ohio 43130, United States of America",
-   "town": "Lancaster",
-   "lat": 39.7123144,
-   "lon": -82.6041679,
-   "area": "Fairfield County",
-   "cost": "$1",
-   "costNum": 1,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/2026-12-23-run-club-at-double-edge-brewing/",
-   "source": "Visit Fairfield County",
-   "desc": "Lace up your running shoes for Double Edge Brewing Co.’s Happy Hour Run Club happening every Wednesday at 5:30 p.m.! Meet them on the patio and get moving with a fun, laid-back run through the city. No pressure, no expectations just good vibes and movement at your pace. After the run, stick around to relax and reward yourself with $1 off pints and great company. There will be a Food Truck on the patio. All paces, ages, and abilities are welcome!\n\nFor more information, please visit Double Edge Brewing’s Facebook page."
   },
   {
    "id": "vfc-33843",
@@ -1099,7 +1057,7 @@
    "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-27",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-26",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-27T10:00-05:00",
    "end": "2026-12-27T17:00-05:00",
@@ -2615,7 +2573,7 @@
    "desc": "Family storytimes are early literacy programs designed for children (typically ages 0-6) and their caregivers. They feature a dynamic mix of read-aloud books, songs, rhymes, and movement activities meant to expand imaginations and build cooperative skills in a welcoming environment.\n\nThe Big Book Nook is located at 624 W. 5th Ave. Lancaster, Ohio."
   },
   {
-   "id": "recurring-short-north-gallery-hop-2027-01-02",
+   "id": "recurring-short-north-gallery-hop-2027-01-01",
    "title": "Short North Gallery Hop",
    "start": "2027-01-02T16:00-05:00",
    "end": "2027-01-02T20:00-05:00",
@@ -2724,7 +2682,7 @@
    "desc": "Cheer on the Columbus Blue Jackets in this regular season game at Nationwide Arena!\n\nGet tickets here!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-03",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-02",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -2749,7 +2707,7 @@
    ]
   },
   {
-   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-03",
+   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-02",
    "title": "Community Day at Franklin Park Conservatory",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -4895,7 +4853,7 @@
    "desc": "Starring Capathia Jenkins and Ryan Shaw, this program features songs by iconic artists like Michael Jackson, Prince, Whitney Houston, Gladys Knight, Elvis Presley, Diana Ross, Stevie Wonder, and more! Enjoy soaring full orchestrations featuring the Columbus Symphony conducted by Principal Pops Conductor Stuart Chafetz."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-10",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-09",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-10T10:00-05:00",
    "end": "2027-01-10T17:00-05:00",
@@ -5610,7 +5568,7 @@
    "indoor": true,
    "url": "https://www.fcdlibrary.org/event/17878297",
    "source": "Fairfield County District Library",
-   "desc": "A super-fun, interactive class for Mini Yogis where we take and imaginative yoga adventure incorporating animated yoga poses, music, and song, energizing bodies and minds. We will end with a peaceful relaxation with an (optional) organic lavender lotion foot rub.\n\nRegister online, on our app, by by calling (740) 653 - 2745 ext. 140"
+   "desc": "A super-fun, interactive class for Mini Yogis where we take and imaginative yoga adventure incorporating animated yoga poses, music, and song, energizing bodies and minds. We will end with a peaceful relaxation with an (optional) organic lavender lotion foot rub.\n\nJanuary 12, February 16, and February 23 will be on the second floor. The rest of the dates are on the third floor.\n\nRegister online, on our app, by by calling (740) 653 - 2745 ext. 140"
   },
   {
    "id": "ppl-17513835",
@@ -7629,7 +7587,7 @@
    "desc": "America’s LARGEST interactive true crime mystery dinner show is now playing in Columbus, OH!\n\nAt The Dinner Detective Murder Mystery Dinner Show, you’ll tackle a challenging crime while you feast on a fantastic dinner. Just beware! The criminal is lurking somewhere in the room, and you may find yourself as a Prime Suspect before you know it!\n\nEach admission includes our fantastic dinner, mystery entertainment, wait staff gratuity, prize package for Top Sleuth, and much more!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-17",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-16",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-17T10:00-05:00",
    "end": "2027-01-17T17:00-05:00",
@@ -8029,7 +7987,7 @@
    "indoor": true,
    "url": "https://www.fcdlibrary.org/event/17878298",
    "source": "Fairfield County District Library",
-   "desc": "A super-fun, interactive class for Mini Yogis where we take and imaginative yoga adventure incorporating animated yoga poses, music, and song, energizing bodies and minds. We will end with a peaceful relaxation with an (optional) organic lavender lotion foot rub.\n\nRegister online, on our app, by by calling (740) 653 - 2745 ext. 140"
+   "desc": "A super-fun, interactive class for Mini Yogis where we take and imaginative yoga adventure incorporating animated yoga poses, music, and song, energizing bodies and minds. We will end with a peaceful relaxation with an (optional) organic lavender lotion foot rub.\n\nJanuary 12, February 16, and February 23 will be on the second floor. The rest of the dates are on the third floor.\n\nRegister online, on our app, by by calling (740) 653 - 2745 ext. 140"
   },
   {
    "id": "ppl-17513838",
@@ -10090,7 +10048,7 @@
    "desc": "Head down to the Turtleneck Tavern to enjoy some live music from timeless cover artist Randy Gleason! He covers music from the ’60s to now with everything from Neil young to Three Doors Down. Watch him work his Boss pedal to loop material and split his guitar into some rocking solos!\n\nVisit the Turtleneck Tavern’s Facebook page for more information."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-24",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-23",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-24T10:00-05:00",
    "end": "2027-01-24T17:00-05:00",
@@ -10952,7 +10910,7 @@
    "indoor": true,
    "url": "https://www.fcdlibrary.org/event/17878299",
    "source": "Fairfield County District Library",
-   "desc": "A super-fun, interactive class for Mini Yogis where we take and imaginative yoga adventure incorporating animated yoga poses, music, and song, energizing bodies and minds. We will end with a peaceful relaxation with an (optional) organic lavender lotion foot rub.\n\nRegister online, on our app, by by calling (740) 653 - 2745 ext. 140"
+   "desc": "A super-fun, interactive class for Mini Yogis where we take and imaginative yoga adventure incorporating animated yoga poses, music, and song, energizing bodies and minds. We will end with a peaceful relaxation with an (optional) organic lavender lotion foot rub.\n\nJanuary 12, February 16, and February 23 will be on the second floor. The rest of the dates are on the third floor.\n\nRegister online, on our app, by by calling (740) 653 - 2745 ext. 140"
   },
   {
    "id": "ppl-17535764",
@@ -13055,7 +13013,7 @@
    "desc": "Lucky’s Lakeside Grill is preparing for Benny the Bass to take the bait this season with music and bucket specials! Their doors will be open at 8AM on Saturday. The beats will be bumpin’ with a DJ and all your favorite tunes. Lucky Lemonades will be $4.00 alongside jello shots. Warm up here before going to any other outdoor festivities!\n\n \n\nVisit the Lucky’s Lakeside Grill Facebook page for more information."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-31",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-30",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-31T10:00-05:00",
    "end": "2027-01-31T17:00-05:00",
@@ -13665,7 +13623,7 @@
    "indoor": true,
    "url": "https://www.fcdlibrary.org/event/17878300",
    "source": "Fairfield County District Library",
-   "desc": "A super-fun, interactive class for Mini Yogis where we take and imaginative yoga adventure incorporating animated yoga poses, music, and song, energizing bodies and minds. We will end with a peaceful relaxation with an (optional) organic lavender lotion foot rub.\n\nRegister online, on our app, by by calling (740) 653 - 2745 ext. 140"
+   "desc": "A super-fun, interactive class for Mini Yogis where we take and imaginative yoga adventure incorporating animated yoga poses, music, and song, energizing bodies and minds. We will end with a peaceful relaxation with an (optional) organic lavender lotion foot rub.\n\nJanuary 12, February 16, and February 23 will be on the second floor. The rest of the dates are on the third floor.\n\nRegister online, on our app, by by calling (740) 653 - 2745 ext. 140"
   },
   {
    "id": "fcdl-17502580",
@@ -15115,6 +15073,136 @@
    "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
    "source": "Gahanna Parks & Recreation",
    "desc": "https://www.gahanna.gov/calendar.aspx?EID=1907"
+  },
+  {
+   "id": "recurring-short-north-gallery-hop-2027-02-05",
+   "title": "Short North Gallery Hop",
+   "start": "2027-02-06T16:00-05:00",
+   "end": "2027-02-06T20:00-05:00",
+   "allDay": false,
+   "venue": "Short North Arts District",
+   "address": "High St between Goodale St and 5th Ave, Columbus, OH 43215",
+   "town": "Columbus",
+   "lat": 39.9777,
+   "lon": -83.004,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": false,
+   "url": "https://shortnorth.org/events/",
+   "source": "Standing freebies",
+   "desc": "First Saturday of every month, 4–8 PM: galleries and shops along High Street open their doors, with street performers and food. Free to wander.",
+   "tags": [
+    "art",
+    "walk"
+   ]
+  },
+  {
+   "id": "dtc-10022754",
+   "title": "FREE Wanderlights",
+   "start": "2027-02-06T17:00-05:00",
+   "end": "2027-02-06T22:00-05:00",
+   "allDay": false,
+   "venue": "",
+   "address": "OH",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/free-wanderlights-2/2027-02-06/",
+   "source": "Downtown Columbus",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Bicentennial Park. Wander your way through the kaleidoscope of color in the heart of Downtown Columbus. Learn more about Wanderlights here! \n\nPlus, during Wander Nights at Wanderlights, find an ultra-festive atmosphere on Fridays and Saturdays from December 4 – 19."
+  },
+  {
+   "id": "scioto-10000639",
+   "title": "Wanderlights",
+   "start": "2027-02-06T17:00-05:00",
+   "end": "2027-02-06T22:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wanderlights/2027-02-06/",
+   "source": "Scioto Mile",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
+  },
+  {
+   "id": "vfc-33351",
+   "title": "Owl Prowl at Smeck Park",
+   "start": "2027-02-06T18:00-05:00",
+   "end": "2027-02-06T19:30-05:00",
+   "allDay": false,
+   "venue": "7395 Basil Rd",
+   "address": "7395 Basil Rd, Baltimore, OH, USA",
+   "town": "Baltimore",
+   "lat": 39.83463,
+   "lon": -82.62201999999999,
+   "area": "Fairfield County",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/owl-prowl-at-smeck-park/",
+   "source": "Visit Fairfield County",
+   "desc": "The Fairfield County Park District invites you to hike Smeck Park after dark and see whooo may be lurking out there! They will be meeting at Cruit House.\n\nAges 8+\n\nVisit the Fairfield County Park District’s Facebook page for more information."
+  },
+  {
+   "id": "dtc-10012289",
+   "title": "The Dinner Detective Murder Mystery Dinner Show",
+   "start": "2027-02-06T18:00-05:00",
+   "end": "2027-02-06T21:00-05:00",
+   "allDay": false,
+   "venue": "Plaza Hotel Columbus at Capitol Square",
+   "address": "75 E State Street, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "$75",
+   "costNum": 75,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "https://downtowncolumbus.com/event/the-dinner-detective-murder-mystery-dinner-show-6/2027-02-06/",
+   "source": "Downtown Columbus",
+   "desc": "America’s LARGEST interactive true crime mystery dinner show is now playing in Columbus, OH!\n\nAt The Dinner Detective Murder Mystery Dinner Show, you’ll tackle a challenging crime while you feast on a fantastic dinner. Just beware! The criminal is lurking somewhere in the room, and you may find yourself as a Prime Suspect before you know it!\n\nEach admission includes our fantastic dinner, mystery entertainment, wait staff gratuity, prize package for Top Sleuth, and much more!"
+  },
+  {
+   "id": "worthington-9460",
+   "title": "Sarah Vaughan – The Divine One (Laura Camara & the Jake Reed Trio)",
+   "start": "2027-02-06T19:00-05:00",
+   "end": "2027-02-06T21:00-05:00",
+   "allDay": false,
+   "venue": "McConnell Arts Center",
+   "address": "777 Evening St Worthington OH 43085",
+   "town": "Worthington",
+   "lat": 40.0931,
+   "lon": -83.018,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=28",
+   "source": "City of Worthington",
+   "desc": "Sarah Vaughan - The Divine One is a special homage to one of the greatest voices of American Music. This show features some of the most loved songs from her long career including \"Nice Work if you can get it,\" \"Polkadots and Moonbeams,\" \"Doodlin',\" \"Shulie A Bop,\" \"East of the Sun,\" and more. \n \nComprised of some of Columbus’ top jazz musicians-- Bradley Mellen (bass), Tony Bonardi (piano), Jake Reed (drums), and Laura Camara (vocals), Laura Camara and the Jake Reed Trio have been lighting up stages since 2018. The group's unique musical interpretations, extraordinary improvisational skills, and incredible synergy electrify the music and transport the listener to the most unexpected places. The Jake Reed Trio has been performing at popular music venues for over 20 years. In 2018 they teamed up with award-winning jazz vocalist Laura Camara. Their most notable show, “Shades of Ellington,” was released as an album in 2024, and has gained popularity all over the state of Ohio and beyond. https://worthington.org/calendar.aspx?EID=9460"
   }
  ]
 }
