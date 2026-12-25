@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-25T01:25:27.076Z",
+ "generated": "2026-12-25T10:44:51.581Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
    "rows": 399,
-   "kept": 112,
-   "ms": 5317
+   "kept": 108,
+   "ms": 4718
   },
   {
    "source": "Fairfield County District Library",
-   "rows": 147,
-   "kept": 147,
-   "ms": 518
+   "rows": 146,
+   "kept": 146,
+   "ms": 486
   },
   {
    "source": "Pickerington Public Library",
-   "rows": 317,
-   "kept": 317,
-   "ms": 665
+   "rows": 318,
+   "kept": 318,
+   "ms": 841
   },
   {
    "source": "City of Canal Winchester",
    "rows": 150,
    "kept": 6,
-   "ms": 381
+   "ms": 560
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 336
+   "ms": 317
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 52
+   "ms": 71
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 3,
-   "ms": 835
+   "ms": 1169
   },
   {
    "source": "Downtown Columbus",
-   "rows": 88,
-   "kept": 86,
-   "ms": 5590
+   "rows": 86,
+   "kept": 85,
+   "ms": 3687
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 4,
    "kept": 4,
-   "ms": 573
+   "ms": 702
   },
   {
    "source": "Metro Parks",
    "rows": 3,
    "kept": 3,
-   "ms": 1679
+   "ms": 1765
   },
   {
    "source": "Columbus Commons",
    "rows": 46,
-   "kept": 46,
-   "ms": 2103
+   "kept": 45,
+   "ms": 1370
   },
   {
    "source": "Scioto Mile",
    "rows": 46,
-   "kept": 46,
-   "ms": 858
+   "kept": 45,
+   "ms": 1239
   },
   {
    "source": "City of Gahanna",
-   "rows": 106,
-   "kept": 3,
-   "ms": 304
+   "rows": 105,
+   "kept": 2,
+   "ms": 549
   },
   {
    "source": "Gahanna Parks & Recreation",
-   "rows": 178,
-   "kept": 29,
-   "ms": 102
+   "rows": 177,
+   "kept": 28,
+   "ms": 172
   },
   {
    "source": "City of Grove City",
    "rows": 2,
    "kept": 2,
-   "ms": 189
+   "ms": 258
   },
   {
    "source": "City of Worthington",
    "rows": 89,
    "kept": 21,
-   "ms": 265
+   "ms": 509
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 253
+   "ms": 304
   },
   {
    "source": "Standing freebies",
    "rows": 11,
    "kept": 11,
-   "ms": 7
+   "ms": 8
   }
  ],
  "events": [
@@ -196,27 +196,6 @@
    "desc": "A Christmas Tradition Returns to the Decorative Arts Center of Ohio! Celebrate six centuries of Christmas traditions with “Angels We Have Heard on High: 600 Years of Celebrating the Nativity,” opening November 27th, 2026, and on view through January 3rd, 2027. Featuring a remarkable collection of nativity scenes, sculptures, artwork, and decorative objects from the George and Jeanne Johnson Collection, the exhibition spans the 15th through 21st centuries and highlights Christmas traditions from around the world. Discover centuries of artistry, history, and the many ways cultures have celebrated the birth of Jesus. Many pieces have never before been displayed at DACO! Admission is always free!\n\nFor more information, please visit the Decorative Arts Center of Ohio’s Facebook page."
   },
   {
-   "id": "vfc-27008",
-   "title": "Carriage Rides at the Fairfield County Festival of Lights",
-   "start": "2026-11-27T17:30-05:00",
-   "end": "2026-12-24T21:00-05:00",
-   "allDay": false,
-   "venue": "157 E Fair Ave",
-   "address": "157 East Fair Avenue, Lancaster, Ohio 43130, United States of America",
-   "town": "Lancaster",
-   "lat": 39.7238438,
-   "lon": -82.59904240000002,
-   "area": "Fairfield County",
-   "cost": "Free–$125",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/carriage-rides-at-the-fairfield-county-festival-of-lights/",
-   "source": "Visit Fairfield County",
-   "desc": "Experience the Festival of Lights in a whole new way with festive carriage rides through the glowing holiday display. Each decorated wagonette is equipped with a radio so riders can enjoy music synchronized with the lights. New this year, the Festival of Lights admission is included with your carriage ride ticket! Simply show your ticket to the booth attendant at the entrance for admission to the festival.\n\nThe wagonette is open-air—dress for the weather and bring blankets. Rides operate in light rain, light snow, and cold temperatures. Make your evening even more special by visiting Santa on select dates, and be sure to stop by the concession stands to warm up with a cup of hot cocoa and enjoy some delicious holiday treats!\n\nRide Times:Multiple time slots are available. Select your preferred time when reserving tickets.\n\nPricing:• $15 per person or $125 per private carriage ride• Children in Arms (Under 3): Free (must remain on an adult’s lap; no ticket required)\n\nImportant Details:\n\nApproximately 20-30 minutes per ride.\n\n12 passengers max per ride time (4 passengers max for private carriage).\n\n Arrive at least 15 minutes before your scheduled ride.\n\nCarriages depart on time; late"
-  },
-  {
    "id": "vfc-32778",
    "title": "Holly Jolly Room at The Big Book Nook",
    "start": "2026-11-28T10:00-05:00",
@@ -301,132 +280,6 @@
    "desc": "Have you been meaning to try Dockside Donuts in Buckeye Lake? Head over to Juniper and Ivy Coffeehouse to celebrate their collaborative pop-ups throughout the winter season! The dates are as follows:\n\nDecember 12th & 19th\n\nJanuary 9th, 16th, 23rd & 30th\n\nCompliment your morning coffee run with the perfect sweet treat!\n\n \n\nVisit Juniper and Ivy’s Facebook page for more information."
   },
   {
-   "id": "fcdl-15405269",
-   "title": "Library Closed",
-   "start": "2026-12-24T00:00-05:00",
-   "end": "2026-12-24T23:59-05:00",
-   "allDay": true,
-   "venue": "All Library Locations",
-   "address": "",
-   "town": "Lancaster",
-   "lat": null,
-   "lon": null,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://www.fcdlibrary.org/event/15405269",
-   "source": "Fairfield County District Library",
-   "desc": "All Library locations are closed."
-  },
-  {
-   "id": "vfc-33628",
-   "title": "Christmas Eve Dinner at O’Huids Gaelic Pub",
-   "start": "2026-12-24T16:00-05:00",
-   "end": "2026-12-24T20:00-05:00",
-   "allDay": false,
-   "venue": "167 W Main St",
-   "address": "167 West Main Street, Lancaster, Ohio 43130, United States of America",
-   "town": "Lancaster",
-   "lat": 39.7139275,
-   "lon": -82.6044453,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/christmas-eve-dinner-at-ohuids-gaelic-pub/",
-   "source": "Visit Fairfield County",
-   "desc": "Join O’Huids Gaelic Pub for a delicious holiday dinner featuring savory meats and and seasonal greens on Christmas Eve. They offer your choice of slow-roasted prime rib served with an a au jus or pan-seared grouper finished with a rich brown butter and lemon sauce. Both entrées are served with a honey-glazed roasted fall vegetable medley with feta and cranberries, along with a fresh side salad.\n\nThey will be serving these specials from 4PM–8PM on Christmas Eve.\n\nCall the pub and make your reservations now at 740-422-8855! They look forward to spending a little bit of the holiday with the Pub Family.\n\nVisit the O’Huids Gaelic Pub’s Facebook page for more information."
-  },
-  {
-   "id": "dtc-10022710",
-   "title": "FREE Wanderlights",
-   "start": "2026-12-24T17:00-05:00",
-   "end": "2026-12-24T22:00-05:00",
-   "allDay": false,
-   "venue": "",
-   "address": "OH",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/free-wanderlights-2/2026-12-24/",
-   "source": "Downtown Columbus",
-   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Bicentennial Park. Wander your way through the kaleidoscope of color in the heart of Downtown Columbus. Learn more about Wanderlights here! \n\nPlus, during Wander Nights at Wanderlights, find an ultra-festive atmosphere on Fridays and Saturdays from December 4 – 19."
-  },
-  {
-   "id": "scioto-10000595",
-   "title": "Wanderlights",
-   "start": "2026-12-24T17:00-05:00",
-   "end": "2026-12-24T22:00-05:00",
-   "allDay": false,
-   "venue": "Bicentennial Park",
-   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": null,
-   "url": "https://www.sciotomile.com/event/wanderlights/2026-12-24/",
-   "source": "Scioto Mile",
-   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
-  },
-  {
-   "id": "vfc-33844",
-   "title": "Once Upon a Christmas at The Pines at Buckeye Ridge",
-   "start": "2026-12-24T18:00-05:00",
-   "end": "2026-12-24T21:00-05:00",
-   "allDay": false,
-   "venue": "3550 Blacklick-Eastern Rd NE",
-   "address": "3550 Blacklick-Eastern Rd NE, Millersport, OH 43046, USA",
-   "town": "Millersport",
-   "lat": 39.8920141,
-   "lon": -82.5171836,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/once-upon-a-christmas-at-the-pines-at-buckeye-ridge-6/",
-   "source": "Visit Fairfield County",
-   "desc": "Step into a Christmas story unlike any other at The Pines at Buckeye Ridge! Your journey begins inside their beautifully decorated Christmas Story Barn, where you’ll travel through three magical chapters filled with beloved Christmas characters, including Rudolph, the Misfit Toys, the Abominable Snow Monster, the magical world of Whoville and the Grinch, and their old friend Mr. Tree. But the story doesn’t end when you leave the barn! Step outside and follow the lights, where Christmas magic continues along a beautifully illuminated woodland trail. Travel deeper into the forest as you discover magical scenes, whimsical characters, glowing displays, and surprises around every turn.\n\nAnd of course, your journey leads to Santa’s Workshop, where the magic of Christmas comes to life! Enjoy Christmas story scenes, Rudolph & the Misfit Toys, Whoville & the Grinch, The Abominable Snow Monster, the Enchanted Christmas Forest, a lighted woodland trail, Santa’s Workshop, Christmas animals, cozy holiday moments, cookies & cocoa, and Christmas memories for the whole family! Purchase your tickets today before they sell out! This isn’t just a walk through Christmas lights, it’s a journey through "
-  },
-  {
-   "id": "vfc-33662",
-   "title": "Christmas Eve Open Mic Night at Turtleneck Tavern",
-   "start": "2026-12-24T19:00-05:00",
-   "end": "2026-12-24T22:00-05:00",
-   "allDay": false,
-   "venue": "702 E Main St",
-   "address": "702 East Main Street, Lancaster, OH, USA",
-   "town": "Lancaster",
-   "lat": 39.7132832,
-   "lon": -82.5874985,
-   "area": "Fairfield County",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://visitfairfieldcounty.org/events/christmas-eve-open-mic-night-at-turtleneck-tavern/",
-   "source": "Visit Fairfield County",
-   "desc": "The Turtleneck Tavern is hosting an open mic night this holiday season. So whether you sing, strum, or tell jokes, the stage is yours! Come share your talent, or just come cheer on your neighbors. Sign up when you arrive, grab a drink, find a seat, and enjoy a relaxed night of local talent.\n\nPerformers, bring your own instruments. We’ll provide a mic and speaker.\n\nPlease plan a safe ride home.\n\nVisit the Turtleneck Tavern’s Facebook page for more information."
-  },
-  {
    "id": "fcdl-15405270",
    "title": "Library Closed",
    "start": "2026-12-25T00:00-05:00",
@@ -446,27 +299,6 @@
    "url": "https://www.fcdlibrary.org/event/15405270",
    "source": "Fairfield County District Library",
    "desc": "All Library locations are closed."
-  },
-  {
-   "id": "gahanna-714",
-   "title": "Christmas Holiday",
-   "start": "2026-12-25T00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "venue": "",
-   "address": "- Gahanna OH 43230",
-   "town": "Gahanna",
-   "lat": 40.0195,
-   "lon": -82.8793,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27",
-   "source": "City of Gahanna",
-   "desc": "City Recognized Holiday - Closed https://www.gahanna.gov/calendar.aspx?EID=714"
   },
   {
    "id": "dtc-10017899",
@@ -847,7 +679,7 @@
    "desc": "The National Veterans Memorial and Museum (NVMM) will host Portraits of Courage: A Commander in Chief’s Tribute to America’s Warriors, a collection of original paintings by former President George W. Bush. The exhibition opens to the public on August 8, 2026.\n\nThe exhibition features more than 60 portraits of post-9/11 service members and Veterans, each one hand painted by President Bush and paired with a personal story of service, sacrifice, and resilience written by the former president.\n\nThe NVMM is open Thursday through Sunday, 10 a.m. to 5 p.m."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-26",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-27",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-27T10:00-05:00",
    "end": "2026-12-27T17:00-05:00",
@@ -2384,7 +2216,7 @@
    "desc": "Family storytimes are early literacy programs designed for children (typically ages 0-6) and their caregivers. They feature a dynamic mix of read-aloud books, songs, rhymes, and movement activities meant to expand imaginations and build cooperative skills in a welcoming environment.\n\nThe Big Book Nook is located at 624 W. 5th Ave. Lancaster, Ohio."
   },
   {
-   "id": "recurring-short-north-gallery-hop-2027-01-01",
+   "id": "recurring-short-north-gallery-hop-2027-01-02",
    "title": "Short North Gallery Hop",
    "start": "2027-01-02T16:00-05:00",
    "end": "2027-01-02T20:00-05:00",
@@ -2493,7 +2325,7 @@
    "desc": "Cheer on the Columbus Blue Jackets in this regular season game at Nationwide Arena!\n\nGet tickets here!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-02",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-03",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -2518,7 +2350,7 @@
    ]
   },
   {
-   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-02",
+   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-03",
    "title": "Community Day at Franklin Park Conservatory",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -4664,7 +4496,7 @@
    "desc": "Starring Capathia Jenkins and Ryan Shaw, this program features songs by iconic artists like Michael Jackson, Prince, Whitney Houston, Gladys Knight, Elvis Presley, Diana Ross, Stevie Wonder, and more! Enjoy soaring full orchestrations featuring the Columbus Symphony conducted by Principal Pops Conductor Stuart Chafetz."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-09",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-10",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-10T10:00-05:00",
    "end": "2027-01-10T17:00-05:00",
@@ -7398,7 +7230,7 @@
    "desc": "America’s LARGEST interactive true crime mystery dinner show is now playing in Columbus, OH!\n\nAt The Dinner Detective Murder Mystery Dinner Show, you’ll tackle a challenging crime while you feast on a fantastic dinner. Just beware! The criminal is lurking somewhere in the room, and you may find yourself as a Prime Suspect before you know it!\n\nEach admission includes our fantastic dinner, mystery entertainment, wait staff gratuity, prize package for Top Sleuth, and much more!"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-16",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-17",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-17T10:00-05:00",
    "end": "2027-01-17T17:00-05:00",
@@ -9859,7 +9691,7 @@
    "desc": "Head down to the Turtleneck Tavern to enjoy some live music from timeless cover artist Randy Gleason! He covers music from the ’60s to now with everything from Neil young to Three Doors Down. Watch him work his Boss pedal to loop material and split his guitar into some rocking solos!\n\nVisit the Turtleneck Tavern’s Facebook page for more information."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-23",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-24",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-24T10:00-05:00",
    "end": "2027-01-24T17:00-05:00",
@@ -12824,7 +12656,7 @@
    "desc": "Lucky’s Lakeside Grill is preparing for Benny the Bass to take the bait this season with music and bucket specials! Their doors will be open at 8AM on Saturday. The beats will be bumpin’ with a DJ and all your favorite tunes. Lucky Lemonades will be $4.00 alongside jello shots. Warm up here before going to any other outdoor festivities!\n\n \n\nVisit the Lucky’s Lakeside Grill Facebook page for more information."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-30",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-31",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-31T10:00-05:00",
    "end": "2027-01-31T17:00-05:00",
@@ -15012,7 +14844,7 @@
    "desc": "Who says crafts are just for kids? Come make art projects the whole family will enjoy.\n\nRegister online, on our app, or by calling (740) 653-2745 ext. 140"
   },
   {
-   "id": "recurring-short-north-gallery-hop-2027-02-05",
+   "id": "recurring-short-north-gallery-hop-2027-02-06",
    "title": "Short North Gallery Hop",
    "start": "2027-02-06T16:00-05:00",
    "end": "2027-02-06T20:00-05:00",
@@ -15142,7 +14974,7 @@
    "desc": "Sarah Vaughan - The Divine One is a special homage to one of the greatest voices of American Music. This show features some of the most loved songs from her long career including \"Nice Work if you can get it,\" \"Polkadots and Moonbeams,\" \"Doodlin',\" \"Shulie A Bop,\" \"East of the Sun,\" and more. \n \nComprised of some of Columbus’ top jazz musicians-- Bradley Mellen (bass), Tony Bonardi (piano), Jake Reed (drums), and Laura Camara (vocals), Laura Camara and the Jake Reed Trio have been lighting up stages since 2018. The group's unique musical interpretations, extraordinary improvisational skills, and incredible synergy electrify the music and transport the listener to the most unexpected places. The Jake Reed Trio has been performing at popular music venues for over 20 years. In 2018 they teamed up with award-winning jazz vocalist Laura Camara. Their most notable show, “Shades of Ellington,” was released as an album in 2024, and has gained popularity all over the state of Ohio and beyond. https://worthington.org/calendar.aspx?EID=9460"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-02-06",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-02-07",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-02-07T10:00-05:00",
    "end": "2027-02-07T17:00-05:00",
@@ -15167,7 +14999,7 @@
    ]
   },
   {
-   "id": "recurring-community-day-at-franklin-park-conservatory-2027-02-06",
+   "id": "recurring-community-day-at-franklin-park-conservatory-2027-02-07",
    "title": "Community Day at Franklin Park Conservatory",
    "start": "2027-02-07T10:00-05:00",
    "end": "2027-02-07T17:00-05:00",
@@ -15190,6 +15022,48 @@
     "garden",
     "free-day"
    ]
+  },
+  {
+   "id": "ppl-18141335",
+   "title": "Family American Sign Language Class",
+   "start": "2027-02-07T14:00-05:00",
+   "end": "2027-02-07T16:00-05:00",
+   "allDay": false,
+   "venue": "Pickerington Main Library · Meeting Room C",
+   "address": "201 Opportunity Way, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.8958,
+   "lon": -82.7563,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/18141335",
+   "source": "Pickerington Public Library",
+   "desc": "Family ASL classes will open the doors of communication with families and increase awareness and knowledge of ASL and Deaf Culture. The class includes instruction and hands-on group activities.\n\nThis class is designed for families with children ages 5 to 17. If you have Deaf or Hard of Hearing family members, a family member with communication issues, or you just want to learn sign language together as a family, this class is for you. All children must be accompanied by an adult (parent or guardian).\n\nRegistration required. Please register each member of your family (adult and child) separately. \n\nThis is an 8-week series. Please register once for the full 8-week series.\n\nPlease note there will be NO CLASS on 1/31/2027.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "ppl-17537812",
+   "title": "Blood on the Clocktower",
+   "start": "2027-02-07T14:00-05:00",
+   "end": "2027-02-07T17:00-05:00",
+   "allDay": false,
+   "venue": "Sycamore Plaza Library · Meeting Room",
+   "address": "7861 Refugee Rd, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.9173,
+   "lon": -82.7918,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/17537812",
+   "source": "Pickerington Public Library",
+   "desc": "On a stormy night, a shriek echoes through the town. Everyone rushes to the clock tower to find their beloved storyteller has been murdered, lying still at its base. The villagers realize some evil has been unleashed on their town. By day, this evil looks like one of their own, but by night, it goes about, picking them off one by one. Can they identify the killer? Or will evil overrun this town in the end?\n\nBlood on the Clocktower is an award-winning social deduction game in which a group of people works together to try to discover which one of them is the demon in their midst. During the game, you are either a \"good\" townsperson with roles that help you discover and share information with other \"good\" townspeople, or you are \"evil\" and try to sow lies and distrust among the other players. Each side wins when the other team is eliminated.\n\nEach session usually runs 60 to 90 minutes. You can expect to:\n\nDiscover what Blood on the Clocktower is.\n\nLearn how to play this game.\n\nMeet new people through the cooperative gameplay.\n\nEnjoy an afternoon of murder and mystery.\n\nLocal storyteller Kyle, known online as Santa, started his Clocktower journey 4 years ago and is a founding member of"
   },
   {
    "id": "dtc-10022755",
