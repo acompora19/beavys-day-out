@@ -1,112 +1,112 @@
 {
- "generated": "2026-12-25T20:38:38.192Z",
+ "generated": "2026-12-26T01:18:05.282Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
    "rows": 399,
    "kept": 108,
-   "ms": 4806
+   "ms": 4813
   },
   {
    "source": "Fairfield County District Library",
    "rows": 146,
    "kept": 146,
-   "ms": 482
+   "ms": 627
   },
   {
    "source": "Pickerington Public Library",
    "rows": 318,
    "kept": 318,
-   "ms": 1252
+   "ms": 663
   },
   {
    "source": "City of Canal Winchester",
    "rows": 150,
    "kept": 6,
-   "ms": 502
+   "ms": 438
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 320
+   "ms": 294
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 85
+   "ms": 55
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 3,
-   "ms": 889
+   "ms": 906
   },
   {
    "source": "Downtown Columbus",
    "error": "The operation was aborted due to timeout",
-   "ms": 49688
+   "ms": 25001
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 4,
    "kept": 4,
-   "ms": 711
+   "ms": 572
   },
   {
    "source": "Metro Parks",
    "rows": 3,
    "kept": 3,
-   "ms": 1842
+   "ms": 1614
   },
   {
    "source": "Columbus Commons",
    "rows": 46,
-   "kept": 45,
-   "ms": 1544
+   "kept": 46,
+   "ms": 1143
   },
   {
    "source": "Scioto Mile",
    "rows": 46,
-   "kept": 45,
-   "ms": 1172
+   "kept": 46,
+   "ms": 878
   },
   {
    "source": "City of Gahanna",
    "rows": 105,
    "kept": 2,
-   "ms": 664
+   "ms": 330
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 177,
-   "kept": 28,
-   "ms": 129
+   "kept": 30,
+   "ms": 111
   },
   {
    "source": "City of Grove City",
    "rows": 2,
    "kept": 2,
-   "ms": 265
+   "ms": 192
   },
   {
    "source": "City of Worthington",
    "rows": 89,
    "kept": 21,
-   "ms": 482
+   "ms": 370
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 291
+   "ms": 182
   },
   {
    "source": "Standing freebies",
    "rows": 11,
    "kept": 11,
-   "ms": 7
+   "ms": 4
   }
  ],
  "events": [
@@ -510,7 +510,7 @@
    "desc": "All Library locations are closed."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-27",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2026-12-26",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2026-12-27T10:00-05:00",
    "end": "2026-12-27T17:00-05:00",
@@ -1921,7 +1921,7 @@
    "desc": "Family storytimes are early literacy programs designed for children (typically ages 0-6) and their caregivers. They feature a dynamic mix of read-aloud books, songs, rhymes, and movement activities meant to expand imaginations and build cooperative skills in a welcoming environment.\n\nThe Big Book Nook is located at 624 W. 5th Ave. Lancaster, Ohio."
   },
   {
-   "id": "recurring-short-north-gallery-hop-2027-01-02",
+   "id": "recurring-short-north-gallery-hop-2027-01-01",
    "title": "Short North Gallery Hop",
    "start": "2027-01-02T16:00-05:00",
    "end": "2027-01-02T20:00-05:00",
@@ -1988,7 +1988,7 @@
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-03",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-02",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -2013,7 +2013,7 @@
    ]
   },
   {
-   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-03",
+   "id": "recurring-community-day-at-franklin-park-conservatory-2027-01-02",
    "title": "Community Day at Franklin Park Conservatory",
    "start": "2027-01-03T10:00-05:00",
    "end": "2027-01-03T17:00-05:00",
@@ -3991,7 +3991,7 @@
    "desc": "The Little Black Fish is an original interdisciplinary performance that brings a beloved Persian story to life through textile art, bilingual storytelling, music, movement, and light. Inspired by Samad Behrangi’s celebrated tale of a small fish who leaves the safety of a narrow stream in search of the wider world, the performance explores themes of curiosity, courage, transformation, and independent thought. \n \nAt the heart of the production is a 20-foot-long handcrafted textile tapestry river, created using embroidery, fabric collage, and layered transparent materials inspired by Persian textile traditions and the original illustrations of Farshid Mesghali. As performers animate the textile through movement, light, and sound, the stitched imagery transforms into a living storytelling landscape. \n \nThe Little Black Fish reimagines tapestry as a dynamic storytelling medium and introduces audiences to one of the most influential works of modern Persian literature. https://worthington.org/calendar.aspx?EID=9455"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-10",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-09",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-10T10:00-05:00",
    "end": "2027-01-10T17:00-05:00",
@@ -6683,7 +6683,7 @@
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-17",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-16",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-17T10:00-05:00",
    "end": "2027-01-17T17:00-05:00",
@@ -9060,7 +9060,7 @@
    "desc": "Head down to the Turtleneck Tavern to enjoy some live music from timeless cover artist Randy Gleason! He covers music from the ’60s to now with everything from Neil young to Three Doors Down. Watch him work his Boss pedal to loop material and split his guitar into some rocking solos!\n\nVisit the Turtleneck Tavern’s Facebook page for more information."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-24",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-23",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-24T10:00-05:00",
    "end": "2027-01-24T17:00-05:00",
@@ -11899,7 +11899,7 @@
    "desc": "Lucky’s Lakeside Grill is preparing for Benny the Bass to take the bait this season with music and bucket specials! Their doors will be open at 8AM on Saturday. The beats will be bumpin’ with a DJ and all your favorite tunes. Lucky Lemonades will be $4.00 alongside jello shots. Warm up here before going to any other outdoor festivities!\n\n \n\nVisit the Lucky’s Lakeside Grill Facebook page for more information."
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-31",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-01-30",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-01-31T10:00-05:00",
    "end": "2027-01-31T17:00-05:00",
@@ -14024,7 +14024,7 @@
    "desc": "Who says crafts are just for kids? Come make art projects the whole family will enjoy.\n\nRegister online, on our app, or by calling (740) 653-2745 ext. 140"
   },
   {
-   "id": "recurring-short-north-gallery-hop-2027-02-06",
+   "id": "recurring-short-north-gallery-hop-2027-02-05",
    "title": "Short North Gallery Hop",
    "start": "2027-02-06T16:00-05:00",
    "end": "2027-02-06T20:00-05:00",
@@ -14133,7 +14133,7 @@
    "desc": "Sarah Vaughan - The Divine One is a special homage to one of the greatest voices of American Music. This show features some of the most loved songs from her long career including \"Nice Work if you can get it,\" \"Polkadots and Moonbeams,\" \"Doodlin',\" \"Shulie A Bop,\" \"East of the Sun,\" and more. \n \nComprised of some of Columbus’ top jazz musicians-- Bradley Mellen (bass), Tony Bonardi (piano), Jake Reed (drums), and Laura Camara (vocals), Laura Camara and the Jake Reed Trio have been lighting up stages since 2018. The group's unique musical interpretations, extraordinary improvisational skills, and incredible synergy electrify the music and transport the listener to the most unexpected places. The Jake Reed Trio has been performing at popular music venues for over 20 years. In 2018 they teamed up with award-winning jazz vocalist Laura Camara. Their most notable show, “Shades of Ellington,” was released as an album in 2024, and has gained popularity all over the state of Ohio and beyond. https://worthington.org/calendar.aspx?EID=9460"
   },
   {
-   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-02-07",
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-02-06",
    "title": "Free Sunday at Columbus Museum of Art",
    "start": "2027-02-07T10:00-05:00",
    "end": "2027-02-07T17:00-05:00",
@@ -14158,7 +14158,7 @@
    ]
   },
   {
-   "id": "recurring-community-day-at-franklin-park-conservatory-2027-02-07",
+   "id": "recurring-community-day-at-franklin-park-conservatory-2027-02-06",
    "title": "Community Day at Franklin Park Conservatory",
    "start": "2027-02-07T10:00-05:00",
    "end": "2027-02-07T17:00-05:00",
@@ -14265,6 +14265,90 @@
    "url": "https://www.sciotomile.com/event/wanderlights/2027-02-07/",
    "source": "Scioto Mile",
    "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
+  },
+  {
+   "id": "commons-10001485",
+   "title": "FREE Wanderlights",
+   "start": "2027-02-08T17:00-05:00",
+   "end": "2027-02-08T22:00-05:00",
+   "allDay": false,
+   "venue": "Columbus Commons",
+   "address": "160 S High St , OH, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": 39.9587,
+   "lon": -82.9999,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://columbuscommons.org/event/free-wanderlights/2027-02-08/",
+   "source": "Columbus Commons",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Bicentennial Park. Wander your way through the kaleidoscope of color in the heart of Downtown Columbus. Learn more about Wanderlights here!\n\nPlus, during Wander Nights at Wanderlights, find an ultra-festive atmosphere on Fridays and Saturdays from December 4 – 19."
+  },
+  {
+   "id": "scioto-10000641",
+   "title": "Wanderlights",
+   "start": "2027-02-08T17:00-05:00",
+   "end": "2027-02-08T22:00-05:00",
+   "allDay": false,
+   "venue": "Bicentennial Park",
+   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
+   "town": "Columbus",
+   "lat": null,
+   "lon": null,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://www.sciotomile.com/event/wanderlights/2027-02-08/",
+   "source": "Scioto Mile",
+   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
+  },
+  {
+   "id": "gahannapr-1941",
+   "title": "Kindertots",
+   "start": "2027-02-08T17:30-05:00",
+   "end": "2027-02-08T18:00-05:00",
+   "allDay": false,
+   "venue": "Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1941"
+  },
+  {
+   "id": "gahannapr-1925",
+   "title": "Kinderdance",
+   "start": "2027-02-08T18:05-05:00",
+   "end": "2027-02-08T18:50-05:00",
+   "allDay": false,
+   "venue": "The Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1925"
   }
  ]
 }
