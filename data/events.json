@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-26T10:14:28.604Z",
+ "generated": "2026-12-26T19:27:56.651Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
    "rows": 399,
    "kept": 107,
-   "ms": 5122
+   "ms": 5289
   },
   {
    "source": "Fairfield County District Library",
    "rows": 147,
    "kept": 147,
-   "ms": 510
+   "ms": 802
   },
   {
    "source": "Pickerington Public Library",
    "rows": 329,
    "kept": 329,
-   "ms": 689
+   "ms": 987
   },
   {
    "source": "City of Canal Winchester",
    "rows": 150,
    "kept": 6,
-   "ms": 387
+   "ms": 580
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 188
+   "ms": 485
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 42
+   "ms": 71
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 3,
-   "ms": 801
+   "ms": 775
   },
   {
    "source": "Downtown Columbus",
    "rows": 85,
    "kept": 84,
-   "ms": 2819
+   "ms": 5390
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 4,
    "kept": 4,
-   "ms": 571
+   "ms": 702
   },
   {
    "source": "Metro Parks",
    "rows": 3,
    "kept": 3,
-   "ms": 1517
+   "ms": 1728
   },
   {
    "source": "Columbus Commons",
    "rows": 46,
    "kept": 45,
-   "ms": 1431
+   "ms": 1545
   },
   {
    "source": "Scioto Mile",
    "rows": 46,
    "kept": 45,
-   "ms": 1130
+   "ms": 1058
   },
   {
    "source": "City of Gahanna",
    "rows": 104,
    "kept": 2,
-   "ms": 291
+   "ms": 558
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 176,
    "kept": 30,
-   "ms": 96
+   "ms": 141
   },
   {
    "source": "City of Grove City",
    "rows": 2,
    "kept": 2,
-   "ms": 226
+   "ms": 279
   },
   {
    "source": "City of Worthington",
-   "rows": 89,
-   "kept": 21,
-   "ms": 290
+   "rows": 88,
+   "kept": 20,
+   "ms": 523
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 169
+   "ms": 311
   },
   {
    "source": "Standing freebies",
    "rows": 11,
    "kept": 11,
-   "ms": 5
+   "ms": 7
   }
  ],
  "events": [
@@ -278,27 +278,6 @@
    "url": "https://www.fcdlibrary.org/event/15405271",
    "source": "Fairfield County District Library",
    "desc": "All Library locations are closed."
-  },
-  {
-   "id": "worthington-9231",
-   "title": "Worthington Farmers Market",
-   "start": "2026-12-26T09:00-05:00",
-   "end": "2026-12-26T12:00-05:00",
-   "allDay": false,
-   "venue": "",
-   "address": "- The Shops at Worthington Place 7227 N High St Worthington OH 43085",
-   "town": "Worthington",
-   "lat": 40.0931,
-   "lon": -83.018,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=28",
-   "source": "City of Worthington",
-   "desc": "The Worthington Farmers Market was established in 1987 and is one of the largest and most respected markets in Ohio. The Market is held indoors at The Shops at Worthington Place during the months of November through April. During the summer months, the Market takes place outdoors in downtown Worthington. https://worthington.org/calendar.aspx?EID=9231"
   },
   {
    "id": "vfc-33948",
