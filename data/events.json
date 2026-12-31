@@ -1,113 +1,113 @@
 {
- "generated": "2026-12-31T11:13:06.682Z",
+ "generated": "2026-12-31T21:26:45.182Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
    "rows": 399,
-   "kept": 105,
-   "ms": 5280
+   "kept": 106,
+   "ms": 4725
   },
   {
    "source": "Fairfield County District Library",
    "rows": 175,
    "kept": 175,
-   "ms": 537
+   "ms": 694
   },
   {
    "source": "Pickerington Public Library",
    "rows": 377,
-   "kept": 377,
-   "ms": 979
+   "kept": 376,
+   "ms": 1142
   },
   {
    "source": "City of Canal Winchester",
    "rows": 149,
    "kept": 6,
-   "ms": 499
+   "ms": 598
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 411
+   "ms": 325
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 73
+   "ms": 74
   },
   {
    "source": "Destination Downtown Lancaster",
    "rows": 13,
    "kept": 3,
-   "ms": 935
+   "ms": 690
   },
   {
    "source": "Downtown Columbus",
    "rows": 78,
-   "kept": 77,
-   "ms": 8961
+   "kept": 76,
+   "ms": 5812
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 4,
    "kept": 4,
-   "ms": 668
+   "ms": 664
   },
   {
    "source": "Metro Parks",
    "rows": 1,
    "kept": 1,
-   "ms": 1626
+   "ms": 1705
   },
   {
    "source": "Columbus Commons",
    "rows": 46,
    "kept": 45,
-   "ms": 1055
+   "ms": 2381
   },
   {
    "source": "Scioto Mile",
    "rows": 46,
    "kept": 45,
-   "ms": 1289
+   "ms": 1231
   },
   {
    "source": "City of Gahanna",
    "rows": 104,
    "kept": 2,
-   "ms": 614
+   "ms": 503
   },
   {
    "source": "Gahanna Parks & Recreation",
    "rows": 176,
    "kept": 33,
-   "ms": 133
+   "ms": 165
   },
   {
    "source": "City of Grove City",
-   "rows": 2,
-   "kept": 2,
-   "ms": 287
+   "rows": 1,
+   "kept": 1,
+   "ms": 292
   },
   {
    "source": "City of Worthington",
-   "rows": 88,
+   "rows": 108,
    "kept": 22,
-   "ms": 445
+   "ms": 559
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 322
+   "ms": 278
   },
   {
    "source": "Standing freebies",
    "rows": 11,
-   "kept": 10,
-   "ms": 6
+   "kept": 11,
+   "ms": 11
   }
  ],
  "events": [
@@ -280,48 +280,6 @@
    "desc": "Let’s party like its 1982! Combustion Brewery and Taproom will be having an 80’s themed early ball drop celebration with a comedy show following the festivities. They will be showing New Year’s Rockin’ Eve 1982 and they’d love to see everyone come to the party dressed for the occasion. There will be complimentary champagne toast at 6:00PM. This part of the day is free and open to the public.\n\nSome highlights for the Early Bird Ball Drop:\n\nBlood Orange Cider\n\nDraft & 4-Packs\n\nShannonigans – Pineapple Cider\n\nDraft & Crowlers\n\nRaspberry Beret Cider\n\nHot Soft Pretzels\n\nJello Shots!\n\nNext Stop Comedy will be in full swing at the Pickerington location to keep things lively for the rest of the evening. Stay after your travel back in time to welcome some incredible talent!\n\nFeature – John ArmstrongJohn Armstrong is a Cleveland-based stand-up comedian, father, and provocateur known for his quick wit and charismatic charm. Armstrong has opened or featured for notable acts such as John Witherspoon, Dave Attell, Ari Shaffir, Ms. Pat, JB Smoove, and Whitney Cummings.\n\nHeadliner – Brett ThomasBrett Thomas is a stand-up comedian known as “Cleveland’s favorite” and the “king of charisma in Clevela"
   },
   {
-   "id": "ppl-17595210",
-   "title": "Noon Year's Eve",
-   "start": "2026-12-31T11:00-05:00",
-   "end": "2026-12-31T13:00-05:00",
-   "allDay": false,
-   "venue": "Sycamore Plaza Library · Conference Room,Learning Kitchen,Meeting Room",
-   "address": "7861 Refugee Rd, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.9173,
-   "lon": -82.7918,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/17595210",
-   "source": "Pickerington Public Library",
-   "desc": "It’s all the excitement of New Year’s Eve, perfectly timed for little ones (and their parents, too!).\n\nBring the kids for a festive countdown to noon! We will have face painters and balloon twisters, along with crafts, games, and a big balloon drop. Right after, we’ll turn up the music for a dance party and celebrate with light refreshments.\n\nRing in the New Year—without the midnight meltdown!\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
-  },
-  {
-   "id": "grovecity-2750",
-   "title": "Noon Year's Eve Family Party",
-   "start": "2026-12-31T11:00-05:00",
-   "end": "2026-12-31T12:00-05:00",
-   "allDay": false,
-   "venue": "Beulah Pavilion",
-   "address": "3700 Glacial Lane Grove City OH 43123",
-   "town": "Grove City",
-   "lat": 39.8814,
-   "lon": -83.0929,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": true,
-   "indoor": null,
-   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=35",
-   "source": "City of Grove City",
-   "desc": "https://www.grovecityohio.gov/calendar.aspx?EID=2750"
-  },
-  {
    "id": "vfc-33601",
    "title": "Glass Town Countdown Pregame Party at Double Edge Brewing Co.",
    "start": "2026-12-31T12:00-05:00",
@@ -362,27 +320,6 @@
    "url": "https://www.metroparks.net/event/trails-mocktails/",
    "source": "Metro Parks",
    "desc": "Looking for the perfect way to spend New Year’s Eve before the ball drops? Join us for an approx. 2-mile hike followed by a delectable assortment of non-alcoholic beverages, perfect for the whole family! Hike will be on gravel surface. Meet at the Grove Lodge."
-  },
-  {
-   "id": "dtc-10018541",
-   "title": "Columbus Blue Jackets Game",
-   "start": "2026-12-31T14:00-05:00",
-   "end": null,
-   "allDay": false,
-   "venue": "Nationwide Arena",
-   "address": "200 W Nationwide Blvd, Columbus, OH",
-   "town": "Columbus",
-   "lat": 39.9692575,
-   "lon": -83.0059922,
-   "area": "Columbus",
-   "cost": "",
-   "costNum": null,
-   "free": false,
-   "kids": false,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/columbus-blue-jackets-game-6/2026-12-31/",
-   "source": "Downtown Columbus",
-   "desc": "Cheer on the Columbus Blue Jackets in this regular season game at Nationwide Arena!\n\nGet tickets here!"
   },
   {
    "id": "vfc-32763",
@@ -466,7 +403,7 @@
    "indoor": null,
    "url": "https://visitfairfieldcounty.org/events/live-music-and-nye-dinner-specials-at-ohuids/",
    "source": "Visit Fairfield County",
-   "desc": "Have you made plans for the last night of 2026? Come spend the evening at O’Huids Gaelic Pub for live music and an exceptional menu! They’ll have Barkley Zenoby performing and delicious dinner specials featuring tender seared lamb chops and grouper with a lemon brown butter sauce.\n\nBring your friends, enjoy a good meal, and celebrate another wonderful year with the Pub Family!"
+   "desc": "Have you made plans for the last night of 2026? Come spend the evening at O’Huids Gaelic Pub for live music and an exceptional menu! They’ll have Barkley Zenoby performing and delicious dinner specials featuring tender seared lamb chops and grouper with a lemon brown butter sauce.\n\nBring your friends, enjoy a good meal, and celebrate another wonderful year with the Pub Family!\n\nVisit O’Huids Gaelic Pub’s Facebook page for more details."
   },
   {
    "id": "vfc-33413",
@@ -16509,6 +16446,52 @@
    "url": "https://downtowncolumbus.com/event/columbus-fury-match/2027-02-13/",
    "source": "Downtown Columbus",
    "desc": "Cheer on the Columbus Fury in professional women’s volleyball action at Nationwide Arena with the Pro Volleyball Federation!"
+  },
+  {
+   "id": "recurring-free-sunday-at-columbus-museum-of-art-2027-02-14",
+   "title": "Free Sunday at Columbus Museum of Art",
+   "start": "2027-02-14T10:00-05:00",
+   "end": "2027-02-14T17:00-05:00",
+   "allDay": false,
+   "venue": "Columbus Museum of Art",
+   "address": "480 E Broad St, Columbus, OH 43215",
+   "town": "Columbus",
+   "lat": 39.964,
+   "lon": -82.9878,
+   "area": "Columbus",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://www.columbusmuseum.org/free-discounted-tickets",
+   "source": "Standing freebies",
+   "desc": "General admission is free every Sunday at the Broad Street museum. (Visitors 25 and under get in free every day.) Sunday hours 10–5.",
+   "tags": [
+    "art",
+    "museum"
+   ]
+  },
+  {
+   "id": "vfc-33506",
+   "title": "Free Bluegrass Community Concert in Baltimore",
+   "start": "2027-02-14T14:00-05:00",
+   "end": "2027-02-14T16:00-05:00",
+   "allDay": false,
+   "venue": "101 S Main St",
+   "address": "101 South Main Street, Baltimore, Ohio 43105, United States",
+   "town": "Baltimore",
+   "lat": 39.84086860000001,
+   "lon": -82.60264020000001,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": null,
+   "url": "https://visitfairfieldcounty.org/events/free-bluegrass-community-concert-in-baltimore/",
+   "source": "Visit Fairfield County",
+   "desc": "The Baltimore Ohio Business Association presents its Second Sunday Free Concert with a poverty string band trio this February! They’ll play a high-energy mix of bluegrass, Americana, country, folk, and blues, often covering contemporary and current hits. It will be held at the Victoria Opera House. Come on down to enjoy good music and good company!\n\nVisit the Baltimore Ohio Business Association’s Facebook page for more details."
   }
  ]
 }
