@@ -1,107 +1,107 @@
 {
- "generated": "2027-01-01T21:43:25.379Z",
+ "generated": "2027-01-02T10:33:04.270Z",
  "sources": [
   {
    "source": "Visit Fairfield County",
    "rows": 399,
    "kept": 94,
-   "ms": 5903
+   "ms": 5509
   },
   {
    "source": "Fairfield County District Library",
    "rows": 174,
    "kept": 174,
-   "ms": 451
+   "ms": 515
   },
   {
    "source": "Pickerington Public Library",
-   "rows": 376,
-   "kept": 376,
-   "ms": 721
+   "rows": 380,
+   "kept": 380,
+   "ms": 758
   },
   {
    "source": "City of Canal Winchester",
    "rows": 149,
    "kept": 6,
-   "ms": 500
+   "ms": 438
   },
   {
    "source": "City of Lancaster",
    "rows": 0,
    "kept": 0,
-   "ms": 252
+   "ms": 188
   },
   {
    "source": "Lancaster Parks & Recreation",
    "rows": 0,
    "kept": 0,
-   "ms": 57
+   "ms": 43
   },
   {
    "source": "Destination Downtown Lancaster",
-   "rows": 13,
+   "rows": 12,
    "kept": 2,
-   "ms": 262
+   "ms": 1014
   },
   {
    "source": "Downtown Columbus",
-   "rows": 75,
-   "kept": 75,
-   "ms": 3795
+   "rows": 74,
+   "kept": 74,
+   "ms": 3787
   },
   {
    "source": "Columbus Recreation & Parks",
    "rows": 4,
    "kept": 4,
-   "ms": 564
+   "ms": 549
   },
   {
    "source": "Metro Parks",
    "rows": 0,
    "kept": 0,
-   "ms": 1623
+   "ms": 1502
   },
   {
    "source": "Columbus Commons",
-   "rows": 45,
-   "kept": 45,
-   "ms": 1996
+   "rows": 44,
+   "kept": 44,
+   "ms": 1753
   },
   {
    "source": "Scioto Mile",
-   "rows": 45,
-   "kept": 45,
-   "ms": 1198
+   "rows": 44,
+   "kept": 44,
+   "ms": 1755
   },
   {
    "source": "City of Gahanna",
-   "rows": 104,
+   "rows": 103,
    "kept": 1,
-   "ms": 462
+   "ms": 328
   },
   {
    "source": "Gahanna Parks & Recreation",
-   "rows": 176,
-   "kept": 32,
-   "ms": 135
+   "rows": 175,
+   "kept": 34,
+   "ms": 178
   },
   {
    "source": "City of Grove City",
    "rows": 1,
    "kept": 1,
-   "ms": 198
+   "ms": 173
   },
   {
    "source": "City of Worthington",
    "rows": 108,
    "kept": 22,
-   "ms": 374
+   "ms": 307
   },
   {
    "source": "City of Reynoldsburg",
    "rows": 17,
    "kept": 1,
-   "ms": 322
+   "ms": 237
   },
   {
    "source": "Standing freebies",
@@ -215,69 +215,6 @@
    "url": "https://visitfairfieldcounty.org/events/saturday-pop-ups-with-juniper-and-ivy-coffeehouse/",
    "source": "Visit Fairfield County",
    "desc": "Have you been meaning to try Dockside Donuts in Buckeye Lake? Head over to Juniper and Ivy Coffeehouse to celebrate their collaborative pop-ups throughout the winter season! The dates are as follows:\n\nDecember 12th & 19th\n\nJanuary 9th, 16th, 23rd & 30th\n\nCompliment your morning coffee run with the perfect sweet treat!\n\n \n\nVisit Juniper and Ivy’s Facebook page for more information."
-  },
-  {
-   "id": "ppl-17748183",
-   "title": "Library Closed",
-   "start": "2027-01-01T00:00-05:00",
-   "end": "2027-01-01T23:59-05:00",
-   "allDay": true,
-   "venue": "Pickerington Main Library",
-   "address": "201 Opportunity Way, Pickerington, OH 43147",
-   "town": "Pickerington",
-   "lat": 39.8958,
-   "lon": -82.7563,
-   "area": "Fairfield County",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": true,
-   "url": "https://pickeringtonlibrary.libnet.info/event/17748183",
-   "source": "Pickerington Public Library",
-   "desc": "Both library locations are closed in observance of the holiday. Our eBranch is open 24/7."
-  },
-  {
-   "id": "dtc-10022718",
-   "title": "FREE Wanderlights",
-   "start": "2027-01-01T17:00-05:00",
-   "end": "2027-01-01T22:00-05:00",
-   "allDay": false,
-   "venue": "",
-   "address": "OH",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": true,
-   "indoor": null,
-   "url": "https://downtowncolumbus.com/event/free-wanderlights-2/2027-01-01/",
-   "source": "Downtown Columbus",
-   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Bicentennial Park. Wander your way through the kaleidoscope of color in the heart of Downtown Columbus. Learn more about Wanderlights here! \n\nPlus, during Wander Nights at Wanderlights, find an ultra-festive atmosphere on Fridays and Saturdays from December 4 – 19."
-  },
-  {
-   "id": "scioto-10000603",
-   "title": "Wanderlights",
-   "start": "2027-01-01T17:00-05:00",
-   "end": "2027-01-01T22:00-05:00",
-   "allDay": false,
-   "venue": "Bicentennial Park",
-   "address": "233 S. Civic Center Drive, Columbus, OH, 43215",
-   "town": "Columbus",
-   "lat": null,
-   "lon": null,
-   "area": "Columbus",
-   "cost": "Free",
-   "costNum": 0,
-   "free": true,
-   "kids": false,
-   "indoor": null,
-   "url": "https://www.sciotomile.com/event/wanderlights/2027-01-01/",
-   "source": "Scioto Mile",
-   "desc": "Wanderlights is Columbus’ ultimate free holiday destination. Step away from the rush, and embrace the holiday magic amongst more than half a million lights glowing daily at Columbus Commons, West Town Street, and Scioto Mile Fountain.\n\nWander your way through the kaleidoscope of color in the heart of Downtown Columbus.\n\n5-10 p.m. Daily"
   },
   {
    "id": "worthington-9232",
@@ -16135,6 +16072,153 @@
    "url": "https://visitfairfieldcounty.org/events/annual-valentines-concert-at-wagnalls-memorial/",
    "source": "Visit Fairfield County",
    "desc": "Enjoy an evening of a live quartet in beautiful Wagnalls Memorial this Valentine’s Day! There will be champagne, chocolate, and music for the soul. So put on your best outfit and take your partner to a magical evening for the occasion!\n\n \n\nTickets can be purchased here at the link. Its $30.00 per person or $50.00 for a couple.\n\n \n\nVisit The Wagnalls Memorial Facebook page for more information."
+  },
+  {
+   "id": "ppl-17538018",
+   "title": "Page Turners Book Club",
+   "start": "2027-02-15T13:00-05:00",
+   "end": "2027-02-15T14:00-05:00",
+   "allDay": false,
+   "venue": "Pickerington Main Library · Meeting Room A",
+   "address": "201 Opportunity Way, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.8958,
+   "lon": -82.7563,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/17538018",
+   "source": "Pickerington Public Library",
+   "desc": "Page Turners Book Club meets every Monday. We read aloud and discuss the book together in a relaxed atmosphere. \n\nAll reading levels are welcome. For specific accommodation requests or inquiries, please contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "ppl-16833832",
+   "title": "Teen Hang",
+   "start": "2027-02-15T15:00-05:00",
+   "end": "2027-02-15T17:00-05:00",
+   "allDay": false,
+   "venue": "Sycamore Plaza Library · Learning Kitchen",
+   "address": "7861 Refugee Rd, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.9173,
+   "lon": -82.7918,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": true,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/16833832",
+   "source": "Pickerington Public Library",
+   "desc": "A great space for kids over 12 years old to hang out and relax after school. Enjoy a snack after school while you wait for practice or a ride home. \n\nCrafts: Bedazzling, bracelet-making, coloring pages, nail art, and more!\n\nVideo Games: Choose from a selection of PS5 video games always available (Madden ‘26, NBA 2K ‘26, DreamWorks All-Star Kart Racing, and NC ‘26) or choose something else from our video game collection! A Nintendo Switch is also available for those looking for a solo game or Mario Kart dual with a friend. \n\nTeen Hang follows the PLSD School Calendar. However, video games and craft supplies are available upon request when school is not in session. \n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "ppl-18079729",
+   "title": "Monday Makers - Macrame",
+   "start": "2027-02-15T16:00-05:00",
+   "end": "2027-02-15T18:00-05:00",
+   "allDay": false,
+   "venue": "Sycamore Plaza Library · Conference Room",
+   "address": "7861 Refugee Rd, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.9173,
+   "lon": -82.7918,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/18079729",
+   "source": "Pickerington Public Library",
+   "desc": "Macrame is a handicraft that uses cords and knots to create beautiful works of art. In this class, participants will create their own wall hanging using three knots: Lark's Head, Square, and Double Half Hitch.\n\nAll supplies are provided. Registration is required.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "gahannapr-1942",
+   "title": "Kindertots",
+   "start": "2027-02-15T17:30-05:00",
+   "end": "2027-02-15T18:00-05:00",
+   "allDay": false,
+   "venue": "Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1942"
+  },
+  {
+   "id": "ppl-17535836",
+   "title": "Monday Makers - Macrame",
+   "start": "2027-02-15T18:00-05:00",
+   "end": "2027-02-15T20:00-05:00",
+   "allDay": false,
+   "venue": "Sycamore Plaza Library",
+   "address": "7861 Refugee Rd, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.9173,
+   "lon": -82.7918,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/17535836",
+   "source": "Pickerington Public Library",
+   "desc": "Macrame is a handicraft that uses cords and knots to create beautiful works of art. In this class, participants will create their own wall hanging using three knots: Lark's Head, Square, and Double Half Hitch.\n\nAll supplies are provided. Registration is required.\n\nIf you need accommodations for a class or event, contact communications@pickeringtonlibrary.org or call 614-837-4104 ext. 221."
+  },
+  {
+   "id": "gahannapr-1926",
+   "title": "Kinderdance",
+   "start": "2027-02-15T18:05-05:00",
+   "end": "2027-02-15T18:50-05:00",
+   "allDay": false,
+   "venue": "The Exploration Center",
+   "address": "94 Price Road Gahanna OH 43230",
+   "town": "Gahanna",
+   "lat": 40.0195,
+   "lon": -82.8793,
+   "area": "Columbus",
+   "cost": "",
+   "costNum": null,
+   "free": false,
+   "kids": false,
+   "indoor": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25",
+   "source": "Gahanna Parks & Recreation",
+   "desc": "https://www.gahanna.gov/calendar.aspx?EID=1926"
+  },
+  {
+   "id": "ppl-18114727",
+   "title": "Library Board of Trustees",
+   "start": "2027-02-15T18:30-05:00",
+   "end": "2027-02-15T20:00-05:00",
+   "allDay": false,
+   "venue": "Pickerington Main Library · Meeting Room A",
+   "address": "201 Opportunity Way, Pickerington, OH 43147",
+   "town": "Pickerington",
+   "lat": 39.8958,
+   "lon": -82.7563,
+   "area": "Fairfield County",
+   "cost": "Free",
+   "costNum": 0,
+   "free": true,
+   "kids": false,
+   "indoor": true,
+   "url": "https://pickeringtonlibrary.libnet.info/event/18114727",
+   "source": "Pickerington Public Library",
+   "desc": "The Pickerington Public Library Board of Trustees meets on the third Monday of the month, unless that date falls on a holiday. \n\nThe public is welcome to attend and sign in for public participation.\n\nThe Finance Advisory Board Committee meets 30 minutes prior to most regular Board meetings."
   }
  ]
 }
